@@ -8219,5 +8219,315 @@
     },
     "sent_at": "2026-11-28T01:33:01.339Z",
     "delivery_format_version": 6
+  },
+  "2026-11-29": {
+    "status": "prepared",
+    "projects": [
+      {
+        "name": "ciromattia/kcc",
+        "category": "影音阅读",
+        "summary": "Kindle Comic Converter 将漫画图片、压缩包和 PDF 转成适合墨水屏阅读器的文件。它可按设备分辨率缩放页面、减少多余页边距，并输出 EPUB、KEPUB、CBZ 或 PDF 等格式。",
+        "platform": "Windows、macOS、Linux。适配 Kindle、Kobo、reMarkable 等阅读器。",
+        "cost": "开源，具体下载费用待核实。",
+        "installation": "从发布页下载对应系统的版本。安装难度低，在窗口中拖入文件并选择设备即可开始转换。",
+        "caution": "先核对阅读器支持的格式。资料指出，2025 款 Kindle Scribe 使用转换后的 MOBI 文件可能出现空白页，建议选 PDF。",
+        "scenario": "漫画传进阅读器后白边太宽？按设备尺寸转换，再把新版文件传进去。",
+        "workflow": {
+          "input": "准备无数字版权限制的漫画 PDF",
+          "action": "选阅读器型号并转换",
+          "output": "得到适合屏幕尺寸的漫画文件"
+        },
+        "recommendation_reason": "可在 Windows 上直接安装，拖入已有漫画就能开始转换。已有阅读器的用户可先用一册漫画检查显示效果。",
+        "is_featured": true,
+        "url": "https://github.com/ciromattia/kcc",
+        "description": "KCC (a.k.a. Kindle Comic Converter) is a comic and manga converter for ebook readers.",
+        "license": "ISC",
+        "license_url": "https://github.com/ciromattia/kcc/blob/master/LICENSE.txt",
+        "commit": "2026-11-28T18:20:08Z",
+        "commit_url": "https://github.com/ciromattia/kcc/commit/a94f2658a76b38a2144dd2e7d2593763adbee611",
+        "release": {
+          "tag": "v13.0.4",
+          "date": "2026-11-22T23:20:44Z",
+          "url": "https://github.com/ciromattia/kcc/releases/tag/v13.0.4"
+        },
+        "readme_url": "https://github.com/ciromattia/kcc/blob/master/README.md"
+      },
+      {
+        "name": "wkjarosz/hdrview",
+        "category": "设计创作",
+        "summary": "HDRView 用于检查和比较高动态范围图像。可以调整预览曝光和伽马，查看像素数值、直方图与色彩配置，并在局部选区查看统计数据或标注问题。",
+        "platform": "Windows、macOS、Linux，另有浏览器版。",
+        "cost": "开源，具体费用待核实。",
+        "installation": "打开项目的浏览器版即可试用。需要完整功能时可下载对应系统的桌面版本，入门难度低。",
+        "caution": "浏览器版仅支持标准动态范围输出。使用桌面版时，实际 HDR 显示效果取决于系统、显示器和显示环境。",
+        "scenario": "两张渲染图的高光看起来不同？对照直方图和像素读数，找出差异在哪。",
+        "workflow": {
+          "input": "准备两版 HDR 渲染图",
+          "action": "对比高光区域像素值",
+          "output": "得到可核对的亮度读数"
+        },
+        "recommendation_reason": "浏览器可直接试用，遇到高光或色彩差异时，可以用像素读数定位问题。",
+        "is_featured": false,
+        "url": "https://github.com/wkjarosz/hdrview",
+        "description": "A simple research-oriented image viewer with an emphasis on examining and comparing high-dynamic range (HDR) images.",
+        "license": "BSD-3-Clause",
+        "license_url": "https://github.com/wkjarosz/hdrview/blob/master/LICENSE.txt",
+        "commit": "2026-11-28T16:00:07Z",
+        "commit_url": "https://github.com/wkjarosz/hdrview/commit/9f5cbffd9fcbf902370a885f9fa030ecd7968631",
+        "release": {
+          "tag": "v3.1.0",
+          "date": "2026-10-26T18:03:38Z",
+          "url": "https://github.com/wkjarosz/hdrview/releases/tag/v3.1.0"
+        },
+        "readme_url": "https://github.com/wkjarosz/hdrview/blob/master/README.md"
+      },
+      {
+        "name": "t21dev/porter-app",
+        "category": "系统工具",
+        "summary": "Porter 在桌面上实时显示本机端口及其占用进程。可以按端口号或进程名查找，查看监听范围，也能识别 Docker 或 Podman 发布端口对应的容器。",
+        "platform": "Windows、macOS、Linux。",
+        "cost": "开源，商店售价和其他发行渠道费用待核实。",
+        "installation": "Windows 可通过微软商店安装，也可下载预构建安装包或便携版。macOS 和 Linux 可从发布页获取对应版本，安装难度低。",
+        "caution": "结束占用端口的进程需要管理员权限，也可能中断正在运行的应用。排查时可以先查看进程和监听范围。",
+        "scenario": "本地服务提示端口已占用？按端口号搜索，找出正在使用它的程序。",
+        "workflow": {
+          "input": "记下报错的端口号",
+          "action": "搜索端口并查看占用详情",
+          "output": "查到占用进程和监听范围"
+        },
+        "recommendation_reason": "Windows 有商店安装渠道，遇到端口冲突时可以直接查到占用进程。",
+        "is_featured": false,
+        "url": "https://github.com/t21dev/porter-app",
+        "description": "Port Monitor 📈",
+        "license": "MIT",
+        "license_url": "https://github.com/t21dev/porter-app/blob/main/LICENSE",
+        "commit": "2026-11-28T15:03:33Z",
+        "commit_url": "https://github.com/t21dev/porter-app/commit/564982b895440ff5661a3759433f376c37c90c9c",
+        "release": {
+          "tag": "v0.8.5",
+          "date": "2026-11-28T15:14:15Z",
+          "url": "https://github.com/t21dev/porter-app/releases/tag/v0.8.5"
+        },
+        "readme_url": "https://github.com/t21dev/porter-app/blob/main/README.MD"
+      },
+      {
+        "name": "veeso/termscp",
+        "category": "备份同步",
+        "summary": "termscp 是终端里的文件传输工具，可同时浏览本地和远端目录，并通过 SFTP、SCP、SMB、WebDAV 或 S3 等协议上传和下载文件。常用连接可以存为书签。",
+        "platform": "Windows、macOS、Linux、FreeBSD、NetBSD。",
+        "cost": "开源，具体费用待核实。",
+        "installation": "Windows 可通过 Chocolatey 安装，部分 Linux 和 BSD 系统提供软件包。安装难度低，首次连接需要填写服务器信息。",
+        "caution": "远端操作需要相应账号权限。使用删除或重命名功能前，先确认当前操作的是本地目录还是远端目录。",
+        "scenario": "想从家里的存储服务器取回旧照片？连上 SFTP，在终端选中文件并下载。",
+        "workflow": {
+          "input": "准备 SFTP 登录信息",
+          "action": "浏览远端并下载照片",
+          "output": "在本地得到照片副本"
+        },
+        "recommendation_reason": "一套界面能访问多种存储服务，本地与远端目录同时可见，便于确认文件传到哪里。",
+        "is_featured": false,
+        "url": "https://github.com/veeso/termscp",
+        "description": "🖥  A feature rich terminal UI file transfer and explorer with support for SCP/SFTP/FTP/S3/SMB/WebDAV",
+        "license": "MIT",
+        "license_url": "https://github.com/veeso/termscp/blob/main/LICENSE",
+        "commit": "2026-11-28T14:39:52Z",
+        "commit_url": "https://github.com/veeso/termscp/commit/ea49b7acbe3e72dd28c7740454af18704629c6ee",
+        "release": {
+          "tag": "v1.2.3",
+          "date": "2026-11-28T15:16:47Z",
+          "url": "https://github.com/veeso/termscp/releases/tag/v1.2.3"
+        },
+        "readme_url": "https://github.com/veeso/termscp/blob/main/README.md"
+      },
+      {
+        "name": "thaw-app/Thaw",
+        "category": "系统工具",
+        "summary": "Thaw 管理 macOS 菜单栏中的图标。可以隐藏不常用的项目，按需显示或通过键盘搜索，还能为不同使用习惯设置分组和布局配置。",
+        "platform": "macOS。资料列出 Thaw 2 适用 macOS 15 至 26，Thaw 3 面向 macOS 27。",
+        "cost": "免费，无订阅，无需账号。",
+        "installation": "可通过 Homebrew 安装，也可从发布页下载磁盘映像并拖入应用程序文件夹。安装难度低。",
+        "caution": "下载前按 macOS 版本选择对应发行版。资料列出的 Thaw 3 安装渠道为测试版。",
+        "scenario": "Mac 菜单栏图标挤满了？隐藏低频图标，要用时再用键盘找出来。",
+        "workflow": {
+          "input": "挑出不常用的菜单栏图标",
+          "action": "隐藏图标并按需搜索",
+          "output": "腾出菜单栏空间"
+        },
+        "recommendation_reason": "无需注册或订阅，安装后就能整理拥挤的菜单栏，隐藏的图标也容易找回。",
+        "is_featured": false,
+        "url": "https://github.com/thaw-app/Thaw",
+        "description": "The open source menu bar manager",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/thaw-app/Thaw/blob/development/LICENSE",
+        "commit": "2026-11-28T12:17:19Z",
+        "commit_url": "https://github.com/thaw-app/Thaw/commit/6a08abde62ce4fdf2e8d5c16929309d73c612620",
+        "release": {
+          "tag": "2.1.0",
+          "date": "2026-10-14T23:26:11Z",
+          "url": "https://github.com/thaw-app/Thaw/releases/tag/2.1.0"
+        },
+        "readme_url": "https://github.com/thaw-app/Thaw/blob/development/README.md"
+      },
+      {
+        "name": "docling-project/docling.rs",
+        "category": "办公处理",
+        "summary": "docling.rs 可将 PDF、办公文档、网页和扫描件转换成 Markdown 或结构化 JSON。它利用版面分析、表格识别和文字识别，尽量保留标题顺序、表格及扫描页中的文字。",
+        "platform": "预构建命令行版覆盖 Linux 和 Apple 芯片 Mac，也有浏览器演示。Windows 安装支持待核实。",
+        "cost": "开源，具体费用待核实。",
+        "installation": "可先打开浏览器演示，也可安装命令行版及所需模型。项目另提供 Python、Node.js 和容器安装方式，本地完整安装难度中等。",
+        "caution": "命令行版需配齐模型才能完成相应识别任务。扫描件转换后，关键数字和表格要与原件核对。",
+        "scenario": "从扫描版报告复制不出表格？先转成 Markdown，再对照原件核对数据。",
+        "workflow": {
+          "input": "准备含表格的扫描 PDF",
+          "action": "识别版面并转成 Markdown",
+          "output": "得到可编辑的文字和表格"
+        },
+        "recommendation_reason": "遇到带表格的扫描件，可先用浏览器演示检查转换效果，再决定是否安装本地版。",
+        "is_featured": false,
+        "url": "https://github.com/docling-project/docling.rs",
+        "description": "Full Rust port of Python docling",
+        "license": "MIT",
+        "license_url": "https://github.com/docling-project/docling.rs/blob/master/LICENSE",
+        "commit": "2026-11-28T17:38:20Z",
+        "commit_url": "https://github.com/docling-project/docling.rs/commit/1fc0d63ed5f086760314f939ed2d18d3dc2dfdff",
+        "release": {
+          "tag": "v2.89.1",
+          "date": "2026-11-26T16:22:01Z",
+          "url": "https://github.com/docling-project/docling.rs/releases/tag/v2.89.1"
+        },
+        "readme_url": "https://github.com/docling-project/docling.rs/blob/master/README.md"
+      },
+      {
+        "name": "invoicerr-app/invoicerr",
+        "category": "办公处理",
+        "summary": "Invoicerr 是面向自由职业者和小企业的自托管开票工具。它能把报价转成发票、记录部分付款和分期收款，并生成 PDF 或受支持的电子发票格式。客户可以通过门户查看单据和处理报价。",
+        "platform": "自托管网页应用，支持安装为渐进式网页应用。服务端操作系统支持范围待核实。",
+        "cost": "开源，应用收费待核实。自托管成本取决于所用环境。",
+        "installation": "项目提供容器镜像，需要自行准备服务环境并完成部署，安装难度中等。",
+        "caution": "电子发票格式、传输渠道和存档规则因国家或地区而异。正式开票前应核实当地要求及所用版本的支持情况。",
+        "scenario": "客户确认报价后还要手抄一遍？把同一份报价转成发票，再记录后续收款。",
+        "workflow": {
+          "input": "准备客户确认的报价",
+          "action": "将报价转成发票并导出",
+          "output": "得到可发给客户的发票 PDF"
+        },
+        "recommendation_reason": "适合重复给客户报价和开票的人，能沿用报价里的项目和金额，也便于查看收款进度。",
+        "is_featured": false,
+        "url": "https://github.com/invoicerr-app/invoicerr",
+        "description": "Invoicerr is a freelance-focused invoicing app that lets you create quotes, generate invoices, track payments, and collect secure signatures.",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/invoicerr-app/invoicerr/blob/dev/LICENSE",
+        "commit": "2026-11-28T16:42:46Z",
+        "commit_url": "https://github.com/invoicerr-app/invoicerr/commit/faa9759ed9c23bf9d6d6841b6e4aba83e87209e3",
+        "release": {
+          "tag": "v1.4.5c",
+          "date": "2026-06-29T10:31:13Z",
+          "url": "https://github.com/invoicerr-app/invoicerr/releases/tag/v1.4.5c"
+        },
+        "readme_url": "https://github.com/invoicerr-app/invoicerr/blob/dev/README.md"
+      },
+      {
+        "name": "Skyfay/DBackup",
+        "category": "备份同步",
+        "summary": "DBackup 可在同一个定时任务中备份应用的数据库和目录，将加密压缩后的备份送到选定的存储位置。它支持多种常见数据库，可在网页中管理保留周期和恢复任务。",
+        "platform": "通过 Docker 自托管，使用网页界面管理。宿主系统支持范围待核实。",
+        "cost": "开源，应用收费待核实。外部存储可能按服务商规则收费。",
+        "installation": "部署单个 Docker 容器，再配置数据库连接、存储目的地和计划任务。需要容器和数据库连接基础，安装难度中等。",
+        "caution": "应单独保管加密密钥并实际测试恢复。各数据库的恢复方式不同，部分类型仅提供引导式恢复。",
+        "scenario": "自建相册的照片和数据库分开存？把两者放进同一个任务，保留同一时间点的副本。",
+        "workflow": {
+          "input": "准备相册数据库和照片目录",
+          "action": "设为同一任务并定时备份",
+          "output": "得到同一恢复点的加密备份"
+        },
+        "recommendation_reason": "适合已经自托管应用的人，可把数据库和配套文件一起备份，恢复时容易找到对应版本。",
+        "is_featured": false,
+        "url": "https://github.com/Skyfay/DBackup",
+        "description": "Self-hosted backup automation for databases and files. Supports MySQL, PostgreSQL, MongoDB, MSSQL, Redis, Valkey, MariaDB, SQLite & Firebird, plus full directory backups with incremental snapshots. Encrypts and compresses to S3, FTP, SFTP, WebDAV, SMB, Dropbox, Google Drive & more, with retention policies and web-based restores.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/Skyfay/DBackup/blob/main/LICENSE",
+        "commit": "2026-11-28T17:23:46Z",
+        "commit_url": "https://github.com/Skyfay/DBackup/commit/97d4650a088f65e0f5e4e96531d8a9d291e18ad7",
+        "release": {
+          "tag": "v5.1.0",
+          "date": "2026-11-28T17:55:20Z",
+          "url": "https://github.com/Skyfay/DBackup/releases/tag/v5.1.0"
+        },
+        "readme_url": "https://github.com/Skyfay/DBackup/blob/main/README.md"
+      },
+      {
+        "name": "OpenChemistry/avogadrolibs",
+        "category": "设计创作",
+        "summary": "这是 Avogadro 2 分子编辑器使用的核心库仓库。配套的桌面应用可编辑和查看三维分子结构，支持多种化学数据格式，适合教学演示与分子建模。",
+        "platform": "Windows、macOS、Linux。",
+        "cost": "开源，具体下载费用待核实。",
+        "installation": "通过发布页获取 Avogadro 2 桌面程序，Windows 有预构建安装包，Linux 提供 AppImage。使用现成程序的安装难度低。",
+        "caution": "仓库主要维护核心库，日常使用应选择发布页提供的桌面程序。连续构建和测试版的稳定性待核实。",
+        "scenario": "课本上的平面结构式看不出空间形状？在 Avogadro 2 中打开分子模型查看。",
+        "workflow": {
+          "input": "准备兼容的分子结构文件",
+          "action": "打开并查看三维模型",
+          "output": "看清原子的空间排列"
+        },
+        "recommendation_reason": "适合学生和教师查看分子的空间结构，有现成桌面程序可直接试用。",
+        "is_featured": false,
+        "url": "https://github.com/OpenChemistry/avogadrolibs",
+        "description": "Avogadro libraries provide 3D rendering, visualization, analysis and data processing useful in computational chemistry, molecular modeling, bioinformatics, materials science, and related areas.",
+        "license": "BSD-3-Clause",
+        "license_url": "https://github.com/OpenChemistry/avogadrolibs/blob/master/LICENSE",
+        "commit": "2026-11-28T17:22:28Z",
+        "commit_url": "https://github.com/OpenChemistry/avogadrolibs/commit/dd39a42b1a62f733f689e43cf027bbb16be66196",
+        "release": {
+          "tag": "2.1.0",
+          "date": "2026-10-23T14:38:01Z",
+          "url": "https://github.com/OpenChemistry/avogadrolibs/releases/tag/2.1.0"
+        },
+        "readme_url": "https://github.com/OpenChemistry/avogadrolibs/blob/master/README.md"
+      },
+      {
+        "name": "quelea-projection/Quelea",
+        "category": "影音阅读",
+        "summary": "Quelea 是面向教会聚会的投影软件，用于在现场将准备好的内容展示给会众。项目提供多平台安装包，并另行发布用于提前试用的自动构建版本。",
+        "platform": "Windows、macOS、Linux，另有需要 Java 的跨平台安装包。",
+        "cost": "开源，具体下载费用待核实。",
+        "installation": "Windows 有 64 位安装程序，macOS 有压缩包，Linux 可通过 Snap 或 Flathub 安装。选择对应系统的版本即可，安装难度低。",
+        "caution": "项目明确提醒自动构建版本未经充分测试。正式聚会宜使用正式发行版，并提前确认投影设备能正常显示。",
+        "scenario": "负责聚会现场投影？先用 Quelea 和现场设备预演一遍，确认内容能正常显示。",
+        "workflow": {
+          "input": "准备聚会内容和投影设备",
+          "action": "用 Quelea 预演投影",
+          "output": "确认会众能看到投影内容"
+        },
+        "recommendation_reason": "适合负责聚会投影的志愿者，Windows 有现成安装包，方便在活动前联机预演。",
+        "is_featured": false,
+        "url": "https://github.com/quelea-projection/Quelea",
+        "description": "Open source projection software for churches.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/quelea-projection/Quelea/blob/master/LICENSE",
+        "commit": "2026-11-28T17:03:54Z",
+        "commit_url": "https://github.com/quelea-projection/Quelea/commit/4b3b8276f4dae44e5b0d30fceecfcbb646c577b6",
+        "release": {
+          "tag": "v2024.0",
+          "date": "2024-02-02T11:38:03Z",
+          "url": "https://github.com/quelea-projection/Quelea/releases/tag/v2024.0"
+        },
+        "readme_url": "https://github.com/quelea-projection/Quelea/blob/master/README.md"
+      }
+    ],
+    "editorial_version": 2,
+    "generated_at": "2026-11-28T18:28:03.094Z",
+    "architecture": {
+      "version": 2,
+      "collected_at": "2026-11-28T18:28:03.094Z",
+      "status": "empty",
+      "projects": []
+    },
+    "trending": {
+      "version": 2,
+      "source": "https://github.com/trending?since=daily",
+      "collected_at": "2026-11-28T18:28:08.270Z",
+      "status": "empty",
+      "projects": []
+    }
   }
 }
