@@ -8531,5 +8531,315 @@
     },
     "sent_at": "2026-11-28T18:28:14.035Z",
     "delivery_format_version": 6
+  },
+  "2026-11-30": {
+    "status": "prepared",
+    "projects": [
+      {
+        "name": "GlitchAwakened/Favnyr",
+        "category": "文件管理",
+        "summary": "便携式多窗格文件管理器，可以并排打开多个文件夹、保存工作区，并按名称筛选文件。适合经常在几个资料目录之间整理文件的人。",
+        "platform": "Windows、Linux",
+        "cost": "软件费用待核实",
+        "installation": "下载对应系统的单个可执行文件即可运行，无需安装或管理员权限；难度低",
+        "caution": "压缩、解压等预设命令依赖另行安装的工具；整理文件前留意目标文件夹。",
+        "scenario": "每天要在项目文件夹间切换？保存工作区，下次直接恢复并排布局。",
+        "workflow": {
+          "input": "准备几个常用资料文件夹",
+          "action": "并排打开并保存工作区",
+          "output": "得到可再次打开的文件布局"
+        },
+        "recommendation_reason": "今日首选：单文件即可运行，解决反复打开和切换文件夹的常见问题，操作门槛低，安装与功能说明也较明确。",
+        "is_featured": true,
+        "url": "https://github.com/GlitchAwakened/Favnyr",
+        "description": "A workspace-based, multi-pane file manager for Windows and Linux",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/GlitchAwakened/Favnyr/blob/main/LICENSE",
+        "commit": "2026-11-29T16:27:28Z",
+        "commit_url": "https://github.com/GlitchAwakened/Favnyr/commit/4769d595d85384810ee2d70f242221cd9848a7d8",
+        "release": {
+          "tag": "v0.3.8",
+          "date": "2026-11-04T18:06:39Z",
+          "url": "https://github.com/GlitchAwakened/Favnyr/releases/tag/v0.3.8"
+        },
+        "readme_url": "https://github.com/GlitchAwakened/Favnyr/blob/main/README.md"
+      },
+      {
+        "name": "CM-idea/SnowAir",
+        "category": "截图识别",
+        "summary": "面向 Windows 的截图与标注工具。Lite 版提供区域截图、长截图、录屏、文字识别和贴图，适合制作操作说明或提取屏幕文字。",
+        "platform": "Windows",
+        "cost": "Lite 版费用待核实；专业版费用待核实",
+        "installation": "从项目发布页下载 SnowAir.exe，双击运行；Lite 版免安装，难度低",
+        "caution": "部分功能标为专业版专属；下载时应区分 Lite 版与专业版。",
+        "scenario": "要向同事说明报错位置？截取画面、标注重点后分享截图。",
+        "workflow": {
+          "input": "发现需要说明的屏幕内容",
+          "action": "框选截图并标注重点",
+          "output": "得到可分享的说明截图"
+        },
+        "recommendation_reason": "常用的截图、标注和文字识别集中在一个 Windows 工具中，Lite 版可免安装尝试。",
+        "is_featured": false,
+        "url": "https://github.com/CM-idea/SnowAir",
+        "description": "SnowAir 是一款轻量化效率工具，涵盖截图、录屏、演示、贴图、识别、翻译，剪切板，图片编辑，晾衣架等功能，自由高效，尽在轻雪。",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/CM-idea/SnowAir/blob/main/LICENSE",
+        "commit": "2026-11-29T18:26:11Z",
+        "commit_url": "https://github.com/CM-idea/SnowAir/commit/ff7aad73f86aceb47e4ca989ba2fe1ef62671e8d",
+        "release": {
+          "tag": "v0.1.27-lite",
+          "date": "2026-11-27T03:26:43Z",
+          "url": "https://github.com/CM-idea/SnowAir/releases/tag/v0.1.27-lite"
+        },
+        "readme_url": "https://github.com/CM-idea/SnowAir/blob/main/README.md"
+      },
+      {
+        "name": "pbek/QOwnNotes",
+        "category": "笔记写作",
+        "summary": "支持 Markdown 的纯文本笔记和待办事项管理器。笔记保存为普通文件，可在桌面端编辑；需要跨设备访问时，可结合 Nextcloud 或 ownCloud。",
+        "platform": "Windows、macOS、GNU/Linux",
+        "cost": "软件费用待核实；可选同步服务的费用另行核实",
+        "installation": "按项目提供的安装说明获取桌面程序；具体安装包形式待核实，难度低至中等",
+        "caution": "跨设备同步不是记笔记的前提；在网页或手机端管理待办还需要相应的服务端组件。",
+        "scenario": "想长期保留可迁移的笔记？用 Markdown 记录，并以普通文件保存。",
+        "workflow": {
+          "input": "准备会议要点",
+          "action": "写成 Markdown 笔记",
+          "output": "得到可继续编辑的笔记文件"
+        },
+        "recommendation_reason": "兼顾日常记录和文件可迁移性，不必先配置云端服务就能开始写笔记。",
+        "is_featured": false,
+        "url": "https://github.com/pbek/QOwnNotes",
+        "description": "QOwnNotes is a plain-text file notepad and todo-list manager with Markdown support and Nextcloud / ownCloud integration.",
+        "license": "GPL-2.0",
+        "license_url": "https://github.com/pbek/QOwnNotes/blob/main/LICENSE",
+        "commit": "2026-11-29T18:31:18Z",
+        "commit_url": "https://github.com/pbek/QOwnNotes/commit/0ee8be2d7ea7ea12aee13cf52da05202cb5a010b",
+        "release": {
+          "tag": "v26.11.17",
+          "date": "2026-11-29T18:40:08Z",
+          "url": "https://github.com/pbek/QOwnNotes/releases/tag/v26.11.17"
+        },
+        "readme_url": "https://github.com/pbek/QOwnNotes/blob/main/README.md"
+      },
+      {
+        "name": "mohamed-chs/convoviz",
+        "category": "笔记写作",
+        "summary": "把 ChatGPT 或 Claude 导出的聊天记录转换为按对话整理的 Markdown 笔记，并生成可离线查看的使用统计页面，便于重新查找过去的讨论。",
+        "platform": "Windows、macOS、Linux",
+        "cost": "工具费用待核实",
+        "installation": "提供 Windows PowerShell 及 macOS、Linux 安装脚本，也可通过 uv 安装；需使用命令行，难度中等",
+        "caution": "需要先从相应服务导出聊天记录；导出文件可能含私人信息，运行安装脚本前应核对来源。",
+        "scenario": "旧聊天里的建议找不到？把导出记录转成 Markdown，再按对话查阅。",
+        "workflow": {
+          "input": "准备聊天记录导出包",
+          "action": "转换并整理对话记录",
+          "output": "得到按对话存放的笔记"
+        },
+        "recommendation_reason": "让已有聊天记录变成可阅读的本地笔记，适合想整理个人资料的人。",
+        "is_featured": false,
+        "url": "https://github.com/mohamed-chs/convoviz",
+        "description": "Export your ChatGPT history to Markdown: readable notes for Obsidian, plus private charts and word clouds of how you use ChatGPT. Runs locally.",
+        "license": "MIT",
+        "license_url": "https://github.com/mohamed-chs/convoviz/blob/main/LICENSE",
+        "commit": "2026-11-29T18:04:27Z",
+        "commit_url": "https://github.com/mohamed-chs/convoviz/commit/a3eb44d97606ddbdac3feb14124d77ac8295eed7",
+        "release": {
+          "tag": "v2.0.1",
+          "date": "2026-11-29T18:09:46Z",
+          "url": "https://github.com/mohamed-chs/convoviz/releases/tag/v2.0.1"
+        },
+        "readme_url": "https://github.com/mohamed-chs/convoviz/blob/main/README.md"
+      },
+      {
+        "name": "vzhd1701/gridplayer",
+        "category": "影音阅读",
+        "summary": "可在网格中同时播放多个视频的播放器，支持调整布局、播放速度和循环片段，适合并排比较不同拍摄版本或机位。",
+        "platform": "Windows、macOS、Linux",
+        "cost": "软件费用待核实",
+        "installation": "Windows 提供安装版和便携版，也列有包管理器安装方式；难度低",
+        "caution": "请从项目列出的渠道获取安装包；同时播放较多视频时受设备性能限制。",
+        "scenario": "两段拍摄素材难比较？并排播放，逐段检查动作与画面。",
+        "workflow": {
+          "input": "准备两段待比较的视频",
+          "action": "放入网格并排播放",
+          "output": "看清两段素材的差异"
+        },
+        "recommendation_reason": "并排播放这一用途明确，Windows 有安装版和便携版可选。",
+        "is_featured": false,
+        "url": "https://github.com/vzhd1701/gridplayer",
+        "description": "Play videos side-by-side",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/vzhd1701/gridplayer/blob/master/LICENSE",
+        "commit": "2026-11-29T18:12:46Z",
+        "commit_url": "https://github.com/vzhd1701/gridplayer/commit/c4852131b53f4453d4d92488a24a10c936c612e7",
+        "release": {
+          "tag": "v0.6.0",
+          "date": "2026-11-26T15:14:43Z",
+          "url": "https://github.com/vzhd1701/gridplayer/releases/tag/v0.6.0"
+        },
+        "readme_url": "https://github.com/vzhd1701/gridplayer/blob/master/README.md"
+      },
+      {
+        "name": "moneytoo/Player",
+        "category": "影音阅读",
+        "summary": "面向 Android 手机和电视的轻量视频播放器，支持切换音轨与字幕、调节速度、手势快进及画中画，适合播放本地视频。",
+        "platform": "Android 6 及以上、Android TV",
+        "cost": "软件费用待核实；项目说明称无广告",
+        "installation": "项目列有应用商店、F-Droid 和发布页获取方式；难度低",
+        "caution": "部分视频格式和画中画等功能取决于系统版本、设备硬件或解码能力。",
+        "scenario": "视频配音不是想要的语言？播放时切换可用音轨和字幕。",
+        "workflow": {
+          "input": "准备含多音轨的视频",
+          "action": "播放并选择所需音轨",
+          "output": "以合适的语言观看视频"
+        },
+        "recommendation_reason": "聚焦手机和电视上的视频播放，音轨、字幕等常用控制在资料中有明确说明。",
+        "is_featured": false,
+        "url": "https://github.com/moneytoo/Player",
+        "description": "▶ Simple and lightweight, yet polished and powerful Android video player based on ExoPlayer",
+        "license": "Unlicense",
+        "license_url": "https://github.com/moneytoo/Player/blob/master/LICENSE",
+        "commit": "2026-11-29T18:44:05Z",
+        "commit_url": "https://github.com/moneytoo/Player/commit/87e148a0b8f290cf9ab5d3e4ae63b549d9dd7286",
+        "release": {
+          "tag": "v0.220",
+          "date": "2026-11-12T19:54:27Z",
+          "url": "https://github.com/moneytoo/Player/releases/tag/v0.220"
+        },
+        "readme_url": "https://github.com/moneytoo/Player/blob/master/README.md"
+      },
+      {
+        "name": "juntaosun/ComeCut",
+        "category": "设计创作",
+        "summary": "提供网页版及桌面版的视频编辑器，可用于剪辑片段、调整音量、处理字幕和导出 GIF；项目也介绍了接入外部模型的辅助功能。",
+        "platform": "网页；Windows 桌面版；macOS、Linux 桌面版支持情况待核实",
+        "cost": "项目称基础工具可免费使用；外部 AI 接口费用待核实",
+        "installation": "可打开网页版，或从项目发布页获取 Windows 桌面版；难度低至中等",
+        "caution": "项目标注为测试版，且提到开发版有到期设置；AI 功能可能需要另行配置接口，不宜视为开箱即用。",
+        "scenario": "想把几段生活视频剪成短片？裁剪片段并调整配乐音量。",
+        "workflow": {
+          "input": "准备视频片段和配乐",
+          "action": "裁剪片段并调整音量",
+          "output": "得到编辑后的视频"
+        },
+        "recommendation_reason": "基础剪辑场景直观，网页和 Windows 桌面版提供了不同的尝试方式。",
+        "is_featured": false,
+        "url": "https://github.com/juntaosun/ComeCut",
+        "description": "「来剪」轻量级视频编辑器。网页版、桌面版等均可免费使用，功能灵感源自 CapCut 等编辑器。A Lightweight Video Editor. Free for the web, desktop, and more, with features inspired by editors like CapCut.",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/juntaosun/ComeCut/blob/main/LICENSE",
+        "commit": "2026-11-29T18:07:22Z",
+        "commit_url": "https://github.com/juntaosun/ComeCut/commit/e5b246ceec2f6964990f16d2d8a356ca4515fc89",
+        "release": {
+          "tag": "v0.2.4",
+          "date": "2026-11-29T18:10:48Z",
+          "url": "https://github.com/juntaosun/ComeCut/releases/tag/v0.2.4"
+        },
+        "readme_url": "https://github.com/juntaosun/ComeCut/blob/main/README.md"
+      },
+      {
+        "name": "rustmailer/bichon",
+        "category": "备份同步",
+        "summary": "自托管邮件归档工具，可从 IMAP 邮箱保存邮件，在网页界面中跨账户检索，并支持部分邮件文件格式的导入与导出。",
+        "platform": "自托管服务器，通过网页界面使用；服务器操作系统支持范围待核实",
+        "cost": "有社区版；附件正文检索等功能属于商业版本，部署成本待核实",
+        "installation": "提供单文件程序和 Docker 镜像，需要配置邮箱及存储；难度较高",
+        "caution": "它是归档工具，不负责写信或回信；邮件数据敏感，部署时需妥善管理访问权限。",
+        "scenario": "旧邮件散落在多个邮箱？归档后按发件人或正文检索。",
+        "workflow": {
+          "input": "准备需要归档的邮箱",
+          "action": "通过 IMAP 归档并检索",
+          "output": "找回需要的历史邮件"
+        },
+        "recommendation_reason": "针对多邮箱长期保存和查找这一具体问题，但更适合愿意自行部署的用户。",
+        "is_featured": false,
+        "url": "https://github.com/rustmailer/bichon",
+        "description": "Bichon – A lightweight, high-performance Rust email archiver with WebUI",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/rustmailer/bichon/blob/main/LICENSE",
+        "commit": "2026-11-29T17:16:32Z",
+        "commit_url": "https://github.com/rustmailer/bichon/commit/fec4f94a9dc83b5e06ebb1dd43d7e582e0788346",
+        "release": {
+          "tag": "2.4.4",
+          "date": "2026-11-23T11:24:38Z",
+          "url": "https://github.com/rustmailer/bichon/releases/tag/2.4.4"
+        },
+        "readme_url": "https://github.com/rustmailer/bichon/blob/main/README.md"
+      },
+      {
+        "name": "samber/invoice-as-a-service",
+        "category": "办公处理",
+        "summary": "将账单数据通过网页请求生成 PDF 发票的服务，可使用自定义模板。适合已有订单数据、需要按固定格式批量出具单据的工作流程。",
+        "platform": "自托管服务器或托管接口；客户端可通过网页请求调用",
+        "cost": "自托管软件费用待核实；托管接口费用待核实",
+        "installation": "可调用项目提供的托管接口；自托管需要 PHP 8.5、Composer 及指定扩展，难度较高",
+        "caution": "托管接口不提供服务保证，发送的数据可能包含客户资料；工具不保存发票，也不管理收款。",
+        "scenario": "订单系统要生成固定格式发票？提交账单数据，取得 PDF。",
+        "workflow": {
+          "input": "准备客户和商品账单数据",
+          "action": "提交数据生成 PDF 发票",
+          "output": "得到可交付的发票文件"
+        },
+        "recommendation_reason": "输入和产出清晰，适合已有业务系统的人；涉及敏感账单时可考虑自托管。",
+        "is_featured": false,
+        "url": "https://github.com/samber/invoice-as-a-service",
+        "description": "💰 Simple invoicing service (REST API): from JSON to PDF",
+        "license": "MIT",
+        "license_url": "https://github.com/samber/invoice-as-a-service/blob/master/LICENSE",
+        "commit": "2026-11-29T18:10:39Z",
+        "commit_url": "https://github.com/samber/invoice-as-a-service/commit/841d18af8f63c36ce44ddb66c9c49824821f6fe9",
+        "release": {
+          "tag": "v2026-10-23",
+          "date": "2026-10-23T16:13:44Z",
+          "url": "https://github.com/samber/invoice-as-a-service/releases/tag/v2026-10-23"
+        },
+        "readme_url": "https://github.com/samber/invoice-as-a-service/blob/master/README.md"
+      },
+      {
+        "name": "KettuAI/Kettu",
+        "category": "开发辅助",
+        "summary": "将多个编程代理会话集中在一个工作台中，方便并排查看任务、检查代码差异，并在同一界面跟进不同代理的工作。",
+        "platform": "Windows、macOS、Linux；另有移动端和网页版",
+        "cost": "项目称本机及局域网使用免费；所连接编程代理的费用待核实",
+        "installation": "Windows 提供 setup.exe，其他桌面系统有对应安装包；需另行准备所用编程代理，难度中等",
+        "caution": "Windows 安装程序被项目标为未签名预览版；安装前应确认来源，并留意代理对代码的修改。",
+        "scenario": "同时让两个编程代理改代码？并排查看会话和各自的修改差异。",
+        "workflow": {
+          "input": "准备代码项目和代理任务",
+          "action": "并排查看会话与代码差异",
+          "output": "得到可审查的修改内容"
+        },
+        "recommendation_reason": "为同时使用多个编程代理的人提供集中查看和审查入口，但不适合没有开发需求的用户。",
+        "is_featured": false,
+        "url": "https://github.com/KettuAI/Kettu",
+        "description": "Beauty is productivity. Claude Code, Codex, OpenCode, Pi and 40+ more coding agents, side by side in one window.",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/KettuAI/Kettu/blob/main/LICENSE",
+        "commit": "2026-11-29T18:39:31Z",
+        "commit_url": "https://github.com/KettuAI/Kettu/commit/243675efb5d71c8906a896eb4abfef66a52619b5",
+        "release": {
+          "tag": "v0.1.38",
+          "date": "2026-11-29T12:55:36Z",
+          "url": "https://github.com/KettuAI/Kettu/releases/tag/v0.1.38"
+        },
+        "readme_url": "https://github.com/KettuAI/Kettu/blob/main/README.md"
+      }
+    ],
+    "editorial_version": 2,
+    "generated_at": "2026-11-29T18:52:49.080Z",
+    "architecture": {
+      "version": 2,
+      "collected_at": "2026-11-29T18:52:49.081Z",
+      "status": "empty",
+      "projects": []
+    },
+    "trending": {
+      "version": 2,
+      "source": "https://github.com/trending?since=daily",
+      "collected_at": "2026-11-29T18:52:54.069Z",
+      "status": "empty",
+      "projects": []
+    }
   }
 }
