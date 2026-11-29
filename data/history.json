@@ -8533,7 +8533,7 @@
     "delivery_format_version": 6
   },
   "2026-11-30": {
-    "status": "prepared",
+    "status": "sending",
     "projects": [
       {
         "name": "GlitchAwakened/Favnyr",
