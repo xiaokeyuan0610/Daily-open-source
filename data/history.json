@@ -9157,7 +9157,7 @@
     "delivery_format_version": 6
   },
   "2026-12-02": {
-    "status": "prepared",
+    "status": "sending",
     "projects": [
       {
         "name": "thewh1teagle/vibe",
