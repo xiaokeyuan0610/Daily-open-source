@@ -8845,7 +8845,7 @@
     "delivery_format_version": 6
   },
   "2026-12-01": {
-    "status": "prepared",
+    "status": "sending",
     "projects": [
       {
         "name": "akon47/ScreenRecorder",
