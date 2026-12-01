@@ -9157,7 +9157,7 @@
     "delivery_format_version": 6
   },
   "2026-12-02": {
-    "status": "sending",
+    "status": "sent",
     "projects": [
       {
         "name": "thewh1teagle/vibe",
@@ -9456,6 +9456,8 @@
       "collected_at": "2026-12-01T19:02:32.967Z",
       "status": "empty",
       "projects": []
-    }
+    },
+    "sent_at": "2026-12-01T19:02:43.188Z",
+    "delivery_format_version": 6
   }
 }
