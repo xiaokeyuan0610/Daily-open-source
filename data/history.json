@@ -9155,5 +9155,307 @@
     },
     "sent_at": "2026-12-01T01:33:12.498Z",
     "delivery_format_version": 6
+  },
+  "2026-12-02": {
+    "status": "prepared",
+    "projects": [
+      {
+        "name": "thewh1teagle/vibe",
+        "category": "办公处理",
+        "summary": "在电脑上将音频、视频转成文字的桌面工具，支持批量转写，并可导出 TXT、SRT 等格式。转写可离线进行；摘要功能则可使用 Claude API 或本地 Ollama。",
+        "platform": "Windows、macOS、Linux",
+        "cost": "转写软件收费情况待核实；使用 Claude API 可能产生额外费用",
+        "installation": "提供下载入口，按系统下载桌面程序；具体安装步骤待核实",
+        "caution": "离线转写与调用 Claude API 生成摘要是两种不同用法；模型下载需求和硬件要求待核实。",
+        "scenario": "开完会不想反复听录音？导入录音，转成可查阅的文字。",
+        "workflow": {
+          "input": "准备会议录音",
+          "action": "导入音频并转写",
+          "output": "导出文字记录"
+        },
+        "recommendation_reason": "有明确的桌面下载入口，Windows 可用；录音转文字是常见需求，离线转写也适合在意资料隐私的人先尝试。",
+        "is_featured": true,
+        "url": "https://github.com/thewh1teagle/vibe",
+        "description": "Transcribe on your own!",
+        "license": "MIT",
+        "license_url": "https://github.com/thewh1teagle/vibe/blob/main/LICENSE",
+        "commit": "2026-12-01T18:33:02Z",
+        "commit_url": "https://github.com/thewh1teagle/vibe/commit/b47efc499d569187263ada0bcc9fe2c074b6ff71",
+        "release": {
+          "tag": "v3.3.8",
+          "date": "2026-11-21T02:32:48Z",
+          "url": "https://github.com/thewh1teagle/vibe/releases/tag/v3.3.8"
+        },
+        "readme_url": "https://github.com/thewh1teagle/vibe/blob/main/README.md"
+      },
+      {
+        "name": "sxyazi/yazi",
+        "category": "文件管理",
+        "summary": "在终端中浏览和整理文件的管理器，支持多标签页、跨目录选择、批量重命名，以及预览 PDF、压缩包等内容。",
+        "platform": "终端；资料明确提及 Windows Terminal，其他系统支持情况待核实",
+        "cost": "待核实",
+        "installation": "提供安装文档，具体安装命令待核实；需要适应终端操作，难度中等",
+        "caution": "项目标注为公开测试版，更新可能带来不兼容变化；部分预览效果取决于终端。",
+        "scenario": "要整理分散在多个目录的文件？在终端中选中文件并批量重命名。",
+        "workflow": {
+          "input": "准备待整理的文件夹",
+          "action": "浏览并批量重命名",
+          "output": "得到命名统一的文件"
+        },
+        "recommendation_reason": "适合已经使用终端、希望集中浏览和整理大量文件的人；测试版状态也说明了使用边界。",
+        "is_featured": false,
+        "url": "https://github.com/sxyazi/yazi",
+        "description": "💥 Blazing fast terminal file manager written in Rust, based on async I/O.",
+        "license": "MIT",
+        "license_url": "https://github.com/sxyazi/yazi/blob/main/LICENSE",
+        "commit": "2026-12-01T17:34:10Z",
+        "commit_url": "https://github.com/sxyazi/yazi/commit/80a63dd5dda6cf69170129dc92aff8f5b2b6401a",
+        "release": {
+          "tag": "v26.9.1",
+          "date": "2026-09-01T08:52:30Z",
+          "url": "https://github.com/sxyazi/yazi/releases/tag/v26.9.1"
+        },
+        "readme_url": "https://github.com/sxyazi/yazi/blob/main/README.md"
+      },
+      {
+        "name": "VeteranBoLuo/light-note",
+        "category": "笔记写作",
+        "summary": "浏览器中的书签与笔记工作空间，可保存网页链接、编辑富文本或 Markdown 笔记，并用标签和搜索找回资料；也提供待办和云文件功能。",
+        "platform": "网页端，提供移动端适配；具体浏览器要求待核实",
+        "cost": "资料称核心资料管理功能免费；AI 与云空间有额度限制，额外资源权益以站内说明为准",
+        "installation": "提供在线入口，打开浏览器即可使用；自行部署方式待核实",
+        "caution": "在线使用涉及把资料存入服务；保存敏感内容前，应了解账号和数据管理方式。",
+        "scenario": "收藏的文章和随手笔记找不到？集中保存，再用标签检索。",
+        "workflow": {
+          "input": "准备文章链接和笔记",
+          "action": "保存内容并添加标签",
+          "output": "得到可检索的资料"
+        },
+        "recommendation_reason": "无需先部署，书签、笔记和检索对应日常资料整理需求；免费功能与额度限制说明较清楚。",
+        "is_featured": false,
+        "url": "https://github.com/VeteranBoLuo/light-note",
+        "description": "轻笺 - 免费的书签、笔记与云文件管理平台，内置 AI 助手，支持跨设备同步｜Free bookmark, note and cloud file manager.",
+        "license": "MIT",
+        "license_url": "https://github.com/VeteranBoLuo/light-note/blob/main/LICENSE",
+        "commit": "2026-12-01T17:08:28Z",
+        "commit_url": "https://github.com/VeteranBoLuo/light-note/commit/0db457f8bf5aee03f75b67f85fffc36d24e4221c",
+        "release": null,
+        "readme_url": "https://github.com/VeteranBoLuo/light-note/blob/main/README.md"
+      },
+      {
+        "name": "InukaAsith/TwinDesk",
+        "category": "系统工具",
+        "summary": "连接多台电脑及手机的跨设备工具。资料描述可在电脑间共用鼠标和键盘，并传递剪贴板内容、文件等；提供各桌面系统的下载文件。",
+        "platform": "Windows、macOS、Linux、Android；iPhone 和 iPad 可通过网页接入",
+        "cost": "项目资料称免费；运行所需设备及网络费用另计",
+        "installation": "Windows 提供安装程序，其他桌面系统和 Android 也有下载入口；跨设备配对难度待核实",
+        "caution": "功能涉及设备连接与内容传递；不同系统的权限要求和具体功能差异待核实。",
+        "scenario": "笔记本和台式机来回切换键鼠？连接设备后共用一套键鼠。",
+        "workflow": {
+          "input": "准备两台要操作的电脑",
+          "action": "连接设备并共用键鼠",
+          "output": "在两台电脑间操作"
+        },
+        "recommendation_reason": "提供 Windows 安装程序，针对多设备办公中频繁切换键鼠的问题；建议先核对所需权限。",
+        "is_featured": false,
+        "url": "https://github.com/InukaAsith/TwinDesk",
+        "description": " All your computers and your phone/iPhone, working as one desk. Screens, apps, files, clipboard, calls, texts, notifications, mouse and keyboard, shared between Mac, Windows, Linux , Android, Web and ios / ipados . Free and open source. No account, no cloud, and no shared network needed.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/InukaAsith/TwinDesk/blob/main/LICENSE",
+        "commit": "2026-12-01T18:21:48Z",
+        "commit_url": "https://github.com/InukaAsith/TwinDesk/commit/474140ccca65159b3da9e1bfa742046d29e1f349",
+        "release": {
+          "tag": "v3.2.1",
+          "date": "2026-11-15T04:43:39Z",
+          "url": "https://github.com/InukaAsith/TwinDesk/releases/tag/v3.2.1"
+        },
+        "readme_url": "https://github.com/InukaAsith/TwinDesk/blob/main/README.md"
+      },
+      {
+        "name": "stepn1k/CapyBar",
+        "category": "系统工具",
+        "summary": "macOS 菜单栏图标管理工具，可选择隐藏不常用应用的图标，并从集中面板再次打开；也支持用快捷键搜索隐藏图标。",
+        "platform": "macOS 27",
+        "cost": "项目资料明确称免费",
+        "installation": "下载 ZIP 打开，授予辅助功能权限后选择要隐藏的应用；较容易",
+        "caution": "仅适用于资料标明的 macOS 版本；需要辅助功能权限，隐藏的是整个应用的菜单栏图标。",
+        "scenario": "菜单栏图标挤在一起？隐藏不常用图标，需要时再打开面板。",
+        "workflow": {
+          "input": "找出不常用的菜单栏图标",
+          "action": "选择应用并隐藏图标",
+          "output": "留出菜单栏空间"
+        },
+        "recommendation_reason": "安装步骤和所需权限写得清楚，适合菜单栏拥挤且系统版本符合要求的 Mac 用户。",
+        "is_featured": false,
+        "url": "https://github.com/stepn1k/CapyBar",
+        "description": "Lightweight menu bar manager for macOS 27",
+        "license": "MIT",
+        "license_url": "https://github.com/stepn1k/CapyBar/blob/main/LICENSE",
+        "commit": "2026-12-01T18:44:50Z",
+        "commit_url": "https://github.com/stepn1k/CapyBar/commit/b1dbbc62269f5c08b2084afe1dcbd54d0123b858",
+        "release": {
+          "tag": "v0.7.0",
+          "date": "2026-12-01T18:34:36Z",
+          "url": "https://github.com/stepn1k/CapyBar/releases/tag/v0.7.0"
+        },
+        "readme_url": "https://github.com/stepn1k/CapyBar/blob/main/README.md"
+      },
+      {
+        "name": "qsniyg/maxurl",
+        "category": "影音阅读",
+        "summary": "尝试从网页图片或视频的链接中找到更大或原始版本。提供多数浏览器可用的用户脚本、Firefox 扩展和网页入口。",
+        "platform": "多数支持用户脚本的浏览器；Firefox 扩展；网页端",
+        "cost": "待核实",
+        "installation": "可使用网页入口，或安装用户脚本、Firefox 扩展；用户脚本需相应浏览器环境",
+        "caution": "只能尝试查找，不能保证每张图片都有原图；网页入口受浏览器跨域限制。",
+        "scenario": "网页图片太小看不清？尝试查找它的较大版本。",
+        "workflow": {
+          "input": "准备网页中的图片链接",
+          "action": "查找较大版本链接",
+          "output": "获得可查看的图片链接"
+        },
+        "recommendation_reason": "解决查看网页缩略图时的具体问题，且有免安装的网页入口；效果取决于来源网站。",
+        "is_featured": false,
+        "url": "https://github.com/qsniyg/maxurl",
+        "description": "Finds larger/original versions of images and videos",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/qsniyg/maxurl/blob/master/LICENSE.txt",
+        "commit": "2026-12-01T13:56:54Z",
+        "commit_url": "https://github.com/qsniyg/maxurl/commit/de9c1041e93e45e5607831003dfee9749d3c04b8",
+        "release": null,
+        "readme_url": "https://github.com/qsniyg/maxurl/blob/master/README.md"
+      },
+      {
+        "name": "nextcloud/news-android",
+        "category": "影音阅读",
+        "summary": "Nextcloud News 的 Android 客户端，用于在手机上查看该服务中的订阅源、文章和文章详情。",
+        "platform": "Android；依赖 Nextcloud News 服务",
+        "cost": "客户端收费情况待核实；Nextcloud 服务的运行费用待核实",
+        "installation": "提供 F-Droid、Google Play 和项目发布页入口；安装较方便，但需已有可用的 Nextcloud News 服务",
+        "caution": "它是客户端，不是独立的订阅服务；使用前需确认服务器已提供 Nextcloud News。",
+        "scenario": "已在 Nextcloud 订阅资讯？用 Android 手机集中阅读更新。",
+        "workflow": {
+          "input": "准备已有的资讯订阅",
+          "action": "在手机上查看文章",
+          "output": "读到订阅源的新内容"
+        },
+        "recommendation_reason": "适合已有 Nextcloud News 的读者，手机客户端有明确获取入口；不适合缺少服务端的人直接使用。",
+        "is_featured": false,
+        "url": "https://github.com/nextcloud/news-android",
+        "description": "📱🗞️ Android client for the Nextcloud news/feed reader app",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/nextcloud/news-android/blob/master/LICENSE.md",
+        "commit": "2026-12-01T17:43:06Z",
+        "commit_url": "https://github.com/nextcloud/news-android/commit/9ae2f6369edaad90cf8c2ea2501fe2751fb7176a",
+        "release": {
+          "tag": "v.0.9.9.97",
+          "date": "2026-11-02T04:40:33Z",
+          "url": "https://github.com/nextcloud/news-android/releases/tag/v.0.9.9.97"
+        },
+        "readme_url": "https://github.com/nextcloud/news-android/blob/master/README.md"
+      },
+      {
+        "name": "borgbase/vykar",
+        "category": "备份同步",
+        "summary": "支持加密、去重和定期执行的备份工具，可将文件备份到本地、S3 或 SFTP 等目标，并通过桌面界面浏览快照和提取文件。",
+        "platform": "Windows、macOS、Linux",
+        "cost": "软件收费情况待核实；所选远程存储可能产生费用",
+        "installation": "提供各平台发布文件及桌面界面；需要配置备份来源和目标，难度中等",
+        "caution": "项目明确提示暂勿用于正式生产备份；重要资料应继续使用其他可靠备份方式。",
+        "scenario": "想试着为照片建立定期备份？设置来源和目标，再检查备份快照。",
+        "workflow": {
+          "input": "准备照片文件夹和备份目标",
+          "action": "执行备份并查看快照",
+          "output": "得到可浏览的备份快照"
+        },
+        "recommendation_reason": "具备桌面界面和 Windows 支持，备份流程明确；目前更适合与现有备份并行试用。",
+        "is_featured": false,
+        "url": "https://github.com/borgbase/vykar",
+        "description": "Fast, resource-efficient, deduplicated backups in Rust — with YAML config, built-in scheduling, desktop GUI, and multi-backend storage.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/borgbase/vykar/blob/main/LICENSE",
+        "commit": "2026-12-01T16:21:28Z",
+        "commit_url": "https://github.com/borgbase/vykar/commit/38a6543654678cc4a30fdcab5a89080bc1929890",
+        "release": {
+          "tag": "v0.24.0",
+          "date": "2026-11-19T15:21:25Z",
+          "url": "https://github.com/borgbase/vykar/releases/tag/v0.24.0"
+        },
+        "readme_url": "https://github.com/borgbase/vykar/blob/main/README.md"
+      },
+      {
+        "name": "chibisafe/chibisafe",
+        "category": "备份同步",
+        "summary": "自托管的文件上传与分享服务。可上传截图、视频或文档，按文件夹和标签整理，并生成单个文件或文件夹的分享链接。",
+        "platform": "自托管网页服务；访问端可使用浏览器，服务器系统要求待核实",
+        "cost": "软件收费情况待核实；自托管服务器和存储成本需自行承担",
+        "installation": "项目推荐使用 Docker 部署，需配置管理员账号和存储；有一定难度",
+        "caution": "分享链接可能让他人访问文件；部署时应妥善设置访问权限、上传规则和备份。",
+        "scenario": "要把一组截图发给同事？上传到自己的服务，分享文件夹链接。",
+        "workflow": {
+          "input": "准备要分享的截图",
+          "action": "上传并生成分享链接",
+          "output": "得到可发送的链接"
+        },
+        "recommendation_reason": "文件上传、整理和链接分享的用途明确；适合愿意自行维护服务的人。",
+        "is_featured": false,
+        "url": "https://github.com/chibisafe/chibisafe",
+        "description": "Blazing fast file vault written in TypeScript! 🚀",
+        "license": "MIT",
+        "license_url": "https://github.com/chibisafe/chibisafe/blob/master/LICENSE",
+        "commit": "2026-12-01T17:53:35Z",
+        "commit_url": "https://github.com/chibisafe/chibisafe/commit/23f4e332f5187537d77ffd5fefadc6544a53a855",
+        "release": {
+          "tag": "v6.7.0",
+          "date": "2026-10-22T09:31:36Z",
+          "url": "https://github.com/chibisafe/chibisafe/releases/tag/v6.7.0"
+        },
+        "readme_url": "https://github.com/chibisafe/chibisafe/blob/master/README.md"
+      },
+      {
+        "name": "Taiizor/Sucrose",
+        "category": "设计创作",
+        "summary": "Windows 桌面动态壁纸工具，可选用社区壁纸，也可制作自定义壁纸；支持多显示器，并能在全屏应用运行或使用电池时暂停壁纸。",
+        "platform": "Windows",
+        "cost": "项目资料明确称全部功能免费",
+        "installation": "提供项目发布页下载入口；具体安装步骤待核实",
+        "caution": "动态壁纸会使用系统资源；网页壁纸和社区内容的来源值得留意。",
+        "scenario": "想让双屏桌面更有变化？选择或制作壁纸应用到显示器。",
+        "workflow": {
+          "input": "准备喜欢的壁纸素材",
+          "action": "制作并应用桌面壁纸",
+          "output": "得到自定义桌面"
+        },
+        "recommendation_reason": "Windows 可用，既能直接选壁纸，也能自行制作；适合希望调整桌面外观的人。",
+        "is_featured": false,
+        "url": "https://github.com/Taiizor/Sucrose",
+        "description": "Sucrose is a versatile wallpaper engine that brings life to your desktop with a wide range of interactive wallpapers.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/Taiizor/Sucrose/blob/develop/LICENSE",
+        "commit": "2026-12-01T17:00:00Z",
+        "commit_url": "https://github.com/Taiizor/Sucrose/commit/daaa61921210bdfdb9da3cbade171c749d2b24c9",
+        "release": {
+          "tag": "v26.11.22.0",
+          "date": "2026-11-21T22:20:32Z",
+          "url": "https://github.com/Taiizor/Sucrose/releases/tag/v26.11.22.0"
+        },
+        "readme_url": "https://github.com/Taiizor/Sucrose/blob/develop/.github/README.md"
+      }
+    ],
+    "editorial_version": 2,
+    "generated_at": "2026-12-01T19:02:24.492Z",
+    "architecture": {
+      "version": 2,
+      "collected_at": "2026-12-01T19:02:24.492Z",
+      "status": "empty",
+      "projects": []
+    },
+    "trending": {
+      "version": 2,
+      "source": "https://github.com/trending?since=daily",
+      "collected_at": "2026-12-01T19:02:32.967Z",
+      "status": "empty",
+      "projects": []
+    }
   }
 }
