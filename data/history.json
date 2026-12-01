@@ -8845,7 +8845,7 @@
     "delivery_format_version": 6
   },
   "2026-12-01": {
-    "status": "sending",
+    "status": "sent",
     "projects": [
       {
         "name": "akon47/ScreenRecorder",
@@ -9152,6 +9152,8 @@
       "collected_at": "2026-12-01T01:33:04.404Z",
       "status": "empty",
       "projects": []
-    }
+    },
+    "sent_at": "2026-12-01T01:33:12.498Z",
+    "delivery_format_version": 6
   }
 }
