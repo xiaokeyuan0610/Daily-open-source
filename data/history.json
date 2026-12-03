@@ -9461,7 +9461,7 @@
     "delivery_format_version": 6
   },
   "2026-12-03": {
-    "status": "sending",
+    "status": "sent",
     "projects": [
       {
         "name": "onemnemo/mnemo",
@@ -9768,6 +9768,8 @@
       "collected_at": "2026-12-03T00:14:49.871Z",
       "status": "empty",
       "projects": []
-    }
+    },
+    "sent_at": "2026-12-03T00:14:59.517Z",
+    "delivery_format_version": 6
   }
 }
