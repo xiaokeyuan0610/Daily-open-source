@@ -9459,5 +9459,315 @@
     },
     "sent_at": "2026-12-01T19:02:43.188Z",
     "delivery_format_version": 6
+  },
+  "2026-12-03": {
+    "status": "prepared",
+    "projects": [
+      {
+        "name": "onemnemo/mnemo",
+        "category": "笔记写作",
+        "summary": "Mnemo 把笔记、抽认卡和思维导图放在同一个桌面资料库中。可以记录课程内容，再制作卡片复习；笔记支持导出为 Markdown 或 PDF，抽认卡支持与 Anki、CSV 互相导入导出。",
+        "platform": "Windows 10/11 x64、macOS Apple 芯片、Linux x64",
+        "cost": "README 称软件免费；其他相关费用待核实",
+        "installation": "从发行页下载 Windows 安装包或便携压缩包；安装较容易，部分 Windows 系统需要另装 WebView2",
+        "caution": "项目仍处于测试阶段，重要资料应另行备份；Windows 安装包尚未签名。",
+        "scenario": "复习时笔记和卡片分散？把课堂笔记整理成同一资料库中的复习卡片。",
+        "workflow": {
+          "input": "准备课堂笔记",
+          "action": "整理笔记并制作抽认卡",
+          "output": "得到可反复复习的卡片"
+        },
+        "recommendation_reason": "有直接可用的 Windows 安装包，笔记与复习卡片能解决连贯的学习需求；资料也明确说明了测试状态和依赖，适合先从非关键资料试用。",
+        "is_featured": true,
+        "url": "https://github.com/onemnemo/mnemo",
+        "description": "Mnemo is a free, open-source study application built with Photino X and .NET 10, designed to help students, researchers, and lifelong learners master any subject.",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/onemnemo/mnemo/blob/main/LICENSE",
+        "commit": "2026-12-02T21:34:26Z",
+        "commit_url": "https://github.com/onemnemo/mnemo/commit/29fd0a0357eed2ca3f6e76aee852352899c68aef",
+        "release": {
+          "tag": "v0.9.1",
+          "date": "2026-12-02T22:58:44Z",
+          "url": "https://github.com/onemnemo/mnemo/releases/tag/v0.9.1"
+        },
+        "readme_url": "https://github.com/onemnemo/mnemo/blob/main/README.md"
+      },
+      {
+        "name": "DeputyRoller/Czkawka",
+        "category": "文件管理",
+        "summary": "Czkawka 用于扫描重复文件、相似照片、空文件夹和占空间的大文件。图形界面可查看扫描结果并选择要处理的项目，适合先找出空间被哪些文件占用。",
+        "platform": "提供 Windows 10/11 版本；其他平台待核实",
+        "cost": "README 称无付费版本；具体发行包收费情况待核实",
+        "installation": "README 描述提供 Windows 安装包和便携压缩包；下载后安装或解压使用，难度较低",
+        "caution": "这是非原作者仓库；下载前应核对项目来源与发行文件。相似照片不一定是重复文件，删除前逐项预览并保留备份。",
+        "scenario": "照片文件夹快占满硬盘？扫描重复项，确认后再清理。",
+        "workflow": {
+          "input": "准备要清理的照片文件夹",
+          "action": "扫描并预览重复照片",
+          "output": "得到待清理文件清单"
+        },
+        "recommendation_reason": "重复文件和大文件扫描对应常见的硬盘空间问题，并提供图形界面；但该候选是衍生仓库，需先核对下载来源。",
+        "is_featured": false,
+        "url": "https://github.com/DeputyRoller/Czkawka",
+        "description": "Fast, portable cleaner for Windows. Finds duplicate files, similar images and videos, duplicate music, empty folders, broken symlinks and big files. GUI (Krokiet) plus CLI in the portable build.",
+        "license": "MIT",
+        "license_url": "https://github.com/DeputyRoller/Czkawka/blob/main/LICENSE",
+        "commit": "2026-12-03T00:07:57Z",
+        "commit_url": "https://github.com/DeputyRoller/Czkawka/commit/c181c880bf52b3ebfba3ca0aad3c5b90175bd7fb",
+        "release": {
+          "tag": "9.0.0",
+          "date": "2026-12-02T22:01:48Z",
+          "url": "https://github.com/DeputyRoller/Czkawka/releases/tag/9.0.0"
+        },
+        "readme_url": "https://github.com/DeputyRoller/Czkawka/blob/main/README.md"
+      },
+      {
+        "name": "hyperfield/ai-file-sorter",
+        "category": "文件管理",
+        "summary": "AI File Sorter 是桌面文件整理工具，可根据图片或受支持文档的内容提出分类、重命名建议，也能利用音视频文件已有的元数据建议名称。用户可先审阅和修改建议，再决定是否整理到目标文件夹。",
+        "platform": "Windows、macOS、Linux",
+        "cost": "待核实；使用远程模型可能产生额外费用",
+        "installation": "资料确认是跨平台桌面应用；具体安装包形式与安装难度待核实，使用前还需选择本地或远程模型",
+        "caution": "确认建议后才会改动文件，仍应先备份。选用远程模型会向所配服务器发送分析数据；启用照片地点查询会发送经取整的 GPS 坐标。",
+        "scenario": "下载文件夹里文件名混乱？先审阅分类和改名建议，再整理文件。",
+        "workflow": {
+          "input": "准备混乱的下载文件夹",
+          "action": "生成并审核分类建议",
+          "output": "得到整理后的文件目录"
+        },
+        "recommendation_reason": "把改名和分类放在用户确认之后，适合整理积攒的杂乱文件；模型选择及数据去向需要先看清。",
+        "is_featured": false,
+        "url": "https://github.com/hyperfield/ai-file-sorter",
+        "description": "Cross-platform desktop application for content-aware file organization and renaming. Supports local and remote LLMs, preview-based workflows, and fully user-controlled changes.",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/hyperfield/ai-file-sorter/blob/main/LICENSE",
+        "commit": "2026-11-21T17:14:00Z",
+        "commit_url": "https://github.com/hyperfield/ai-file-sorter/commit/60f57f8cb2062d3166311eb47bba372084c94299",
+        "release": {
+          "tag": "v2.0.0",
+          "date": "2026-11-19T20:38:17Z",
+          "url": "https://github.com/hyperfield/ai-file-sorter/releases/tag/v2.0.0"
+        },
+        "readme_url": "https://github.com/hyperfield/ai-file-sorter/blob/main/README.md"
+      },
+      {
+        "name": "TeacherPinpoint/LocalSend",
+        "category": "备份同步",
+        "summary": "LocalSend 用于同一局域网内的设备间传输文件和文字。两端选择设备并确认后，可直接传送照片、文档等内容，不需要把文件先放到网盘。",
+        "platform": "README 提及 Windows、macOS、Linux、Android 和 iOS 客户端；该仓库具体提供的发行包待核实",
+        "cost": "待核实",
+        "installation": "README 描述提供 Windows 安装包和便携压缩包；两台设备需具备可用客户端，首次使用可能需要允许专用网络通信",
+        "caution": "这是非原作者仓库，下载前应核对来源。设备需能在同一局域网内互相发现；访客网络隔离或防火墙可能阻止传输。",
+        "scenario": "手机照片要发到电脑？让两台设备接入同一网络，选中照片直接传送。",
+        "workflow": {
+          "input": "准备手机里的照片",
+          "action": "选中电脑并发送照片",
+          "output": "在电脑上收到照片"
+        },
+        "recommendation_reason": "解决手机与电脑之间临时传文件的问题，无须先经过网盘；使用前应核实此衍生仓库的发行文件。",
+        "is_featured": false,
+        "url": "https://github.com/TeacherPinpoint/LocalSend",
+        "description": "Open-source AirDrop alternative. Encrypted device-to-device transfers over the local network — no server, no account, no size limit. Windows installer and portable build.",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/TeacherPinpoint/LocalSend/blob/main/LICENSE",
+        "commit": "2026-12-03T00:07:35Z",
+        "commit_url": "https://github.com/TeacherPinpoint/LocalSend/commit/cdd30aa6dae7f8a438a4b8af2c03483d76042906",
+        "release": {
+          "tag": "2.1.0",
+          "date": "2026-12-02T22:06:51Z",
+          "url": "https://github.com/TeacherPinpoint/LocalSend/releases/tag/2.1.0"
+        },
+        "readme_url": "https://github.com/TeacherPinpoint/LocalSend/blob/main/README.md"
+      },
+      {
+        "name": "borgmatic-collective/borgmatic",
+        "category": "备份同步",
+        "summary": "borgmatic 是由配置文件驱动的备份工具，基于 Borg Backup，可指定来源目录、备份仓库和保留策略，也支持备份数据库及检查备份仓库。更适合愿意维护备份配置的用户。",
+        "platform": "README 展示服务器和工作站用途及类 Unix 路径示例；具体支持平台待核实",
+        "cost": "软件及远程存储服务的费用待核实",
+        "installation": "需要准备 Borg Backup 并编写配置文件；具体安装命令在所给资料中未见，安装难度较高",
+        "caution": "仓库标注为镜像；重要数据应同时保留独立副本，并定期验证备份能否恢复。远程存储或监控服务可能另有费用。",
+        "scenario": "担心电脑资料误删？配置定期备份和保留策略，留存可恢复的副本。",
+        "workflow": {
+          "input": "准备资料目录和备份位置",
+          "action": "配置备份与保留策略",
+          "output": "得到按策略留存的备份"
+        },
+        "recommendation_reason": "能把目录选择、保留周期和备份检查集中配置，适合有持续备份需求且愿意学习配置的用户。",
+        "is_featured": false,
+        "url": "https://github.com/borgmatic-collective/borgmatic",
+        "description": "Mirror of borgmatic: Simple, configuration-driven backup software for servers and workstations",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/borgmatic-collective/borgmatic/blob/main/LICENSE",
+        "commit": "2026-12-02T21:42:21Z",
+        "commit_url": "https://github.com/borgmatic-collective/borgmatic/commit/844f898848673bb1fe9faa573ba02595b76c1636",
+        "release": {
+          "tag": "2.2.1",
+          "date": "2026-11-28T20:15:19Z",
+          "url": "https://github.com/borgmatic-collective/borgmatic/releases/tag/2.2.1"
+        },
+        "readme_url": "https://github.com/borgmatic-collective/borgmatic/blob/main/README.md"
+      },
+      {
+        "name": "Athou/commafeed",
+        "category": "影音阅读",
+        "summary": "CommaFeed 是 RSS 阅读器，可集中订阅网站更新，提供多种阅读布局、移动端适配和 OPML 导入导出。既有公开实例，也可自行部署。",
+        "platform": "浏览器访问；README 还说明提供 Windows x64、Linux x64 和 Linux ARM64 原生服务端包",
+        "cost": "README 称公开实例免费但有使用限制；自托管成本取决于部署方式，所列第三方托管服务收费",
+        "installation": "使用公开实例可直接在浏览器访问；自托管可选 Docker 或发行包，需具备基本部署能力",
+        "caution": "公开实例和自托管实例的数据存放位置不同；订阅前应了解公开实例的限制。原生包是服务端，不是普通桌面阅读器。",
+        "scenario": "每天逐个打开网站看更新？订阅它们的 RSS，在一个页面集中阅读。",
+        "workflow": {
+          "input": "准备常看网站的订阅地址",
+          "action": "添加订阅并浏览新文章",
+          "output": "得到集中显示的更新列表"
+        },
+        "recommendation_reason": "公开实例降低了开始使用的门槛，OPML 导入导出也方便迁移已有订阅。",
+        "is_featured": false,
+        "url": "https://github.com/Athou/commafeed",
+        "description": "Google Reader inspired self-hosted personal RSS reader.",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/Athou/commafeed/blob/master/LICENSE",
+        "commit": "2026-12-02T09:13:16Z",
+        "commit_url": "https://github.com/Athou/commafeed/commit/a5fee58a1fc1f4d37906e6952fde488b0c791028",
+        "release": {
+          "tag": "7.6.2",
+          "date": "2026-12-02T09:27:00Z",
+          "url": "https://github.com/Athou/commafeed/releases/tag/7.6.2"
+        },
+        "readme_url": "https://github.com/Athou/commafeed/blob/master/README.md"
+      },
+      {
+        "name": "RSS-Bridge/rss-bridge",
+        "category": "影音阅读",
+        "summary": "RSS-Bridge 为部分没有提供 RSS 的网站生成订阅源，也能按关键词过滤或合并订阅源。生成的地址可交给现有 RSS 阅读器使用。",
+        "platform": "通过浏览器使用公开实例，或部署在支持 PHP 的网站服务器上；Windows 本地部署方式待核实",
+        "cost": "公开实例及自托管所需服务器的费用待核实",
+        "installation": "可先使用资料列出的公开实例；自行部署需要 PHP 7.4 或更新版本和网站运行环境，难度中等",
+        "caution": "并非所有网站都有可用的桥接规则；目标网站改版或限制访问时，生成的订阅源可能失效。公开实例的可用性待核实。",
+        "scenario": "常看的网站没有 RSS？尝试生成订阅地址，再放进阅读器查看更新。",
+        "workflow": {
+          "input": "准备想订阅的网站",
+          "action": "选择对应桥接规则",
+          "output": "得到可尝试订阅的源地址"
+        },
+        "recommendation_reason": "补足普通 RSS 阅读器无法直接订阅的网站；已有公开实例可供尝试，但效果取决于对应网站。",
+        "is_featured": false,
+        "url": "https://github.com/RSS-Bridge/rss-bridge",
+        "description": "The RSS feed for websites missing it",
+        "license": "Unlicense",
+        "license_url": "https://github.com/RSS-Bridge/rss-bridge/blob/master/UNLICENSE",
+        "commit": "2026-12-02T21:36:53Z",
+        "commit_url": "https://github.com/RSS-Bridge/rss-bridge/commit/28a52964ee54158ae70c1270b9d66eeaa537a5a4",
+        "release": {
+          "tag": "2025-08-05",
+          "date": "2025-08-05T17:52:31Z",
+          "url": "https://github.com/RSS-Bridge/rss-bridge/releases/tag/2025-08-05"
+        },
+        "readme_url": "https://github.com/RSS-Bridge/rss-bridge/blob/master/README.md"
+      },
+      {
+        "name": "DeepNotesApp/DeepNotes",
+        "category": "笔记写作",
+        "summary": "DeepNotes 提供无限画布和多层页面，适合以空间布局整理概念或项目资料。README 还描述了端到端加密及实时协作能力。",
+        "platform": "提供网页应用相关说明；Windows 可通过浏览器使用的具体条件待核实",
+        "cost": "待核实",
+        "installation": "资料给出开发环境和自托管线索；自行部署需要 Node.js、pnpm、Docker 等，普通用户的直接安装方式待核实",
+        "caution": "所给安装步骤主要面向开发和自托管，不宜当作免配置桌面软件；协作和加密功能的实际使用条件待核实。",
+        "scenario": "一个主题的想法越记越乱？在画布上分组，并用嵌套页面展开细节。",
+        "workflow": {
+          "input": "准备主题和零散想法",
+          "action": "在画布上整理并嵌套页面",
+          "output": "得到分层的主题笔记"
+        },
+        "recommendation_reason": "画布与嵌套页面适合整理难以写成线性提纲的内容，但部署门槛高于常规笔记软件。",
+        "is_featured": false,
+        "url": "https://github.com/DeepNotesApp/DeepNotes",
+        "description": "End-to-end encrypted visual note-taking tool with deep page navigation. ",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/DeepNotesApp/DeepNotes/blob/dev/LICENSE",
+        "commit": "2026-12-02T22:40:45Z",
+        "commit_url": "https://github.com/DeepNotesApp/DeepNotes/commit/ef408a41697ae7050ee4bd158fa4cb0213f5de57",
+        "release": {
+          "tag": "v1.0.25",
+          "date": "2024-02-02T15:38:41Z",
+          "url": "https://github.com/DeepNotesApp/DeepNotes/releases/tag/v1.0.25"
+        },
+        "readme_url": "https://github.com/DeepNotesApp/DeepNotes/blob/dev/README.md"
+      },
+      {
+        "name": "microsoft/markitdown",
+        "category": "办公处理",
+        "summary": "MarkItDown 是将 PDF、Word、Excel、PowerPoint 等文件转换为 Markdown 的 Python 工具，侧重保留标题、列表、表格等文本结构，便于后续检索或文本分析。",
+        "platform": "需 Python 3.10 至 3.14；具体操作系统支持范围待核实",
+        "cost": "工具使用费用待核实；图片描述、语音转写等依赖在线服务的功能可能产生额外费用",
+        "installation": "通过 pip 安装，并按文件类型选择可选依赖；需使用命令行，难度中等",
+        "caution": "输出不是为高保真排版而设计；处理不可信文件时应注意其进程可访问的资源。图片描述和语音转写并非纯离线功能。",
+        "scenario": "要从演示文稿整理文字？转换为 Markdown，再编辑其中的标题和段落。",
+        "workflow": {
+          "input": "准备一份演示文稿",
+          "action": "转换为 Markdown",
+          "output": "得到可编辑的文本文件"
+        },
+        "recommendation_reason": "支持多种常见办公格式，适合把资料转成便于整理的文本；需要接受命令行操作和排版损失。",
+        "is_featured": false,
+        "url": "https://github.com/microsoft/markitdown",
+        "description": "Python tool for converting files and office documents to Markdown.",
+        "license": "MIT",
+        "license_url": "https://github.com/microsoft/markitdown/blob/main/LICENSE",
+        "commit": "2026-12-02T23:48:26Z",
+        "commit_url": "https://github.com/microsoft/markitdown/commit/71e81487f3ee23ac68026153e58ee102cc9d1ab7",
+        "release": {
+          "tag": "v0.1.9",
+          "date": "2026-10-21T19:40:32Z",
+          "url": "https://github.com/microsoft/markitdown/releases/tag/v0.1.9"
+        },
+        "readme_url": "https://github.com/microsoft/markitdown/blob/main/README.md"
+      },
+      {
+        "name": "Daminoup88/WattSeal",
+        "category": "系统工具",
+        "summary": "WattSeal 显示电脑实时功耗，并按组件或应用展示功耗信息；还提供历史图表，以及基于电价等信息的用电成本估算。",
+        "platform": "Windows x64、Linux x64、macOS Apple 芯片",
+        "cost": "待核实",
+        "installation": "README 提供 Windows 单文件可执行程序、Linux AppImage 和 macOS DMG；下载后运行，难度较低",
+        "caution": "分应用功耗和电费属于估算信息，不能直接等同电表读数；不同设备上的数据准确度待核实。",
+        "scenario": "想知道电脑待机时谁在耗电？查看应用功耗列表，找出需要排查的程序。",
+        "workflow": {
+          "input": "准备正在运行的电脑",
+          "action": "查看实时及分应用功耗",
+          "output": "得到耗电排查线索"
+        },
+        "recommendation_reason": "单文件启动方便，能把不易察觉的后台耗电转成可查看的线索；估算结果仍需谨慎解读。",
+        "is_featured": false,
+        "url": "https://github.com/Daminoup88/WattSeal",
+        "description": "Real-time PC power consumption monitor - see watts per app & per component, track your carbon footprint & electricity cost.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/Daminoup88/WattSeal/blob/main/LICENSE",
+        "commit": "2026-12-02T19:39:54Z",
+        "commit_url": "https://github.com/Daminoup88/WattSeal/commit/4a3bf9848a6bbf84025dac50d2d59f6fe5f61ed9",
+        "release": {
+          "tag": "v1.1.1",
+          "date": "2026-12-02T21:02:54Z",
+          "url": "https://github.com/Daminoup88/WattSeal/releases/tag/v1.1.1"
+        },
+        "readme_url": "https://github.com/Daminoup88/WattSeal/blob/main/README.md"
+      }
+    ],
+    "editorial_version": 2,
+    "generated_at": "2026-12-03T00:14:42.490Z",
+    "architecture": {
+      "version": 2,
+      "collected_at": "2026-12-03T00:14:42.490Z",
+      "status": "empty",
+      "projects": []
+    },
+    "trending": {
+      "version": 2,
+      "source": "https://github.com/trending?since=daily",
+      "collected_at": "2026-12-03T00:14:49.871Z",
+      "status": "empty",
+      "projects": []
+    }
   }
 }
