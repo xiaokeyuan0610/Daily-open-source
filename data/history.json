@@ -9773,7 +9773,7 @@
     "delivery_format_version": 6
   },
   "2026-12-04": {
-    "status": "sending",
+    "status": "sent",
     "projects": [
       {
         "name": "ryanlua/aura-click",
@@ -10076,6 +10076,8 @@
       "collected_at": "2026-12-04T01:33:19.989Z",
       "status": "empty",
       "projects": []
-    }
+    },
+    "sent_at": "2026-12-04T01:33:26.174Z",
+    "delivery_format_version": 6
   }
 }
