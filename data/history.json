@@ -9771,5 +9771,311 @@
     },
     "sent_at": "2026-12-03T00:14:59.517Z",
     "delivery_format_version": 6
+  },
+  "2026-12-04": {
+    "status": "prepared",
+    "projects": [
+      {
+        "name": "ryanlua/aura-click",
+        "category": "系统工具",
+        "summary": "Aura Click 是 Windows 自动点击工具，可用快捷键启动或停止鼠标点击，并调整点击间隔与点击类型。适合重复点击同一位置的操作。",
+        "platform": "Windows",
+        "cost": "收费情况待核实",
+        "installation": "可从 Microsoft Store 安装，或下载发布页的安装文件；较容易",
+        "caution": "目前处于公开预览阶段；使用前确认点击位置，避免误操作。",
+        "scenario": "需要反复点击同一个按钮？设好间隔后用快捷键控制点击。",
+        "workflow": {
+          "input": "确定按钮位置和点击间隔",
+          "action": "设置点击方式并按快捷键",
+          "output": "完成重复点击"
+        },
+        "recommendation_reason": "Windows 用户可直接通过商店安装，用途明确，设置快捷键和间隔后即可尝试。",
+        "is_featured": true,
+        "url": "https://github.com/ryanlua/aura-click",
+        "description": "A modern, high-performance auto clicker for Windows",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/ryanlua/aura-click/blob/main/COPYING.md",
+        "commit": "2026-12-03T21:14:29Z",
+        "commit_url": "https://github.com/ryanlua/aura-click/commit/86a263fd16d7c1e1fe9def85bb81f39676377f85",
+        "release": {
+          "tag": "v0.0.1.0",
+          "date": "2026-10-31T02:34:47Z",
+          "url": "https://github.com/ryanlua/aura-click/releases/tag/v0.0.1.0"
+        },
+        "readme_url": "https://github.com/ryanlua/aura-click/blob/main/README.md"
+      },
+      {
+        "name": "lanxiuyun/Catrace",
+        "category": "系统工具",
+        "summary": "Catrace 用桌面小窗显示提醒，内置久坐提醒，也支持定时提醒。它会参考键鼠活动和系统声音判断活跃状态；其他小窗内容可通过插件扩展。",
+        "platform": "Windows、macOS、Linux",
+        "cost": "项目说明为免费；其他相关服务费用待核实",
+        "installation": "从发布页下载对应系统版本；插件可从文件夹或 ZIP 安装，难度较低",
+        "caution": "部分展示的小窗能力依赖额外插件；活动判断会使用键鼠及系统声音状态。",
+        "scenario": "工作时总忘记起身？让小窗在久坐后提醒休息。",
+        "workflow": {
+          "input": "确定希望连续工作的时长",
+          "action": "启用久坐提醒并设置时长",
+          "output": "工作一段时间后收到提醒"
+        },
+        "recommendation_reason": "跨平台且提供明确的久坐提醒用途，发布页可下载，适合长期伏案的人。",
+        "is_featured": false,
+        "url": "https://github.com/lanxiuyun/Catrace",
+        "description": "Catrace: Every notify is a Plugin! Catrace 是一个桌面小窗系统，由插件决定小窗的展示方式与交互形式。 VSCode 提供代码视窗，插件提供能力；Catrace 提供小窗视窗，插件提供内容。久坐提醒是 Catrace 的首个插件，未来还将有更多能力以插件的形式接入。",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/lanxiuyun/Catrace/blob/main/LICENSE",
+        "commit": "2026-12-04T01:29:50Z",
+        "commit_url": "https://github.com/lanxiuyun/Catrace/commit/35cf282fb4e51bf3894c9e6273513d803cde3903",
+        "release": {
+          "tag": "v26.12.1",
+          "date": "2026-12-01T14:07:14Z",
+          "url": "https://github.com/lanxiuyun/Catrace/releases/tag/v26.12.1"
+        },
+        "readme_url": "https://github.com/lanxiuyun/Catrace/blob/main/README.md"
+      },
+      {
+        "name": "lgse/strata",
+        "category": "文件管理",
+        "summary": "Strata 是面向 Linux 桌面的文件管理器，提供分栏、图标和列表视图，可按文件名或路径搜索，并预览图片、PDF、文本及部分音视频文件。",
+        "platform": "兼容 GTK4 的 Linux 桌面环境",
+        "cost": "待核实",
+        "installation": "文档提供 Fedora、Nix 等安装方式；需按发行版选择，难度中等",
+        "caution": "不支持 Windows；远程共享位置尚未纳入全局搜索，索引未完成时结果可能不全。",
+        "scenario": "资料散在多个文件夹？按名称搜索，再用预览确认文件。",
+        "workflow": {
+          "input": "记下文件名中的几个字",
+          "action": "搜索文件并查看预览",
+          "output": "找到要打开的文件"
+        },
+        "recommendation_reason": "搜索、预览和文件浏览都服务于找资料这一常见问题；适合 Linux 用户。",
+        "is_featured": false,
+        "url": "https://github.com/lgse/strata",
+        "description": "The best file manager on Linux",
+        "license": "MIT",
+        "license_url": "https://github.com/lgse/strata/blob/main/LICENSE",
+        "commit": "2026-11-27T17:47:48Z",
+        "commit_url": "https://github.com/lgse/strata/commit/53fbf4034631a59da34fa904a63e5d319ac5734d",
+        "release": {
+          "tag": "v1.2.2",
+          "date": "2026-11-24T17:31:32Z",
+          "url": "https://github.com/lgse/strata/releases/tag/v1.2.2"
+        },
+        "readme_url": "https://github.com/lgse/strata/blob/main/README.md"
+      },
+      {
+        "name": "ArchiveBox/electron-archivebox",
+        "category": "备份同步",
+        "summary": "ArchiveBox Desktop 可将网页内容保存到自己的电脑，以便网页改动或消失后查看留存副本。它支持批量添加网址、按标签整理，以及搜索和浏览已保存页面。",
+        "platform": "Windows、Linux、macOS",
+        "cost": "软件及所需 Docker 环境的具体费用待核实",
+        "installation": "先安装并启动 Docker，再从发布页下载安装程序；首次运行需创建管理员账户，难度中等",
+        "caution": "运行时需保持 Docker 启动；安装包未签名，首次打开可能需要系统确认。保存新网页需要网络连接。",
+        "scenario": "担心参考网页以后被改掉？保存一份本地副本备查。",
+        "workflow": {
+          "input": "准备要留存的网页地址",
+          "action": "添加网址并启动归档",
+          "output": "得到可再次查看的网页副本"
+        },
+        "recommendation_reason": "能解决网页资料失效的问题，提供 Windows 安装包；需接受 Docker 安装步骤。",
+        "is_featured": false,
+        "url": "https://github.com/ArchiveBox/electron-archivebox",
+        "description": "⚛️ Windows & Linux ArchiveBox Desktop App (powered by Electron + Docker Desktop).",
+        "license": "MIT",
+        "license_url": "https://github.com/ArchiveBox/electron-archivebox/blob/main/LICENSE",
+        "commit": "2026-12-04T00:33:04Z",
+        "commit_url": "https://github.com/ArchiveBox/electron-archivebox/commit/17751a0fa79cd72d4d53ff98c9d8e54a949388ab",
+        "release": {
+          "tag": "v1.13.241",
+          "date": "2026-12-04T00:06:32Z",
+          "url": "https://github.com/ArchiveBox/electron-archivebox/releases/tag/v1.13.241"
+        },
+        "readme_url": "https://github.com/ArchiveBox/electron-archivebox/blob/main/README.md"
+      },
+      {
+        "name": "michaelwilhelmsen/humla",
+        "category": "笔记写作",
+        "summary": "Humla 是 macOS 会议笔记应用，可同时录制麦克风与电脑声音，将会议转成文字、区分发言人，并结合手写笔记生成摘要。转写和摘要可选本地方案。",
+        "platform": "macOS 13 及以上；推荐 Apple Silicon",
+        "cost": "本地应用免费；可选团队云同步付费，外部转写或模型服务费用取决于所选服务",
+        "installation": "从发布页下载 macOS 版本；本地模型或外部服务需另行配置，难度中等",
+        "caution": "录制会议前应征得相关人员同意；选用云端转写或摘要服务时，内容可能发送给所选提供商。",
+        "scenario": "开会时记不全发言？边做笔记边录音，会后生成摘要。",
+        "workflow": {
+          "input": "准备参加的会议和笔记",
+          "action": "录音、转写并生成摘要",
+          "output": "得到结合笔记的会议摘要"
+        },
+        "recommendation_reason": "从录音到摘要覆盖完整会议记录流程，且明确提供本地处理选项。",
+        "is_featured": false,
+        "url": "https://github.com/michaelwilhelmsen/humla",
+        "description": "Open-source AI meeting notes for Mac. Records mic + system audio with no bot, transcribes on-device or via OpenAI / Deepgram / Groq, identifies speakers offline, and writes summaries that fuse your notes with the transcript. Ask your notes and get cited answers. Tauri 2 + Rust + Swift.",
+        "license": "MIT",
+        "license_url": "https://github.com/michaelwilhelmsen/humla/blob/main/LICENSE",
+        "commit": "2026-12-03T21:57:55Z",
+        "commit_url": "https://github.com/michaelwilhelmsen/humla/commit/385db3cfd0b173fcff76799c0ecb5a34bbf07b54",
+        "release": {
+          "tag": "v0.84.0",
+          "date": "2026-12-03T13:04:49Z",
+          "url": "https://github.com/michaelwilhelmsen/humla/releases/tag/v0.84.0"
+        },
+        "readme_url": "https://github.com/michaelwilhelmsen/humla/blob/main/README.md"
+      },
+      {
+        "name": "zhangboheng/Easy-Web-TV-M3u8",
+        "category": "影音阅读",
+        "summary": "Easy-Web-TV-M3u8 是网页影音与阅读平台，可查找并播放播客、电台及支持的在线视频，也提供小说、漫画阅读入口和收藏、播放记录等功能。",
+        "platform": "网页；提供适配移动设备的界面",
+        "cost": "项目及第三方内容来源的费用待核实",
+        "installation": "可先使用项目提供的在线演示；自行部署方式及难度需查看项目说明",
+        "caution": "播放与阅读依赖具体内容来源；应自行确认来源是否可用及是否有权使用。",
+        "scenario": "想在一个页面收听播客和电台？搜索节目并收藏常听内容。",
+        "workflow": {
+          "input": "准备想听的播客名称",
+          "action": "搜索节目并选择播放",
+          "output": "听到所选播客节目"
+        },
+        "recommendation_reason": "有在线演示可供了解界面，播客搜索与播放是清楚的日常用途。",
+        "is_featured": false,
+        "url": "https://github.com/zhangboheng/Easy-Web-TV-M3u8",
+        "description": "Easy way to listen to podcasts or music or radio stations, watch movies, series, animes, shows, porn or IPTV, read novel or manga books and play games on the website.",
+        "license": "MPL-2.0",
+        "license_url": "https://github.com/zhangboheng/Easy-Web-TV-M3u8/blob/main/LICENSE",
+        "commit": "2026-12-04T00:21:00Z",
+        "commit_url": "https://github.com/zhangboheng/Easy-Web-TV-M3u8/commit/69a86811a01145d93326d4f1caebca433765a33d",
+        "release": {
+          "tag": "v8.6.5",
+          "date": "2026-12-04T00:22:22Z",
+          "url": "https://github.com/zhangboheng/Easy-Web-TV-M3u8/releases/tag/v8.6.5"
+        },
+        "readme_url": "https://github.com/zhangboheng/Easy-Web-TV-M3u8/blob/main/README.md"
+      },
+      {
+        "name": "stevebauman/showcode",
+        "category": "设计创作",
+        "summary": "Showcode 用于制作代码图片，适合在文章或分享材料中展示代码片段。项目提供独立桌面应用，也提供 API。",
+        "platform": "桌面应用支持的具体操作系统待核实；另提供 API",
+        "cost": "项目说明桌面应用和 API 可免费使用；具体使用限制待核实",
+        "installation": "可从项目提供的桌面下载页面获取应用；对应系统安装细节待核实",
+        "caution": "资料未明确列出桌面版支持的系统及图片样式选项。",
+        "scenario": "写教程需要展示代码？把代码片段制作成图片插入文章。",
+        "workflow": {
+          "input": "准备要展示的代码片段",
+          "action": "用 Showcode 制作代码图片",
+          "output": "得到可用于文章的图片"
+        },
+        "recommendation_reason": "用途单一而具体，项目明确提供免费桌面应用；下载前需核实系统兼容性。",
+        "is_featured": false,
+        "url": "https://github.com/stevebauman/showcode",
+        "description": "Create beautiful images of code.",
+        "license": "MIT",
+        "license_url": "https://github.com/stevebauman/showcode/blob/master/license.md",
+        "commit": "2026-12-03T20:35:34Z",
+        "commit_url": "https://github.com/stevebauman/showcode/commit/4d3dc576e8a76e5d29d19186e0065575fcad02c2",
+        "release": {
+          "tag": "v3.0.3",
+          "date": "2026-11-26T20:13:58Z",
+          "url": "https://github.com/stevebauman/showcode/releases/tag/v3.0.3"
+        },
+        "readme_url": "https://github.com/stevebauman/showcode/blob/master/README.md"
+      },
+      {
+        "name": "run-llama/liteparse",
+        "category": "办公处理",
+        "summary": "LiteParse 是本地文档解析工具，可从 PDF 提取文字及位置信息，输出 Markdown、JSON 或纯文本；资料还列出图片和常见办公文档的转换入口。",
+        "platform": "Windows、macOS、Linux；提供命令行及多种编程语言接口",
+        "cost": "本地工具的收费情况待核实；资料提及的其他云端解析服务需单独了解",
+        "installation": "可通过相应语言包或命令行工具安装；需要命令行基础，难度中等",
+        "caution": "扫描件和复杂表格可能需要 OCR，解析结果应核对；部分文档转换依赖额外组件。",
+        "scenario": "PDF 里的文字不好整理？解析成纯文本后再校对引用。",
+        "workflow": {
+          "input": "准备可提取文字的 PDF",
+          "action": "解析 PDF 并导出纯文本",
+          "output": "得到便于整理的文字"
+        },
+        "recommendation_reason": "支持 Windows 和本地处理，能解决从 PDF 提取可编辑文字的具体需求。",
+        "is_featured": false,
+        "url": "https://github.com/run-llama/liteparse",
+        "description": "A fast, helpful, and open-source document parser",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/run-llama/liteparse/blob/main/LICENSE",
+        "commit": "2026-12-03T22:20:45Z",
+        "commit_url": "https://github.com/run-llama/liteparse/commit/28e31ce06f88dd754c1d61ab8a01faa180bf0e9b",
+        "release": {
+          "tag": "node-v2.21.5",
+          "date": "2026-12-01T02:08:37Z",
+          "url": "https://github.com/run-llama/liteparse/releases/tag/node-v2.21.5"
+        },
+        "readme_url": "https://github.com/run-llama/liteparse/blob/main/README.md"
+      },
+      {
+        "name": "nextcloud/spreed",
+        "category": "办公处理",
+        "summary": "Nextcloud Talk 是 Nextcloud 的聊天与音视频会议应用，支持群聊、通过公开链接邀请参会、屏幕共享，以及在聊天中分享文件。",
+        "platform": "依托 Nextcloud 服务；参会设备的具体系统要求需查看项目文档",
+        "cost": "应用及 Nextcloud 服务的具体费用待核实",
+        "installation": "已有 Nextcloud 的用户可在应用商店启用 Talk；自行搭建 Nextcloud 或配置 TURN 服务需要更多技术操作",
+        "caution": "必须先有可用的 Nextcloud 服务；部分网络环境下，音视频通话可能需要配置 TURN 服务器。",
+        "scenario": "团队已有 Nextcloud？启用 Talk 后用会议链接邀请同事讨论。",
+        "workflow": {
+          "input": "准备会议主题和参会人员",
+          "action": "创建通话并分享邀请链接",
+          "output": "与受邀人员进行音视频讨论"
+        },
+        "recommendation_reason": "适合已使用 Nextcloud 的团队，可把聊天和会议接入现有服务。",
+        "is_featured": false,
+        "url": "https://github.com/nextcloud/spreed",
+        "description": "🗨️ Nextcloud Talk – chat, video & audio calls for Nextcloud",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/nextcloud/spreed/blob/main/COPYING",
+        "commit": "2026-12-04T00:19:54Z",
+        "commit_url": "https://github.com/nextcloud/spreed/commit/11be581c4206dea960f652f5c2bbe4286c879ef5",
+        "release": {
+          "tag": "v25.0.8",
+          "date": "2026-11-12T23:28:52Z",
+          "url": "https://github.com/nextcloud/spreed/releases/tag/v25.0.8"
+        },
+        "readme_url": "https://github.com/nextcloud/spreed/blob/main/README.md"
+      },
+      {
+        "name": "oil-oil/see-skill",
+        "category": "截图识别",
+        "summary": "see-skill 为 Claude Code、Codex 等 AI 工具提供图片与视频分析入口。用户可提供本地图片路径，使用本地 OCR 提取文字；配置视觉服务后，还可分析画面内容或视频。",
+        "platform": "Windows、macOS、Linux；需配合支持 Skill 的 AI 工具及 Python 3",
+        "cost": "本地模式无需视觉服务密钥；云端分析可能产生服务费用",
+        "installation": "需安装 Skill 并选择本地或云端后端；云端模式还需配置密钥，难度中等",
+        "caution": "本地模式主要提供 OCR，不能等同完整画面理解；云端模式会将所选媒体发送给服务提供商，视频分析需要支持视频的云端密钥。",
+        "scenario": "截图里有一段报错不方便复制？提供图片路径提取文字。",
+        "workflow": {
+          "input": "准备含报错文字的截图",
+          "action": "提供路径并运行本地 OCR",
+          "output": "得到可阅读的报错文字"
+        },
+        "recommendation_reason": "Windows 可用且本地 OCR 无需密钥，适合已使用相关 AI 工具的人提取截图文字。",
+        "is_featured": false,
+        "url": "https://github.com/oil-oil/see-skill",
+        "description": "Vision & image analysis skill for Claude Code & Codex. 帮不能看图的模型看懂图片和视频。",
+        "license": "MIT",
+        "license_url": "https://github.com/oil-oil/see-skill/blob/main/LICENSE",
+        "commit": "2026-12-04T00:44:14Z",
+        "commit_url": "https://github.com/oil-oil/see-skill/commit/ae0b7abb38ad20d8dacd347294ec59b62dd77c21",
+        "release": null,
+        "readme_url": "https://github.com/oil-oil/see-skill/blob/main/README.md"
+      }
+    ],
+    "editorial_version": 2,
+    "generated_at": "2026-12-04T01:33:14.343Z",
+    "architecture": {
+      "version": 2,
+      "collected_at": "2026-12-04T01:33:14.344Z",
+      "status": "empty",
+      "projects": []
+    },
+    "trending": {
+      "version": 2,
+      "source": "https://github.com/trending?since=daily",
+      "collected_at": "2026-12-04T01:33:19.989Z",
+      "status": "empty",
+      "projects": []
+    }
   }
 }
