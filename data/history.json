@@ -10553,5 +10553,477 @@
     },
     "sent_at": "2026-12-05T01:33:24.896Z",
     "delivery_format_version": 6
+  },
+  "2026-12-06": {
+    "status": "prepared",
+    "projects": [
+      {
+        "name": "mifi/lossless-cut",
+        "category": "影音阅读",
+        "summary": "跨平台视频与音频剪切工具，可选取片段并尽量通过直接复制媒体数据导出，避免耗时的重新编码；也支持提取音轨和调整封装格式。",
+        "platform": "Windows、macOS、Linux",
+        "cost": "手动下载可执行文件免费；应用商店版本需购买",
+        "installation": "Windows 可下载发布页的压缩包，解压后使用；难度低",
+        "caution": "并非所有剪切点都能精确落在指定画面，具体效果受媒体编码方式影响。",
+        "scenario": "旅行视频太长？选出想保留的片段，快速导出短片。",
+        "workflow": {
+          "input": "准备一段旅行视频",
+          "action": "标记保留片段并导出",
+          "output": "得到剪短的视频文件"
+        },
+        "recommendation_reason": "解决常见的视频裁剪需求，有 Windows 下载包且操作目标明确，值得先尝试。",
+        "is_featured": true,
+        "url": "https://github.com/mifi/lossless-cut",
+        "description": "The swiss army knife of lossless video/audio editing",
+        "license": "GPL-2.0",
+        "license_url": "https://github.com/mifi/lossless-cut/blob/master/LICENSE",
+        "commit": "2026-11-25T13:50:42Z",
+        "commit_url": "https://github.com/mifi/lossless-cut/commit/a30b05393768002f52a14b02fa8da374471c25a0",
+        "release": {
+          "tag": "v3.70.2",
+          "date": "2026-10-28T06:48:01Z",
+          "url": "https://github.com/mifi/lossless-cut/releases/tag/v3.70.2"
+        },
+        "readme_url": "https://github.com/mifi/lossless-cut/blob/master/README.md"
+      },
+      {
+        "name": "flint-md/flint",
+        "category": "笔记写作",
+        "summary": "本地优先的 Markdown 笔记软件，支持实时预览、笔记链接、标签、每日笔记，以及用画布和关系图梳理内容；AI 辅助是可选功能。",
+        "platform": "Windows、macOS、Linux",
+        "cost": "待核实；可选 AI 服务的费用另需确认",
+        "installation": "提供 Windows 安装脚本，并会查找预编译桌面程序；安装难度中等",
+        "caution": "安装说明使用在线脚本，运行前应检查脚本来源；使用 AI 功能需另行配置服务。",
+        "scenario": "读书笔记散在多处？用笔记链接把相关观点串起来。",
+        "workflow": {
+          "input": "准备零散的读书笔记",
+          "action": "写成笔记并建立链接",
+          "output": "得到可关联浏览的笔记"
+        },
+        "recommendation_reason": "本地保存笔记，基础写作不依赖 AI，适合需要整理长期资料的人。",
+        "is_featured": false,
+        "url": "https://github.com/flint-md/flint",
+        "description": "Make your digital brain inside your computer !!",
+        "license": "MIT",
+        "license_url": "https://github.com/flint-md/flint/blob/main/LICENSE",
+        "commit": "2026-12-05T18:42:48Z",
+        "commit_url": "https://github.com/flint-md/flint/commit/5df928c4619172f1a66a380dd8ef1710c1648726",
+        "release": {
+          "tag": "v2.1.0",
+          "date": "2026-12-05T14:00:18Z",
+          "url": "https://github.com/flint-md/flint/releases/tag/v2.1.0"
+        },
+        "readme_url": "https://github.com/flint-md/flint/blob/main/README.md"
+      },
+      {
+        "name": "substrate-systems/endstate",
+        "category": "系统工具",
+        "summary": "面向重装或更换电脑的配置恢复工具，可扫描现有 Windows 电脑上的应用和设置，保存为可携带的配置文件，再预览并应用到新电脑。",
+        "platform": "Windows；资料提及 Linux 和 macOS 方案，具体成熟度待核实",
+        "cost": "软件免费；重新安装的第三方应用可能另有费用",
+        "installation": "从项目提供的下载页获取 Windows 安装程序；图形界面安装难度较低",
+        "caution": "应用恢复依赖相应包管理渠道；应用数据是否完整恢复应逐项核对，不能把配置文件当作完整备份。",
+        "scenario": "刚重装电脑？先预览旧电脑的应用清单，再批量恢复。",
+        "workflow": {
+          "input": "准备旧电脑的应用配置",
+          "action": "生成清单并在新电脑应用",
+          "output": "得到恢复的应用环境"
+        },
+        "recommendation_reason": "针对重装电脑后的重复安装工作，提供配置文件和应用前预览。",
+        "is_featured": false,
+        "url": "https://github.com/substrate-systems/endstate",
+        "description": "Open-source engine behind Endstate: reinstall your apps and restore your settings on a fresh machine from one file. Windows via winget (Linux/macOS in progress). Go, Apache 2.0.",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/substrate-systems/endstate/blob/main/LICENSE",
+        "commit": "2026-12-05T17:17:01Z",
+        "commit_url": "https://github.com/substrate-systems/endstate/commit/8d66dfcd313aae255948e91968ea011b300ba246",
+        "release": {
+          "tag": "v2.32.1",
+          "date": "2026-10-24T18:35:27Z",
+          "url": "https://github.com/substrate-systems/endstate/releases/tag/v2.32.1"
+        },
+        "readme_url": "https://github.com/substrate-systems/endstate/blob/main/readme.md"
+      },
+      {
+        "name": "kua8/Nectar",
+        "category": "系统工具",
+        "summary": "Windows 桌面任务栏替代工具，提供应用程序坞，以及集中显示音乐、状态、日历等内容的顶部区域；可调整显示器范围和外观。",
+        "platform": "Windows",
+        "cost": "作者说明软件免费，接受自愿捐赠",
+        "installation": "从 GitHub 发布页下载安装程序；难度低",
+        "caution": "项目说明部分未签名程序曾被安全软件拦截，且作者提示更新可能引入问题；安装前应核对下载来源。",
+        "scenario": "常用应用挤满任务栏？换用程序坞按原有固定顺序启动。",
+        "workflow": {
+          "input": "准备现有的固定应用",
+          "action": "用程序坞切换应用",
+          "output": "得到更集中的桌面入口"
+        },
+        "recommendation_reason": "Windows 安装包明确，适合希望调整桌面操作方式的用户。",
+        "is_featured": false,
+        "url": "https://github.com/kua8/Nectar",
+        "description": "A notch and a dock for Windows: physics-animated, reactive, and built to replace your taskbar.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/kua8/Nectar/blob/main/LICENSE",
+        "commit": "2026-12-05T17:09:45Z",
+        "commit_url": "https://github.com/kua8/Nectar/commit/ab01787d3888d4b8d84305be7671b5d67e6ed029",
+        "release": {
+          "tag": "v1.11.1",
+          "date": "2026-11-30T21:04:11Z",
+          "url": "https://github.com/kua8/Nectar/releases/tag/v1.11.1"
+        },
+        "readme_url": "https://github.com/kua8/Nectar/blob/main/README.md"
+      },
+      {
+        "name": "EmirErtorer/ink-away.koplugin",
+        "category": "笔记写作",
+        "summary": "KOReader 插件，可在电子书中手写批注、建立笔记本和绘图，并将带批注的书导出为 PDF 或图片；部分设备支持触控笔压感与防误触。",
+        "platform": "运行 KOReader 的 Kindle、Kobo、Android 设备；其他平台待核实",
+        "cost": "待核实",
+        "installation": "下载发布包，将插件文件夹复制到 KOReader 的 plugins 目录并重启；难度中等",
+        "caution": "必须先有 KOReader；触控笔体验取决于设备，导出前宜检查批注位置。",
+        "scenario": "读电子书想手写批注？直接写在书页上，再导出带批注的 PDF。",
+        "workflow": {
+          "input": "准备 KOReader 中的电子书",
+          "action": "在书页上手写批注",
+          "output": "得到带批注的阅读资料"
+        },
+        "recommendation_reason": "把阅读时的手写记录留在书中，适合已有 KOReader 的读者。",
+        "is_featured": false,
+        "url": "https://github.com/EmirErtorer/ink-away.koplugin",
+        "description": "A drawing, note-taking and book annotation app for KOReader, built for e-ink: drawings with layers, notebooks with handwriting to text, ink on EPUB, MOBI, PDF and comics that follows the text, and stylus support with palm rejection and pen pressure.",
+        "license": "MIT",
+        "license_url": "https://github.com/EmirErtorer/ink-away.koplugin/blob/main/LICENSE",
+        "commit": "2026-12-05T18:10:27Z",
+        "commit_url": "https://github.com/EmirErtorer/ink-away.koplugin/commit/1ebc10106d37f97e32b2584ff5fc33d2c85d0080",
+        "release": {
+          "tag": "v4.7.0",
+          "date": "2026-12-05T18:08:14Z",
+          "url": "https://github.com/EmirErtorer/ink-away.koplugin/releases/tag/v4.7.0"
+        },
+        "readme_url": "https://github.com/EmirErtorer/ink-away.koplugin/blob/main/README.md"
+      },
+      {
+        "name": "olsh/Feedly-Notifier",
+        "category": "影音阅读",
+        "summary": "用于阅读 Feedly 订阅内容的浏览器扩展，支持 Chrome、Firefox、Opera 和 Edge，适合在日常使用的浏览器中查看订阅资讯。",
+        "platform": "支持相应浏览器的系统，包括 Windows；具体系统要求待核实",
+        "cost": "扩展费用待核实；Feedly 服务的套餐费用另需确认",
+        "installation": "可通过 Chrome 网上应用店或 Firefox 扩展商店安装；其他浏览器安装方式待核实，难度较低",
+        "caution": "依赖 Feedly 服务；不要将其视为独立的本地 RSS 阅读器。",
+        "scenario": "每天要看多个订阅源？在浏览器中查看 Feedly 汇集的文章。",
+        "workflow": {
+          "input": "准备 Feedly 中的订阅",
+          "action": "在浏览器扩展中阅读",
+          "output": "看到汇集的订阅文章"
+        },
+        "recommendation_reason": "浏览器扩展安装门槛低，适合已经使用 Feedly 的人。",
+        "is_featured": false,
+        "url": "https://github.com/olsh/Feedly-Notifier",
+        "description": "Google Chrome, Firefox, Opera and Microsoft Edge extension for reading news from RSS aggregator Feedly",
+        "license": "MPL-2.0",
+        "license_url": "https://github.com/olsh/Feedly-Notifier/blob/master/LICENSE.txt",
+        "commit": "2026-12-05T16:55:21Z",
+        "commit_url": "https://github.com/olsh/Feedly-Notifier/commit/97bc730bb8be0f9695f8b66ebdf76d93f236ed77",
+        "release": {
+          "tag": "v3.3.1",
+          "date": "2026-09-09T19:34:47Z",
+          "url": "https://github.com/olsh/Feedly-Notifier/releases/tag/v3.3.1"
+        },
+        "readme_url": "https://github.com/olsh/Feedly-Notifier/blob/master/README.md"
+      },
+      {
+        "name": "dividebysandwich/rat-commander",
+        "category": "文件管理",
+        "summary": "双栏终端文件管理器，支持浏览、排序、预览和批量选择文件，并可执行复制、移动、删除；内置文本查看器和部分文档预览能力。",
+        "platform": "待核实",
+        "cost": "待核实",
+        "installation": "资料显示有发布版本，但当前摘录未确认各平台的安装包及步骤；难度待核实",
+        "caution": "主要通过终端操作；删除和覆盖文件前应仔细确认目标路径。",
+        "scenario": "两个文件夹之间反复搬资料？用双栏视图选中文件并移动。",
+        "workflow": {
+          "input": "准备两个文件夹",
+          "action": "双栏选取并移动文件",
+          "output": "得到整理后的目录"
+        },
+        "recommendation_reason": "双栏操作对应明确的文件整理场景，但平台和安装方式仍需核实。",
+        "is_featured": false,
+        "url": "https://github.com/dividebysandwich/rat-commander",
+        "description": "A spiritual successor to Midnight-Commander with modern features like truecolor support and built-in process- and disk-explorer, disk imager and network monitor",
+        "license": "GPL-2.0",
+        "license_url": "https://github.com/dividebysandwich/rat-commander/blob/main/LICENSE",
+        "commit": "2026-12-05T17:54:56Z",
+        "commit_url": "https://github.com/dividebysandwich/rat-commander/commit/eb9e7ce078a020b389fb90b2352d018d1824d51a",
+        "release": {
+          "tag": "v1.10.1",
+          "date": "2026-12-05T17:59:07Z",
+          "url": "https://github.com/dividebysandwich/rat-commander/releases/tag/v1.10.1"
+        },
+        "readme_url": "https://github.com/dividebysandwich/rat-commander/blob/main/README.md"
+      },
+      {
+        "name": "databasus/databasus",
+        "category": "备份同步",
+        "summary": "自行部署的数据库备份工具，资料重点介绍 PostgreSQL 的定时备份、增量备份、按时间点恢复，以及通过实际还原检查备份是否可用。",
+        "platform": "资料标示 Windows、macOS、Linux；部署环境要求待核实",
+        "cost": "项目称软件免费；存储空间和自行部署成本另计",
+        "installation": "资料显示提供 Docker 镜像；具体部署步骤待核实，难度较高",
+        "caution": "按时间点恢复和还原验证需要相应配置；正式使用前应演练恢复流程。",
+        "scenario": "担心数据库备份不能恢复？定时备份并检查实际还原结果。",
+        "workflow": {
+          "input": "准备需保护的数据库",
+          "action": "设置备份及还原验证",
+          "output": "得到备份和验证报告"
+        },
+        "recommendation_reason": "同时关注备份和可恢复性，适合自行管理数据库的用户。",
+        "is_featured": false,
+        "url": "https://github.com/databasus/databasus",
+        "description": "PostgreSQL backup tool with Point-In-Time-Recovery and restore verification",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/databasus/databasus/blob/main/LICENSE",
+        "commit": "2026-12-05T17:41:08Z",
+        "commit_url": "https://github.com/databasus/databasus/commit/b27a5d26024175f32334efb5c4a4646b7eab256e",
+        "release": {
+          "tag": "v3.77.0",
+          "date": "2026-12-05T18:16:44Z",
+          "url": "https://github.com/databasus/databasus/releases/tag/v3.77.0"
+        },
+        "readme_url": "https://github.com/databasus/databasus/blob/main/README.md"
+      },
+      {
+        "name": "framps/raspiBackup",
+        "category": "备份同步",
+        "summary": "树莓派系统备份工具，可在设备运行时制作完整或增量备份，设置定时任务和保留版本，并将备份放到可挂载的存储设备上。",
+        "platform": "树莓派硬件上的 Raspberry Pi OS 或 Ubuntu；不作为 Windows 备份工具",
+        "cost": "待核实；备份存储设备需自备",
+        "installation": "提供菜单式安装与配置程序；需设置备份位置，难度中等",
+        "caution": "官方支持范围限于指定树莓派硬件和系统；应另行验证备份能否在自己的设备上恢复。",
+        "scenario": "树莓派更新后怕系统起不来？更新前先留一份系统备份。",
+        "workflow": {
+          "input": "准备树莓派和备份存储",
+          "action": "运行系统备份",
+          "output": "得到可供恢复的备份"
+        },
+        "recommendation_reason": "面向树莓派故障恢复这一具体问题，支持保留多个备份版本。",
+        "is_featured": false,
+        "url": "https://github.com/framps/raspiBackup",
+        "description": "Create and keep multiple backup versions of your running Raspberries",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/framps/raspiBackup/blob/master/LICENSE",
+        "commit": "2026-12-05T18:53:15Z",
+        "commit_url": "https://github.com/framps/raspiBackup/commit/8263acc073397fa8849571f4d888de2d924c6d04",
+        "release": {
+          "tag": "v0.7.4.1",
+          "date": "2026-12-05T18:49:50Z",
+          "url": "https://github.com/framps/raspiBackup/releases/tag/v0.7.4.1"
+        },
+        "readme_url": "https://github.com/framps/raspiBackup/blob/master/README.md"
+      },
+      {
+        "name": "Goldziher/basemind",
+        "category": "开发辅助",
+        "summary": "为编程助手建立本地代码、Git 历史和文档索引的工具，通过命令行或 MCP 提供符号定位、引用查询与文档搜索，帮助助手找到相关文件和行号。",
+        "platform": "具体系统支持范围待核实；资料提供多种编程助手的接入方式",
+        "cost": "待核实",
+        "installation": "可作为 Claude Code、Codex 等工具的插件接入，也提供独立程序安装方式；难度中等",
+        "caution": "面向已有代码仓库和编程助手的用户；首次查询需要建立索引，索引完成前结果可能不完整。",
+        "scenario": "接手旧项目找不到函数调用处？查询符号引用及对应行号。",
+        "workflow": {
+          "input": "准备代码仓库和函数名",
+          "action": "查询定义及调用位置",
+          "output": "得到文件路径与行号"
+        },
+        "recommendation_reason": "适合需要理解现有项目的开发者，查询结果明确指向代码位置。",
+        "is_featured": false,
+        "url": "https://github.com/Goldziher/basemind",
+        "description": "The context and communication layer for coding agents: a local index of your code, git history, documents and memory served over MCP and a CLI. Pure Rust, 300+ languages.",
+        "license": "MIT",
+        "license_url": "https://github.com/Goldziher/basemind/blob/main/LICENSE",
+        "commit": "2026-12-05T18:23:49Z",
+        "commit_url": "https://github.com/Goldziher/basemind/commit/41bf68a236eac03f981e24c49be4b6218620677a",
+        "release": {
+          "tag": "v0.34.0",
+          "date": "2026-11-23T06:56:23Z",
+          "url": "https://github.com/Goldziher/basemind/releases/tag/v0.34.0"
+        },
+        "readme_url": "https://github.com/Goldziher/basemind/blob/main/README.md"
+      }
+    ],
+    "editorial_version": 2,
+    "generated_at": "2026-12-05T18:58:20.417Z",
+    "architecture": {
+      "version": 2,
+      "collected_at": "2026-12-05T18:58:20.417Z",
+      "status": "empty",
+      "projects": []
+    },
+    "trending": {
+      "version": 2,
+      "source": "https://github.com/trending?since=daily",
+      "collected_at": "2026-12-05T18:58:26.457Z",
+      "status": "ok",
+      "projects": [
+        {
+          "name": "jundot/omlx",
+          "category": "在 Mac 上运行本地大语言模型",
+          "summary": "oMLX 是面向 Apple 芯片 Mac 的本地大语言模型推理服务，可从菜单栏管理，也提供命令行和服务接口。它支持同时处理多个请求，并将对话过程中产生的缓存分层保存在内存和 SSD 中，方便后续请求复用。macOS 应用会引导用户选择模型目录、启动服务并下载首个模型。",
+          "what_is": "这是一款在 Mac 上运行大语言模型的独立应用，也可以作为供其他工具连接的本地服务。原本需要自行安排模型加载、服务启动和多次对话的缓存管理；它把这些操作集中到菜单栏和管理界面，并提供命令行入口，让用户按需使用本机模型。",
+          "audience": "适合有 Apple 芯片 Mac、希望本地运行模型的开发者或进阶用户。应用引导操作无需编程；连接其他工具或配置服务需要一定技术基础。",
+          "example": "以下是假设示例，并非亲测：假设你要让 Mac 上的编程工具使用本地模型，先准备符合要求的 Mac 和足够的模型存储空间，安装应用后按欢迎界面选择模型目录、启动服务并下载模型，再参照项目的集成说明连接编程工具。最终，工具可向本机模型服务发出请求。",
+          "platform": "macOS 15.0 及以上、Apple 芯片 Mac；源码安装要求 Python 3.11–3.13。",
+          "cost": "软件及模型使用的具体费用未在所给 README 片段中说明，待核实。",
+          "installation": "可从项目发布页下载 DMG 并拖入“应用程序”；也提供 Homebrew 和源码安装方式。部分模型所需的原生内核在 DMG 中预编译；自行编译内核需要完整 Xcode。",
+          "caution": "仅适用于符合要求的 Apple 芯片 Mac。使用 GLM-5.2、MiniMax M3、Qwen3.5 等模型时，缺少原生内核会影响运行表现；所需模型仍须另行下载。",
+          "scenario": "在自己的 Mac 上启动模型服务，供编程工具调用本地模型。",
+          "workflow": {
+            "input": "选定模型目录和所需模型",
+            "action": "在应用中启动服务并选择模型",
+            "output": "获得可供工具调用的本地模型"
+          },
+          "url": "https://github.com/jundot/omlx",
+          "description": "LLM inference server with continuous batching & SSD caching for Apple Silicon — managed from the macOS menu bar",
+          "license": "Apache-2.0",
+          "license_url": "https://github.com/jundot/omlx/blob/main/LICENSE",
+          "commit": "2026-12-05T11:41:35Z",
+          "commit_url": "https://github.com/jundot/omlx/commit/8b153658c0452a7d0115ce3b8667b24337dd5386",
+          "release": {
+            "tag": "v0.8.5",
+            "date": "2026-12-04T02:23:23Z",
+            "url": "https://github.com/jundot/omlx/releases/tag/v0.8.5"
+          },
+          "readme_url": "https://github.com/jundot/omlx/blob/main/README.md",
+          "trending_rank": 2,
+          "stars_today": 75,
+          "is_featured": false
+        },
+        {
+          "name": "unslothai/unsloth",
+          "category": "本地运行与训练 AI 模型",
+          "summary": "Unsloth 提供桌面应用，用于在本机运行和训练大语言模型及其他类型的模型。README 还介绍了将本地模型连接到编程工具、通过兼容接口提供服务，以及处理图像、音频等任务的能力。它覆盖多种操作系统和硬件，但具体模型能否顺利运行仍取决于设备与模型要求。",
+          "what_is": "这是一款用于运行和训练 AI 模型的桌面应用。以往用户要分别准备运行环境、模型文件，并为训练或连接其他工具配置流程；它提供桌面入口来完成模型运行和训练，也能把本地模型提供给支持相应接口的工具。不同任务仍需要用户选择合适的模型和硬件。",
+          "audience": "适合想在本机试用模型的创作者、研究者和开发者。基本桌面操作不要求编程；训练、接口连接及复杂任务需要更多配置知识。",
+          "example": "以下是假设示例，并非亲测：假设你要试用本地模型辅助阅读一份 PDF，先准备文档、合适的模型和能够运行它的电脑，在桌面应用中运行模型，并使用 README 提到的 PDF 阅读能力处理文档。最终可得到模型对文档内容的回答；具体效果取决于所选模型。",
+          "platform": "Windows、macOS、Linux 和 WSL；README 提及多种 GPU、CPU 及 Vulkan 后端支持。",
+          "cost": "所给 README 片段未说明桌面应用、模型下载及相关服务的完整费用条件，待核实。",
+          "installation": "可按系统从项目发布页下载桌面安装包；README 另列出安装脚本、Docker、Homebrew 和 Windows winget 方式。运行前还需考虑所选模型的硬件要求。",
+          "caution": "支持某类硬件不代表每个模型都能在该设备上运行。训练、远程访问和连接编程工具涉及额外配置；具体模型要求需查看相应文档。",
+          "scenario": "在自己的电脑上运行模型，阅读文档或连接已有的编程工具。",
+          "workflow": {
+            "input": "准备文档和适合设备的模型",
+            "action": "在桌面应用中运行模型并提问",
+            "output": "获得针对文档的模型回答"
+          },
+          "url": "https://github.com/unslothai/unsloth",
+          "description": "Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+          "license": "Apache-2.0",
+          "license_url": "https://github.com/unslothai/unsloth/blob/main/LICENSE",
+          "commit": "2026-12-05T18:50:58Z",
+          "commit_url": "https://github.com/unslothai/unsloth/commit/a70398ddab4d37df2a268865218de793dce76727",
+          "release": {
+            "tag": "v0.1.929-beta",
+            "date": "2026-12-04T06:30:35Z",
+            "url": "https://github.com/unslothai/unsloth/releases/tag/v0.1.929-beta"
+          },
+          "readme_url": "https://github.com/unslothai/unsloth/blob/main/README.md",
+          "trending_rank": 3,
+          "stars_today": 175,
+          "is_featured": false
+        },
+        {
+          "name": "Niko1221/Strata",
+          "category": "在个人电脑上运行 AI 模型",
+          "summary": "Strata 是面向个人电脑的本地 AI 应用，README 将其用途概括为聊天、编程和处理图像，并列出不同模型包的容量、内存需求与硬件适配信息。它提供桌面使用方式，也可配合编程工具使用。选择模型时需要核对设备内存、显存和模型包大小。",
+          "what_is": "这是一款让用户在自己的电脑上运行 AI 模型的独立软件。原本需要自行查找模型、判断文件是否适配硬件，再配置运行方式；它在项目说明中整理了可选模型包、大小和设备需求，并提供桌面使用入口。用户仍需根据电脑配置选择模型，才能开展聊天、编程或图像相关工作。",
+          "audience": "适合想在个人电脑上使用本地模型的普通用户和开发者。桌面聊天无需编程；接入编程工具需按说明配置。",
+          "example": "以下是假设示例，并非亲测：假设你要在自己的电脑上用本地模型讨论一段文字，先准备文字并查看电脑的内存、显存，再对照 README 中的模型包大小和硬件需求选择合适的模型，在 Strata 桌面端打开聊天并输入内容。最终得到本地模型生成的回复。",
+          "platform": "候选资料说明支持 Windows、Linux、Mac，以及 Intel、AMD、Nvidia、Apple 硬件；具体模型仍有各自的内存和显存要求。",
+          "cost": "README 称 Strata 可免费使用且无需账号；模型获取及其他可能产生的费用未在所给片段中完整说明，待核实。",
+          "installation": "README 指向项目发布页获取安装包；候选资料称提供面向 Windows、Linux、Mac 的一键安装。安装后还需选择并获取符合设备条件的模型。",
+          "caution": "“支持某种硬件”不等于所有列出的模型都适用。README 中不同模型包的容量和内存需求差异较大，选择前应逐项核对。",
+          "scenario": "按电脑配置挑选模型，在本机聊天或辅助编程。",
+          "workflow": {
+            "input": "准备任务内容和设备配置",
+            "action": "对照硬件要求选模型并输入内容",
+            "output": "获得本地模型的回复"
+          },
+          "url": "https://github.com/Niko1221/Strata",
+          "description": "Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+          "license": "MIT",
+          "license_url": "https://github.com/Niko1221/Strata/blob/main/LICENSE",
+          "commit": "2026-12-05T08:41:17Z",
+          "commit_url": "https://github.com/Niko1221/Strata/commit/f60fcb314f0e6e58f0609fbcd1b1e83eb263e800",
+          "release": {
+            "tag": "v0.2.28",
+            "date": "2026-12-05T09:01:02Z",
+            "url": "https://github.com/Niko1221/Strata/releases/tag/v0.2.28"
+          },
+          "readme_url": "https://github.com/Niko1221/Strata/blob/main/README.md",
+          "trending_rank": 6,
+          "stars_today": 787,
+          "is_featured": false
+        },
+        {
+          "name": "ggml-org/llama.cpp",
+          "category": "大语言模型推理工具",
+          "summary": "llama.cpp 是用于运行大语言模型的 C/C++ 项目，可在本地或云端硬件上部署。README 提供命令行运行模型及启动兼容 OpenAI 接口的服务两种入门方式，也列出预编译程序、Docker 和源码构建等安装途径。它更适合愿意选择模型并操作命令行的用户。",
+          "what_is": "这是一个以 C/C++ 实现的大语言模型推理项目。原本要让模型在自己的设备上响应提问，用户需要准备运行程序、取得兼容的模型，并设置供其他软件调用的服务；它提供命令行工具和服务程序来完成模型加载与推理，也能通过接口把模型能力提供给其他应用。",
+          "audience": "适合开发者、运维人员及愿意使用命令行的模型爱好者。运行示例需要命令行操作；接入应用或自行构建通常需要编程或部署知识。",
+          "example": "以下是假设示例，并非亲测：假设你要在电脑上试问一个模型，先准备可运行该模型的设备与网络连接，按 README 安装程序后，用其示例命令从 Hugging Face 获取并运行指定模型，再在命令行输入问题。最终可在终端看到模型生成的回答；若需让其他程序调用，可启动 README 所示的接口服务。",
+          "platform": "README 称支持广泛的本地及云端硬件；具体系统和硬件组合的要求需查对应构建文档，待核实。",
+          "cost": "所给 README 片段未说明模型、云端硬件等使用费用；本地运行也需要自备设备，具体费用待核实。",
+          "installation": "README 提供安装脚本、项目网站指引、Docker、发布页预编译程序及源码构建途径。安装后可用命令行取得并运行模型，或启动接口服务。",
+          "caution": "示例需要命令行操作及另行获取模型。具体模型的兼容性、设备需求和使用条件，应在选用前核对。",
+          "scenario": "在本机用命令行试用模型，或启动接口供自己的应用调用。",
+          "workflow": {
+            "input": "准备兼容模型与提问内容",
+            "action": "运行模型并在命令行提问",
+            "output": "获得模型生成的回答"
+          },
+          "url": "https://github.com/ggml-org/llama.cpp",
+          "description": "LLM inference in C/C++",
+          "license": "MIT",
+          "license_url": "https://github.com/ggml-org/llama.cpp/blob/master/LICENSE",
+          "commit": "2026-12-05T17:08:19Z",
+          "commit_url": "https://github.com/ggml-org/llama.cpp/commit/7f6ead10de4fdc3ddd5028db4de6d1dd3d8694b2",
+          "release": {
+            "tag": "v1.1.1",
+            "date": "2026-12-04T08:21:49Z",
+            "url": "https://github.com/ggml-org/llama.cpp/releases/tag/v1.1.1"
+          },
+          "readme_url": "https://github.com/ggml-org/llama.cpp/blob/master/README.md",
+          "trending_rank": 7,
+          "stars_today": 169,
+          "is_featured": false
+        },
+        {
+          "name": "VoltAgent/awesome-design-md",
+          "category": "网页设计规范资料库",
+          "summary": "awesome-design-md 是 DESIGN.md 文件的整理集合。每份文件用文字记录网站界面的设计模式、视觉规则等信息，供 AI 编程工具或设计工具读取。使用者可挑选合适的文件放入自己的项目，作为生成风格一致的页面时的参考；它本身不是页面编辑器或自动生成软件。",
+          "what_is": "这是一个网页设计规范文件资料库，而非独立运行的设计软件。原本要让 AI 编程工具持续按某种视觉风格制作页面，需要自己整理颜色、排版、组件和其他设计规则；资料库提供从网站分析整理出的 DESIGN.md 文档，用户可选取一份放进项目，交给相关工具作为生成界面的依据。",
+          "audience": "适合网页设计师、前端开发者及使用 AI 编程工具制作页面的人。阅读文件无需编程；生成和接入实际网页通常需要项目与开发工具。",
+          "example": "以下是假设示例，并非亲测：假设你要为已有网页项目制作风格统一的新页面，先准备项目和具备读取项目文件能力的 AI 编程工具，再从资料库挑选一份合适的 DESIGN.md 放入项目根目录，并让工具依据其中的设计规则生成页面。最终得到一份以该文档为参考的页面代码，仍需自行检查。",
+          "platform": "Markdown 文本资料，可用于能够读取项目文件的开发环境；实际生成页面依赖另行使用的 AI 工具。",
+          "cost": "所给 README 片段未说明相关 AI 工具或网站定制请求的费用；具体条件待核实。",
+          "installation": "无需安装此资料库作为软件。按 README 的用法，选取 DESIGN.md 并复制到项目根目录，再让所用 AI 编程或设计工具读取。",
+          "caution": "资料库收录的是对网站设计语言的分析，不会自行生成页面；生成结果取决于所用工具，使用者仍需检查是否符合自身项目需求。",
+          "scenario": "给网页项目加入设计规范文件，让 AI 工具参照它制作新页面。",
+          "workflow": {
+            "input": "准备网页项目和设计规范文件",
+            "action": "让 AI 工具读取规范并生成页面",
+            "output": "获得遵循规范的页面草稿"
+          },
+          "url": "https://github.com/VoltAgent/awesome-design-md",
+          "description": "A collection of DESIGN.md files analysis by popular brand design systems. Drop one into your project and let coding agents generate a matching UI.",
+          "license": "MIT",
+          "license_url": "https://github.com/VoltAgent/awesome-design-md/blob/main/LICENSE",
+          "commit": "2026-12-02T21:06:00Z",
+          "commit_url": "https://github.com/VoltAgent/awesome-design-md/commit/dd50aa80080529ed23ef8e5a908e3fbd298ce625",
+          "release": null,
+          "readme_url": "https://github.com/VoltAgent/awesome-design-md/blob/main/README.md",
+          "trending_rank": 13,
+          "stars_today": 1682,
+          "is_featured": false
+        }
+      ]
+    }
   }
 }
