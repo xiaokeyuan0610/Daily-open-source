@@ -10081,7 +10081,7 @@
     "delivery_format_version": 6
   },
   "2026-12-05": {
-    "status": "prepared",
+    "status": "sending",
     "projects": [
       {
         "name": "rana-gmbh/FileFluss",
