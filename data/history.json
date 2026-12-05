@@ -10079,5 +10079,477 @@
     },
     "sent_at": "2026-12-04T01:33:26.174Z",
     "delivery_format_version": 6
+  },
+  "2026-12-05": {
+    "status": "prepared",
+    "projects": [
+      {
+        "name": "rana-gmbh/FileFluss",
+        "category": "文件管理",
+        "summary": "双栏文件管理器，可在两个独立面板中浏览本地文件夹或已连接的云盘，并在面板间复制、移动、比较和整理文件。支持 Windows 与 macOS。",
+        "platform": "Windows 10/11、macOS",
+        "cost": "软件费用待核实；所连接云服务的费用另计",
+        "installation": "从项目发布页下载对应系统版本安装，难度较低",
+        "caution": "使用云盘功能需连接相应账号；跨位置移动文件前应核对来源和目标。",
+        "scenario": "照片散落在电脑和云盘？用双栏分别打开两处，核对后整理到目标文件夹。",
+        "workflow": {
+          "input": "准备电脑和云盘中的照片",
+          "action": "双栏浏览并移动选中照片",
+          "output": "得到整理好的照片文件夹"
+        },
+        "recommendation_reason": "有现成的 Windows 安装版本，双栏操作直观；即使暂不连接云盘，也能用于本地文件整理。",
+        "is_featured": true,
+        "url": "https://github.com/rana-gmbh/FileFluss",
+        "description": "Native dual-panel file manager for macOS and Windows — handle files across cloud storage providers and your local drive",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/rana-gmbh/FileFluss/blob/main/LICENSE",
+        "commit": "2026-12-04T22:19:13Z",
+        "commit_url": "https://github.com/rana-gmbh/FileFluss/commit/717456588544203b897b02250b1dfa38ad83e5ee",
+        "release": {
+          "tag": "v1.7.0",
+          "date": "2026-11-27T11:00:10Z",
+          "url": "https://github.com/rana-gmbh/FileFluss/releases/tag/v1.7.0"
+        },
+        "readme_url": "https://github.com/rana-gmbh/FileFluss/blob/main/README.md"
+      },
+      {
+        "name": "wansui976/CoursePilot",
+        "category": "影音阅读",
+        "summary": "本地优先的课程学习工作台，可导入课程视频，生成字幕、笔记、课件文字识别结果和练习题，并提供带时间戳或课件页码出处的课程问答。",
+        "platform": "Windows、macOS、iOS、Android",
+        "cost": "软件费用待核实；使用自行配置的大模型服务可能产生费用",
+        "installation": "从项目发布页下载对应设备版本；AI 功能可能需要配置模型或 API，难度中等",
+        "caution": "自动生成内容和识别结果应对照原视频核查；处理课程视频可能占用存储和计算资源。",
+        "scenario": "网课讲到哪条公式记不清？查看课件识别结果和问答出处，再跳回对应片段。",
+        "workflow": {
+          "input": "准备一节课程视频",
+          "action": "导入视频并查看问答出处",
+          "output": "找到对应讲解片段"
+        },
+        "recommendation_reason": "把课程回看、笔记和出处定位放在一起，适合需要反复复习视频课程的人。",
+        "is_featured": false,
+        "url": "https://github.com/wansui976/CoursePilot",
+        "description": "开源、本地优先的 AI 网课学习工作台：字幕、笔记、脑图、课件 OCR、带出处问答与间隔复习 | Local-first AI study workbench for video courses",
+        "license": "MIT",
+        "license_url": "https://github.com/wansui976/CoursePilot/blob/main/LICENSE",
+        "commit": "2026-12-05T00:33:10Z",
+        "commit_url": "https://github.com/wansui976/CoursePilot/commit/41356289bfa576b0c29f0914644faf18b8b31163",
+        "release": {
+          "tag": "v0.4.3",
+          "date": "2026-11-25T12:27:45Z",
+          "url": "https://github.com/wansui976/CoursePilot/releases/tag/v0.4.3"
+        },
+        "readme_url": "https://github.com/wansui976/CoursePilot/blob/main/README.md"
+      },
+      {
+        "name": "leonlatsch/Photok",
+        "category": "文件管理",
+        "summary": "Android 私密照片库，可将照片和视频从相册导入设备上的加密图库，按相册整理，并支持导出文件及创建、恢复加密备份。",
+        "platform": "Android",
+        "cost": "项目说明无广告；应用收费情况待核实",
+        "installation": "可通过 Google Play、F-Droid 或项目发布页获取，安装难度较低",
+        "caution": "妥善保管解锁凭据并定期核查备份；启用导入后删除原文件的选项前，先确认文件已成功导入。",
+        "scenario": "手机里有不想混在普通相册的证件照？导入加密图库，按相册集中保管。",
+        "workflow": {
+          "input": "准备手机相册中的私密照片",
+          "action": "导入加密图库并建相册",
+          "output": "得到分类保管的照片"
+        },
+        "recommendation_reason": "用途明确，提供现成的 Android 下载渠道，且资料清楚说明了本机加密与备份能力。",
+        "is_featured": false,
+        "url": "https://github.com/leonlatsch/Photok",
+        "description": "Private photo vault for Android",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/leonlatsch/Photok/blob/main/LICENSE",
+        "commit": "2026-12-05T00:59:42Z",
+        "commit_url": "https://github.com/leonlatsch/Photok/commit/da7308a37b776e388d002e28fc7092b0ea7be0f3",
+        "release": {
+          "tag": "3.8.1",
+          "date": "2026-11-15T22:52:42Z",
+          "url": "https://github.com/leonlatsch/Photok/releases/tag/3.8.1"
+        },
+        "readme_url": "https://github.com/leonlatsch/Photok/blob/main/README.md"
+      },
+      {
+        "name": "nextcloud/desktop",
+        "category": "备份同步",
+        "summary": "Nextcloud 的桌面同步客户端，用于在电脑与 Nextcloud 服务器之间同步文件，适合已有 Nextcloud 服务的用户跨设备使用资料。",
+        "platform": "Windows 10/11、macOS、Linux",
+        "cost": "客户端费用待核实；Nextcloud 服务器或托管服务可能产生费用",
+        "installation": "从 Nextcloud 官方下载页安装客户端，再连接可用的 Nextcloud 服务器；难度较低至中等",
+        "caution": "需要已有或自行搭建的 Nextcloud 服务器；同步不能代替独立备份，重要文件仍应另存副本。",
+        "scenario": "电脑和自家云盘里的文档总不一致？连接 Nextcloud，让指定文件在两边同步。",
+        "workflow": {
+          "input": "准备文档和服务器账号",
+          "action": "连接服务器并同步文件",
+          "output": "两端可使用同步后的文档"
+        },
+        "recommendation_reason": "官方客户端提供桌面安装版本，适合已经使用 Nextcloud、希望减少手动传文件的人。",
+        "is_featured": false,
+        "url": "https://github.com/nextcloud/desktop",
+        "description": "💻 Desktop sync client for Nextcloud",
+        "license": "GPL-2.0",
+        "license_url": "https://github.com/nextcloud/desktop/blob/master/COPYING",
+        "commit": "2026-12-04T18:55:30Z",
+        "commit_url": "https://github.com/nextcloud/desktop/commit/da39622609b92cd3358b466e2d9f35fa2052e778",
+        "release": {
+          "tag": "v35.0.5",
+          "date": "2026-11-30T16:56:18Z",
+          "url": "https://github.com/nextcloud/desktop/releases/tag/v35.0.5"
+        },
+        "readme_url": "https://github.com/nextcloud/desktop/blob/master/README.md"
+      },
+      {
+        "name": "ocrmypdf/OCRmyPDF",
+        "category": "截图识别",
+        "summary": "为扫描版 PDF 添加文字识别层的命令行工具，使原本只有页面图像的文件可以搜索和复制文字；还可按需旋转页面、校正倾斜。",
+        "platform": "Linux、Windows（资料列出 WSL 安装方式）、macOS、FreeBSD",
+        "cost": "软件费用待核实",
+        "installation": "Linux 可用系统包管理器安装，macOS 可用 Homebrew，Windows 可通过 WSL 安装；需使用命令行，难度中等",
+        "caution": "识别效果取决于扫描质量和所安装的语言包；重要文档应检查识别出的文字。",
+        "scenario": "扫描合同无法搜索关键词？给 PDF 添加文字层，再查找所需条款。",
+        "workflow": {
+          "input": "准备扫描版合同PDF",
+          "action": "运行文字识别并指定语言",
+          "output": "得到可搜索的PDF"
+        },
+        "recommendation_reason": "解决扫描件无法检索的具体问题，输入和成果清晰，适合经常处理纸质文档扫描件的人。",
+        "is_featured": false,
+        "url": "https://github.com/ocrmypdf/OCRmyPDF",
+        "description": "OCRmyPDF adds an OCR text layer to scanned PDF files, allowing them to be searched",
+        "license": "MPL-2.0",
+        "license_url": "https://github.com/ocrmypdf/OCRmyPDF/blob/main/LICENSE",
+        "commit": "2026-12-05T00:14:38Z",
+        "commit_url": "https://github.com/ocrmypdf/OCRmyPDF/commit/4321f84fdeb853937d3b3e03a44b5d4fd3aa4d5d",
+        "release": {
+          "tag": "v17.15.0",
+          "date": "2026-12-05T00:36:38Z",
+          "url": "https://github.com/ocrmypdf/OCRmyPDF/releases/tag/v17.15.0"
+        },
+        "readme_url": "https://github.com/ocrmypdf/OCRmyPDF/blob/main/README.md"
+      },
+      {
+        "name": "weavon/weavon",
+        "category": "办公处理",
+        "summary": "文档格式转换命令行工具，可在 Markdown、HTML、Word 等格式之间转换，也支持将文档输出为 PDF；资料提供 Windows 预编译程序。",
+        "platform": "Windows x64、macOS、Linux",
+        "cost": "软件费用待核实",
+        "installation": "Windows 可通过发布页程序、PowerShell 安装脚本或 Scoop 安装；使用命令行，难度中等",
+        "caution": "复杂排版转换后应检查结果；兼容 Pandoc 的能力有已知差异，替换现有流程前宜先试转换。",
+        "scenario": "用 Markdown 写完报告却要交 Word 文件？转换成 DOCX 后检查排版再提交。",
+        "workflow": {
+          "input": "准备Markdown报告",
+          "action": "将报告转换为DOCX",
+          "output": "得到可提交的Word文档"
+        },
+        "recommendation_reason": "提供 Windows 安装途径，文档格式转换用途明确，适合需要反复制作不同交付格式的人。",
+        "is_featured": false,
+        "url": "https://github.com/weavon/weavon",
+        "description": "Drop-in Pandoc 3.13 replacement in safe Rust. 129 formats, Lua 5.4, citeproc, embedded PDF 1.7, RAG chunker, semantic diff, lint, and WebAssembly.",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/weavon/weavon/blob/main/LICENSE-APACHE",
+        "commit": "2026-12-05T01:29:09Z",
+        "commit_url": "https://github.com/weavon/weavon/commit/85cccaa2b89de7936f5794e1eb36bcfba3cf25a4",
+        "release": {
+          "tag": "v0.2.0",
+          "date": "2026-12-04T16:01:25Z",
+          "url": "https://github.com/weavon/weavon/releases/tag/v0.2.0"
+        },
+        "readme_url": "https://github.com/weavon/weavon/blob/main/README.md"
+      },
+      {
+        "name": "PoxenStudio/mybooks",
+        "category": "影音阅读",
+        "summary": "面向个人或家庭的图书管理服务，可管理电子书和实体书，建立书单、分类与阅读记录，并支持导入目录中的新电子书。",
+        "platform": "可通过 Docker 部署；另提供需 WSL2 的 Windows 安装程序",
+        "cost": "项目说明软件免费；运行设备及相关服务费用另计",
+        "installation": "可用 Docker Compose 部署；Windows 安装程序需 Windows 10 2004 及以上或 Windows 11，并启用 WSL2，难度中等",
+        "caution": "主要用于管理私人书库，不宜将其作为公开图书站点；Windows 用户须先确认 WSL2 条件。",
+        "scenario": "电子书越存越多找不到？导入个人书库，按分类或书名查找。",
+        "workflow": {
+          "input": "准备自己的电子书文件",
+          "action": "导入书库并设置分类",
+          "output": "得到可查找的个人书库"
+        },
+        "recommendation_reason": "围绕个人藏书整理提供明确功能，也给出了 Docker 和 Windows 两种安装路径。",
+        "is_featured": false,
+        "url": "https://github.com/PoxenStudio/mybooks",
+        "description": "📚MyBooks: Enhanced & Easy-to-use personal ebooks management webserver (As known as PoxenStudio/Talebook)",
+        "license": "BSD-2-Clause",
+        "license_url": "https://github.com/PoxenStudio/mybooks/blob/develop/LICENSE",
+        "commit": "2026-12-05T00:14:54Z",
+        "commit_url": "https://github.com/PoxenStudio/mybooks/commit/1fe2afb7211a6e003d4ad3d09bd943b036cc2107",
+        "release": {
+          "tag": "4.8.0",
+          "date": "2026-12-04T14:06:34Z",
+          "url": "https://github.com/PoxenStudio/mybooks/releases/tag/4.8.0"
+        },
+        "readme_url": "https://github.com/PoxenStudio/mybooks/blob/develop/README.md"
+      },
+      {
+        "name": "rusq/slackdump",
+        "category": "备份同步",
+        "summary": "Slack 消息归档工具，可将有权访问的频道、私聊、消息线程和文件保存到本地，并支持继续补充已有归档及搜索归档内容。",
+        "platform": "macOS；其他系统可下载对应发布包，资料明确提及 Windows 可执行文件",
+        "cost": "软件费用待核实；Slack 服务费用另计",
+        "installation": "macOS 可用 Homebrew；其他系统从发布页下载、解压并运行，后续需按指引完成访问配置，难度中等",
+        "caution": "归档操作可能触发工作区安全提醒；使用前应确认组织政策、Slack 服务条款及自己对数据的访问权限。",
+        "scenario": "担心工作区旧消息难再找到？在获准范围内归档对话，留作本地查阅。",
+        "workflow": {
+          "input": "准备有权访问的Slack对话",
+          "action": "选择对话并创建本地归档",
+          "output": "得到可查阅的消息归档"
+        },
+        "recommendation_reason": "适合确有消息留存需求的用户；资料同时明确提示了企业工作区的合规风险。",
+        "is_featured": false,
+        "url": "https://github.com/rusq/slackdump",
+        "description": "Save or export your private and public Slack messages, threads, files, and users locally without admin privileges.",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/rusq/slackdump/blob/master/LICENSE",
+        "commit": "2026-12-04T23:53:23Z",
+        "commit_url": "https://github.com/rusq/slackdump/commit/d05fb8d5306c8f330a7979547effe0f230e79c35",
+        "release": {
+          "tag": "v4.6.0",
+          "date": "2026-12-04T23:21:39Z",
+          "url": "https://github.com/rusq/slackdump/releases/tag/v4.6.0"
+        },
+        "readme_url": "https://github.com/rusq/slackdump/blob/master/README.md"
+      },
+      {
+        "name": "yuan278501381/Tools3000",
+        "category": "系统工具",
+        "summary": "Windows 桌面工具合集，包含剪贴板历史、窗口布局、键盘映射、文本扩展、本地文件搜索、离线文字识别和屏幕录制等功能。",
+        "platform": "Windows 10/11、Windows Server；x64、ARM64",
+        "cost": "软件费用待核实",
+        "installation": "可从发布页下载安装程序或便携版压缩包，也提供 Scoop 安装方式；难度较低",
+        "caution": "功能涉及剪贴板、键盘和屏幕内容；启用前应按需要检查权限与隐私设置，不必一次开启所有模块。",
+        "scenario": "常要重复粘贴地址和固定窗口位置？用剪贴板历史与窗口布局减少重复操作。",
+        "workflow": {
+          "input": "准备常用文字和多个窗口",
+          "action": "找回剪贴记录并调整窗口",
+          "output": "得到便于继续工作的桌面"
+        },
+        "recommendation_reason": "提供 Windows 安装包和便携版，多项日常桌面操作可在同一工具中完成。",
+        "is_featured": false,
+        "url": "https://github.com/yuan278501381/Tools3000",
+        "description": "Native C++20/Rust 28-tool Windows suite (~7.6 MB idle, 0 Electron): instant NTFS & content search (+ 350 KB MCP), SnapZones & Workspaces, CapsLayer, persistent clipboard, Text Expander, 8-lang offline OCR & 1:1 translate, auto-zoom Studio recorder, Spacebar preview, gestures & <2 MB viewer.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/yuan278501381/Tools3000/blob/main/LICENSE",
+        "commit": "2026-12-05T01:25:07Z",
+        "commit_url": "https://github.com/yuan278501381/Tools3000/commit/5131650e7a96f8249f7bffd5d97724cc66f1798d",
+        "release": {
+          "tag": "v1.6.22",
+          "date": "2026-12-05T00:34:48Z",
+          "url": "https://github.com/yuan278501381/Tools3000/releases/tag/v1.6.22"
+        },
+        "readme_url": "https://github.com/yuan278501381/Tools3000/blob/main/README.md"
+      },
+      {
+        "name": "wavetermdev/waveterm",
+        "category": "开发辅助",
+        "summary": "跨平台终端，提供可重连的 SSH 会话、远程文件图形编辑和文件预览；还可接入自行配置的在线或本地模型辅助查看终端内容。",
+        "platform": "Windows 10 1809 及以上、macOS 11 及以上、符合要求的 Linux",
+        "cost": "软件费用待核实；在线模型服务可能另行收费",
+        "installation": "从项目下载页获取桌面版本；SSH 和 AI 功能需分别配置，难度中等",
+        "caution": "适合需要终端或 SSH 的用户；让 AI 读取终端输出或操作文件前，应确认其中没有不宜共享的内容。",
+        "scenario": "远程改文件时网络断开？重连 SSH 会话，继续查看和编辑服务器文件。",
+        "workflow": {
+          "input": "准备服务器连接信息",
+          "action": "连接SSH并编辑远程文件",
+          "output": "得到已更新的服务器文件"
+        },
+        "recommendation_reason": "现成桌面版本覆盖 Windows，远程会话与文件编辑能力针对常见的远程维护问题。",
+        "is_featured": false,
+        "url": "https://github.com/wavetermdev/waveterm",
+        "description": "An open-source, AI-integrated, cross-platform terminal for seamless workflows",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/wavetermdev/waveterm/blob/main/LICENSE",
+        "commit": "2026-12-05T00:56:11Z",
+        "commit_url": "https://github.com/wavetermdev/waveterm/commit/17a64d30d80c851bbe603804f8fff014154a6415",
+        "release": {
+          "tag": "v0.14.5",
+          "date": "2026-04-16T16:01:54Z",
+          "url": "https://github.com/wavetermdev/waveterm/releases/tag/v0.14.5"
+        },
+        "readme_url": "https://github.com/wavetermdev/waveterm/blob/main/README.md"
+      }
+    ],
+    "editorial_version": 2,
+    "generated_at": "2026-12-05T01:32:35.802Z",
+    "architecture": {
+      "version": 2,
+      "collected_at": "2026-12-05T01:32:35.802Z",
+      "status": "empty",
+      "projects": []
+    },
+    "trending": {
+      "version": 2,
+      "source": "https://github.com/trending?since=daily",
+      "collected_at": "2026-12-05T01:32:41.130Z",
+      "status": "ok",
+      "projects": [
+        {
+          "name": "mattpocock/skills",
+          "category": "编程助手技能资料库",
+          "summary": "提供一组可组合、可修改的编程助手技能，帮助开发者在动手改代码前澄清需求，并按自己的工作方式组织任务。README列出了 Claude Code、Codex、GitHub Copilot、Gemini CLI 等工具的接入方法。",
+          "what_is": "这是供编程助手使用的技能资料库，不是独立运行的开发软件。开发者原本需要反复向助手解释需求、约定工作方式，或自行编写提示文件；这里提供可安装、可修改的技能文件，例如让助手先通过提问澄清需求。它帮助组织人与助手的协作，但具体判断和代码检查仍由开发者负责。",
+          "audience": "适合使用编程助手的软件开发者；需要已有的兼容助手和开发项目，普通读者不能把它当作独立软件直接使用。",
+          "example": "以下是假设示例，并非亲测：假设你要修改一个应用功能，先准备项目和初步需求，在已接入技能的编程助手中运行一次项目设置，再使用需求澄清技能回答助手的问题。最终得到更明确的修改方向，之后仍需自行审查实现。",
+          "platform": "面向 README 列出的 Claude Code、Codex、GitHub Copilot、Gemini CLI 等编程助手；操作系统限制待核实。",
+          "cost": "仓库技能文件的获取费用及所用编程助手、模型的费用需分别确认；不能据仓库资料认定整套使用免费。",
+          "installation": "按所用助手选择对应插件安装方式，或通过 skills.sh 复制可编辑文件；随后在每个项目中运行一次 /setup-matt-pocock-skills。插件和复制文件不要在同一助手中同时安装，以免技能重复。",
+          "caution": "技能会影响助手的工作方式，但不保证生成的代码正确；复制到项目的文件需要手动更新。",
+          "scenario": "开发者准备改功能，先让编程助手提问并厘清需求。",
+          "workflow": {
+            "input": "项目代码和初步修改需求",
+            "action": "运行澄清需求技能并回答问题",
+            "output": "供后续开发使用的明确需求"
+          },
+          "url": "https://github.com/mattpocock/skills",
+          "description": "Skills for Real Engineers. Straight from my .agents directory.",
+          "license": "MIT",
+          "license_url": "https://github.com/mattpocock/skills/blob/main/LICENSE",
+          "commit": "2026-12-04T20:12:06Z",
+          "commit_url": "https://github.com/mattpocock/skills/commit/72188b29f453b07d5759c56e303e1542cb1cea92",
+          "release": {
+            "tag": "v1.3.2",
+            "date": "2026-10-29T10:27:41Z",
+            "url": "https://github.com/mattpocock/skills/releases/tag/v1.3.2"
+          },
+          "readme_url": "https://github.com/mattpocock/skills/blob/main/README.md",
+          "trending_rank": 1,
+          "stars_today": 694,
+          "is_featured": false
+        },
+        {
+          "name": "bitcoin/bitcoin",
+          "category": "比特币网络节点与钱包软件",
+          "summary": "Bitcoin Core 连接比特币点对点网络，下载并完整验证区块和交易，也包含钱包；图形界面可选择构建。该仓库是开发用的集成代码树，README另行指向可直接使用的二进制版本。",
+          "what_is": "这是 Bitcoin Core 的软件源代码仓库，不只是查询行情或查看余额的网站。若要自行参与验证，用户原本需要依赖别人的节点提供区块和交易信息；运行 Bitcoin Core 后，软件可以连接比特币网络，下载数据并独立验证。它还包含钱包功能，图形界面则取决于所选构建方式。",
+          "audience": "适合希望运行比特币节点的用户及参与开发、测试的程序员；现成版本不要求编程，从仓库构建则需要技术能力。",
+          "example": "以下是假设示例，并非亲测：假设你想自行核验比特币网络数据，先准备一台用于运行节点的电脑，选用官网提供的可用版本，启动后让软件连接网络、下载并验证区块及交易。最终得到由本机软件验证的数据；具体设备和存储要求需另查文档。",
+          "platform": "README提到持续集成测试覆盖 Windows、Linux 和 macOS；各平台具体安装要求待核实。",
+          "cost": "软件获取费用及运行节点所需的存储、网络和电力成本需分别评估；README未给出总费用。",
+          "installation": "需要直接使用时，按 README 指向的 bitcoincore.org 下载页获取二进制版本；从本仓库构建则参照 doc 目录中的对应平台说明。",
+          "caution": "仓库主分支虽定期构建和测试，但不保证完全稳定。涉及钱包和资金时应格外谨慎，具体备份与安全操作须查阅正式文档。",
+          "scenario": "在自己的电脑上连接比特币网络，独立验证区块和交易。",
+          "workflow": {
+            "input": "可运行节点的电脑与网络",
+            "action": "连接网络并下载、验证数据",
+            "output": "本机验证的区块和交易"
+          },
+          "url": "https://github.com/bitcoin/bitcoin",
+          "description": "Bitcoin Core integration/staging tree",
+          "license": "MIT",
+          "license_url": "https://github.com/bitcoin/bitcoin/blob/master/COPYING",
+          "commit": "2026-12-04T16:36:09Z",
+          "commit_url": "https://github.com/bitcoin/bitcoin/commit/52562c9546dc3196bf2d7dda67fd40723d70bed5",
+          "release": {
+            "tag": "v32.1",
+            "date": "2026-10-28T14:23:53Z",
+            "url": "https://github.com/bitcoin/bitcoin/releases/tag/v32.1"
+          },
+          "readme_url": "https://github.com/bitcoin/bitcoin/blob/master/README.md",
+          "trending_rank": 2,
+          "stars_today": 49,
+          "is_featured": false
+        },
+        {
+          "name": "thesysdev/openui",
+          "category": "生成式界面开发框架",
+          "summary": "OpenUI 是用于开发生成式界面的框架。开发者限定可用组件后，可据此生成给模型的指令，再把模型持续输出的结构化界面内容逐步渲染出来。README列出 React、Vue、Svelte 和 Angular 的运行支持，并提供在线演示环境与应用脚手架。",
+          "what_is": "这是供开发者集成到应用中的生成式界面框架，不是输入一句话就能交付成品应用的软件。过去，团队需要自行规定模型怎样描述按钮、表格等界面，并处理持续输出的内容；OpenUI 提供界面描述语言、组件约束和渲染工具，帮助把模型输出转换为应用中的可交互界面。",
+          "audience": "适合开发聊天助手或交互式应用的前后端开发者；集成到产品需要编程，普通读者可尝试在线演示环境。",
+          "example": "以下是假设示例，并非亲测：假设你要为内部助手制作能显示表格的聊天界面，先准备允许使用的表格等组件和模型接入方式，再用 OpenUI 创建应用基础、生成组件指令并渲染模型输出。最终，助手回复可逐步呈现为结构化界面。",
+          "platform": "开发层面支持 React、Vue、Svelte、Angular；README另提供在线 Playground。具体部署平台要求待核实。",
+          "cost": "仓库资料未说明完整使用成本；模型调用、部署及其他服务是否收费需分别核实。",
+          "installation": "README提供 npx @openuidev/cli@latest create --name genui-chat-app 创建示例应用；后续模型接入和运行配置需参照项目文档。",
+          "caution": "这是开发框架，生成的界面受允许的组件和模型输出影响；README明确表示项目没有官方加密货币或代币。",
+          "scenario": "为聊天助手开发能随回复逐步显示表格等组件的界面。",
+          "workflow": {
+            "input": "允许的组件与模型接入方式",
+            "action": "生成指令并渲染模型输出",
+            "output": "逐步呈现的结构化界面"
+          },
+          "url": "https://github.com/thesysdev/openui",
+          "description": "The Open Standard for Generative UI",
+          "license": "MIT",
+          "license_url": "https://github.com/thesysdev/openui/blob/main/LICENSE",
+          "commit": "2026-12-04T20:31:53Z",
+          "commit_url": "https://github.com/thesysdev/openui/commit/a659d61b5ce0c1d525113560c5cac6bc7693c29d",
+          "release": {
+            "tag": "@openuidev/devtools@0.3.2",
+            "date": "2026-12-04T20:34:50Z",
+            "url": "https://github.com/thesysdev/openui/releases/tag/%40openuidev/devtools%400.3.2"
+          },
+          "readme_url": "https://github.com/thesysdev/openui/blob/main/README.md",
+          "trending_rank": 3,
+          "stars_today": 231,
+          "is_featured": false
+        },
+        {
+          "name": "andrewyng/openworker",
+          "category": "AI 工作助手与开发工具包",
+          "summary": "OpenWorker 同时提供桌面应用和供开发者使用的 Harness SDK。桌面应用可利用获准访问的本地文件及连接工具，辅助研究、写作、代码审查和重复任务；用户可选择云端或本地模型，并设置操作审批。SDK用于在自有应用中集成智能体工作流程。",
+          "what_is": "这既是一款桌面 AI 工作助手，也包含供开发者集成的工具包。以整理会议材料为例，用户原本需要逐份阅读笔记、汇总并撰写简报；桌面应用可在获得文件夹访问权限后协助生成初稿，并展示工具活动及待批准操作。开发工具包则帮助程序员在自己的应用中处理工具调用、审批和会话等环节。",
+          "audience": "整理资料、撰写报告或审查代码的人可使用桌面应用，不必编程；开发者使用 SDK 则需要编程。",
+          "example": "以下是假设示例，并非亲测：假设你要把会议记录整理成简报，先准备一个存有文本或 Markdown 笔记的文件夹，在桌面应用中配置云端或本地模型，并授予该文件夹的访问权限。提出简报请求、查看操作和审批提示后，得到供人工复核的简报草稿。",
+          "platform": "桌面应用提供 macOS 12 及以上版本（Apple Silicon）和 Windows 10/11（x64）下载；SDK面向自建桌面或网页应用。",
+          "cost": "README未给出桌面应用或 SDK 的完整费用说明；所选云端模型可能另有费用，本地运行也需要计算设备成本。",
+          "installation": "按 README 提供的链接下载对应桌面应用，打开后配置模型密钥或连接本地 Ollama。开发者可通过 npm install @openworkerai/harness-sdk 安装 TypeScript SDK。",
+          "caution": "桌面应用仍处于公开测试阶段；Windows 构建尚未完成代码签名，可能出现 SmartScreen 警告。授予工具和文件权限前应确认范围，并审查需批准的操作。",
+          "scenario": "让桌面助手根据获准访问的会议笔记拟写简报。",
+          "workflow": {
+            "input": "会议笔记文件夹和模型",
+            "action": "授权访问并提出简报请求",
+            "output": "待人工复核的简报草稿"
+          },
+          "url": "https://github.com/andrewyng/openworker",
+          "description": null,
+          "license": "MIT",
+          "license_url": "https://github.com/andrewyng/openworker/blob/main/LICENSE",
+          "commit": "2026-12-04T03:00:39Z",
+          "commit_url": "https://github.com/andrewyng/openworker/commit/83dc779b6e6f36316b4886a7ba460b687d5ae183",
+          "release": {
+            "tag": "v0.3.1",
+            "date": "2026-10-05T21:12:52Z",
+            "url": "https://github.com/andrewyng/openworker/releases/tag/v0.3.1"
+          },
+          "readme_url": "https://github.com/andrewyng/openworker/blob/main/README.md",
+          "trending_rank": 4,
+          "stars_today": 297,
+          "is_featured": false
+        },
+        {
+          "name": "Universidade-Livre/ciencia-da-computacao",
+          "category": "计算机科学自学课程资料库",
+          "summary": "这是一份以巴西葡萄牙语在线材料为主的计算机科学自学课程指南，按学科基础组织学习内容，并为科目列出推荐阅读。它面向希望系统学习计算机科学、能够独立安排进度且愿意参与学习社区的人，而非特定技术的速成培训。",
+          "what_is": "这是计算机科学自学课程资料库，不是需要安装的教学软件。自学者原本要自行寻找课程、比较内容并决定先学什么；该仓库把来自教育机构的在线材料组织成较有结构的学习路径，并列出推荐阅读，帮助安排基础知识的学习。实际选课、完成练习和坚持学习仍由学习者自己负责。",
+          "audience": "适合能阅读巴西葡萄牙语、希望系统自学计算机科学的人；浏览资料不需要编程或自建服务，学习中可能涉及编程。",
+          "example": "以下是假设示例，并非亲测：假设你想从基础开始自学计算机科学，先准备每周可投入的学习时间，打开仓库课程目录，选一门基础科目并查看其在线课程和推荐阅读，再自行安排练习。最终得到一份个人学习计划，而不是自动取得课程证书。",
+          "platform": "可通过 GitHub 在浏览器中阅读；课程链接对应的具体平台要求待核实。",
+          "cost": "README称所选课程应免费或可开放观看，但也提醒多数推荐书籍并非免费；其他学习费用需逐项核实。",
+          "installation": "无需安装软件，打开仓库 README 和课程目录即可浏览；学习外部课程时按各课程页面的要求操作。",
+          "caution": "材料主要使用巴西葡萄牙语，侧重计算机科学基础而非特定岗位技能培训；课程是否提供证书及其条件待核实。",
+          "scenario": "按结构化课程目录制定计算机科学基础自学计划。",
+          "workflow": {
+            "input": "学习时间与基础目标",
+            "action": "选科目并阅读课程材料",
+            "output": "个人学习计划与学习记录"
+          },
+          "url": "https://github.com/Universidade-Livre/ciencia-da-computacao",
+          "description": "🎓 Um caminho para a educação autodidata em Ciência da Computação!",
+          "license": "MIT",
+          "license_url": "https://github.com/Universidade-Livre/ciencia-da-computacao/blob/main/LICENSE",
+          "commit": "2026-05-20T23:56:38Z",
+          "commit_url": "https://github.com/Universidade-Livre/ciencia-da-computacao/commit/b995c118fdb3929412004ee041a25c77cb0aa997",
+          "release": null,
+          "readme_url": "https://github.com/Universidade-Livre/ciencia-da-computacao/blob/main/README.md",
+          "trending_rank": 5,
+          "stars_today": 59,
+          "is_featured": false
+        }
+      ]
+    }
   }
 }
