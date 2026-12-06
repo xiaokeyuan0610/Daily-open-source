@@ -11029,7 +11029,7 @@
     "delivery_format_version": 6
   },
   "2026-12-07": {
-    "status": "sending",
+    "status": "sent",
     "projects": [
       {
         "name": "jordond/dfdu",
@@ -11461,6 +11461,8 @@
           "is_featured": false
         }
       ]
-    }
+    },
+    "sent_at": "2026-12-06T18:53:58.490Z",
+    "delivery_format_version": 6
   }
 }
