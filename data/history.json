@@ -11464,5 +11464,469 @@
     },
     "sent_at": "2026-12-06T18:53:58.490Z",
     "delivery_format_version": 6
+  },
+  "2026-12-08": {
+    "status": "prepared",
+    "projects": [
+      {
+        "name": "freeplane/freeplane",
+        "category": "笔记写作",
+        "summary": "Freeplane 是用于整理想法和知识的思维导图应用，适合把学习笔记、计划和讨论内容组织成可浏览的结构。可安装使用，也可从移动存储设备运行。",
+        "platform": "安装当前版本 Java 的操作系统，包括 Windows；具体系统版本要求待核实",
+        "cost": "软件免费；其他可能费用待核实",
+        "installation": "从 SourceForge 下载并安装；也支持从移动存储设备运行，需准备 Java，难度中等",
+        "caution": "运行需要 Java；较复杂的导图功能可能需要花时间熟悉。",
+        "scenario": "旅行计划越写越乱？用思维导图分开整理行程、交通和待办。",
+        "workflow": {
+          "input": "准备行程和待办事项",
+          "action": "建立主题与分支节点",
+          "output": "得到清晰的行程导图"
+        },
+        "recommendation_reason": "用途明确，适合从一件具体的整理任务开始，资料也说明了下载和运行方式。",
+        "is_featured": true,
+        "url": "https://github.com/freeplane/freeplane",
+        "description": "Application for Mind Mapping, Knowledge Management, Project Management. Develop, organize and communicate your ideas and knowledge in the most effective way.",
+        "license": "GPL-2.0",
+        "license_url": "https://github.com/freeplane/freeplane/blob/1.13.x/license.txt",
+        "commit": "2026-12-07T21:43:50Z",
+        "commit_url": "https://github.com/freeplane/freeplane/commit/f62b7042c064835d38f0c7f8589015d5f4c2ea24",
+        "release": {
+          "tag": "release-1.13.5",
+          "date": "2026-11-11T19:30:05Z",
+          "url": "https://github.com/freeplane/freeplane/releases/tag/release-1.13.5"
+        },
+        "readme_url": "https://github.com/freeplane/freeplane/blob/1.13.x/README.md"
+      },
+      {
+        "name": "madebyzan/knovum",
+        "category": "笔记写作",
+        "summary": "Knovum 是本地优先的知识工作区，可把笔记、PDF、网页、录音等资料放进同一空间，通过画布整理关联，并搜索资料或查看带来源定位的问答结果。",
+        "platform": "Windows 10 2004 及以上 x64；macOS 14 及以上",
+        "cost": "软件及所选 AI 模型的具体费用待核实",
+        "installation": "从项目发布页下载桌面应用；安装细节待核实，使用 AI 功能可能还需配置模型",
+        "caution": "选择云端模型时，任务所需内容会发送给所选服务商；不要把本地优先理解为所有操作都离线。",
+        "scenario": "会议录音和参考 PDF 放得太散？集中整理后按来源查找依据。",
+        "workflow": {
+          "input": "准备录音和参考PDF",
+          "action": "加入空间并检索问题",
+          "output": "得到可追溯的资料线索"
+        },
+        "recommendation_reason": "适合资料类型多、需要核对出处的人；平台和数据处理方式有较明确说明。",
+        "is_featured": false,
+        "url": "https://github.com/madebyzan/knovum",
+        "description": "A local-first AI knowledge workspace that turns scattered notes, PDFs and recordings into connected knowledge, cited answers and finished work.",
+        "license": "MIT",
+        "license_url": "https://github.com/madebyzan/knovum/blob/main/LICENSE",
+        "commit": "2026-12-08T01:23:37Z",
+        "commit_url": "https://github.com/madebyzan/knovum/commit/056d79907643bc6308e4c9bb7124ee618fecce95",
+        "release": {
+          "tag": "v0.5.0",
+          "date": "2026-12-03T19:48:03Z",
+          "url": "https://github.com/madebyzan/knovum/releases/tag/v0.5.0"
+        },
+        "readme_url": "https://github.com/madebyzan/knovum/blob/main/README.md"
+      },
+      {
+        "name": "jztan/pdf-mcp",
+        "category": "办公处理",
+        "summary": "pdf-mcp 是供 AI 客户端调用的 PDF 检索工具，可搜索单份或整文件夹的 PDF，返回带页码的摘录，并支持按需读取页面、表格及扫描件文字。",
+        "platform": "Claude Desktop 扩展支持 Windows 10 及以上、macOS 13 及以上；其他 MCP 客户端的平台要求待核实",
+        "cost": "工具及所用 AI 客户端的具体费用待核实",
+        "installation": "Claude Desktop 可下载扩展文件并在扩展设置中安装；其他客户端需配置 Python 和 MCP，难度中等",
+        "caution": "需要兼容的 AI 客户端；首次启动会下载组件。生成的回答仍应对照原 PDF 核实。",
+        "scenario": "长篇报告里找不到某项数据？检索 PDF 并回到对应页核对。",
+        "workflow": {
+          "input": "准备报告PDF和问题",
+          "action": "检索相关页及摘录",
+          "output": "得到带页码的核对依据"
+        },
+        "recommendation_reason": "把检索结果关联到页码，适合需要查证原文的阅读任务。",
+        "is_featured": false,
+        "url": "https://github.com/jztan/pdf-mcp",
+        "description": "Agentic RAG over one PDF or a whole folder, with page-level evidence to check every answer: hybrid search, selective page reads, tables, OCR, charts, and CJK layouts.",
+        "license": "MIT",
+        "license_url": "https://github.com/jztan/pdf-mcp/blob/develop/LICENSE",
+        "commit": "2026-12-08T00:27:06Z",
+        "commit_url": "https://github.com/jztan/pdf-mcp/commit/88d3d4543591e7f3cf2bf67c81f379995c3ca577",
+        "release": {
+          "tag": "v3.8.3",
+          "date": "2026-12-05T04:27:37Z",
+          "url": "https://github.com/jztan/pdf-mcp/releases/tag/v3.8.3"
+        },
+        "readme_url": "https://github.com/jztan/pdf-mcp/blob/develop/README.md"
+      },
+      {
+        "name": "WSL043/DSH-Portable",
+        "category": "办公处理",
+        "summary": "DSH-Portable 是独立社区制作的便携式 DeepSeek Harness 发行版，侧重把应用、会话、设置、插件和工作区放在一个文件夹中，便于在同系统和架构的电脑间迁移。",
+        "platform": "稳定版支持 Windows x64、macOS、Linux；基于官方桌面端的 1.x 候选版仅支持 Windows x64",
+        "cost": "软件及可能使用的 AI 服务费用待核实",
+        "installation": "Windows 可下载在线便携启动器或离线 ZIP；其他平台下载对应压缩包，难度较低",
+        "caution": "这是独立社区项目，不是官方桌面端；迁移时须匹配系统和架构，维护频率可能降低。",
+        "scenario": "需要换电脑继续使用原有 AI 会话？迁移整个便携文件夹。",
+        "workflow": {
+          "input": "准备现有会话和工作区",
+          "action": "将便携文件夹移至另一台兼容电脑",
+          "output": "继续使用原有工作区"
+        },
+        "recommendation_reason": "便携需求具体，Windows 下载方式清楚；但应先确认版本与设备兼容。",
+        "is_featured": false,
+        "url": "https://github.com/WSL043/DSH-Portable",
+        "description": "Portable DeepSeek Harness for Windows, macOS and Linux. Keep chats, settings, plugins and workspace in one folder. 1.x wraps the official Windows desktop. Independent community project. | DeepSeek Harness 便携版，会话、设置、插件和工作区随文件夹迁移。稳定版支持三平台，1.x 基于官方 Windows 桌面端。独立社区项目。",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/WSL043/DSH-Portable/blob/main/LICENSE",
+        "commit": "2026-12-08T00:00:35Z",
+        "commit_url": "https://github.com/WSL043/DSH-Portable/commit/9dde10caeeafe6cd93a647f8657b4187f60599ac",
+        "release": {
+          "tag": "v0.9.21",
+          "date": "2026-12-07T23:45:06Z",
+          "url": "https://github.com/WSL043/DSH-Portable/releases/tag/v0.9.21"
+        },
+        "readme_url": "https://github.com/WSL043/DSH-Portable/blob/main/README.md"
+      },
+      {
+        "name": "Cay-Zhang/RSSBud",
+        "category": "影音阅读",
+        "summary": "RSSBud 帮助用户从网页发现 RSS 订阅源，包括适用于网页的 RSSHub 订阅源，并可将找到的订阅源交给支持的阅读器或订阅服务。",
+        "platform": "iOS 15 及以上；Apple 芯片 macOS 12 及以上",
+        "cost": "App Store 应用价格及第三方订阅服务费用待核实",
+        "installation": "通过 App Store 安装，难度较低",
+        "caution": "它主要用于发现和发送订阅源，并非资料所描述的独立 RSS 阅读器；部分订阅依赖 RSSHub 或第三方服务。",
+        "scenario": "喜欢的网站找不到订阅入口？分享网页给 RSSBud 查找订阅源。",
+        "workflow": {
+          "input": "准备想订阅的网页",
+          "action": "检测并选择订阅源",
+          "output": "得到可交给阅读器的订阅地址"
+        },
+        "recommendation_reason": "解决找不到 RSS 地址的小问题，安装入口和支持平台明确。",
+        "is_featured": false,
+        "url": "https://github.com/Cay-Zhang/RSSBud",
+        "description": "An RSS feed discovery app for iOS/macOS that works particularly well with RSSHub, a popular feed generation service. Available on the App Store.",
+        "license": "MIT",
+        "license_url": "https://github.com/Cay-Zhang/RSSBud/blob/main/LICENSE",
+        "commit": "2026-12-08T00:09:26Z",
+        "commit_url": "https://github.com/Cay-Zhang/RSSBud/commit/370bb5aa7aa9dc385f28229419038248583e2799",
+        "release": null,
+        "readme_url": "https://github.com/Cay-Zhang/RSSBud/blob/main/README.md"
+      },
+      {
+        "name": "slurdge/goeland",
+        "category": "影音阅读",
+        "summary": "goeland 可读取 RSS、Atom 等订阅源，筛选文章并制作 HTML 邮件摘要，适合把多个来源的更新汇总到邮箱定期阅读。",
+        "platform": "Windows、Linux、macOS；资料列有对应架构的发布文件",
+        "cost": "软件及邮件发送服务的费用待核实",
+        "installation": "从发布页下载可执行文件，首次运行后编辑配置文件并填写邮件设置，难度中等",
+        "caution": "发送邮件需要配置 SMTP；全文提取效果取决于文章来源。",
+        "scenario": "每天要打开好几个资讯站？把订阅更新汇成一封邮件。",
+        "workflow": {
+          "input": "准备订阅地址和邮箱设置",
+          "action": "配置来源、筛选和发送计划",
+          "output": "收到定期资讯邮件"
+        },
+        "recommendation_reason": "把分散的订阅更新变成固定阅读入口，且提供 Windows 可执行文件。",
+        "is_featured": false,
+        "url": "https://github.com/slurdge/goeland",
+        "description": "Turn any RSS/Atom feed into a beautiful email digest",
+        "license": "MIT",
+        "license_url": "https://github.com/slurdge/goeland/blob/master/LICENSE",
+        "commit": "2026-12-07T22:24:47Z",
+        "commit_url": "https://github.com/slurdge/goeland/commit/42daac3f9c88de0b9ba18ba6f04dc906add9f798",
+        "release": {
+          "tag": "v0.30.1",
+          "date": "2026-12-07T22:25:01Z",
+          "url": "https://github.com/slurdge/goeland/releases/tag/v0.30.1"
+        },
+        "readme_url": "https://github.com/slurdge/goeland/blob/master/README.md"
+      },
+      {
+        "name": "roshanlam/iFetch",
+        "category": "备份同步",
+        "summary": "iFetch 是面向 iCloud Drive 的命令行下载工具，可批量下载文件夹，在再次运行时跳过未变化文件，并支持中断续传、本地版本记录和完整性校验。",
+        "platform": "需要 Python 3.10 及以上；具体操作系统支持范围待核实",
+        "cost": "软件及 iCloud 等相关服务费用待核实",
+        "installation": "通过 pip 安装并完成 iCloud 身份验证，属于命令行工具，难度中等",
+        "caution": "主要用途是从 iCloud 下载，并非双向同步；首次使用前应了解账号验证和备份保存位置。",
+        "scenario": "想给 iCloud Drive 留一份本地副本？批量下载并在下次跳过未变化文件。",
+        "workflow": {
+          "input": "准备iCloud账号和目标文件夹",
+          "action": "选择云端内容并执行下载",
+          "output": "得到本地文件副本"
+        },
+        "recommendation_reason": "适合已有大量 iCloud 文件、需要可重复执行本地下载的人。",
+        "is_featured": false,
+        "url": "https://github.com/roshanlam/iFetch",
+        "description": "🚀 Bulk download your iCloud Drive files and folders with a simple command line tool",
+        "license": "MIT",
+        "license_url": "https://github.com/roshanlam/iFetch/blob/main/LICENSE",
+        "commit": "2026-12-07T23:04:55Z",
+        "commit_url": "https://github.com/roshanlam/iFetch/commit/ed5a52367a60e6bf43a25717b8d867a5d59768ab",
+        "release": null,
+        "readme_url": "https://github.com/roshanlam/iFetch/blob/main/ReadMe.md"
+      },
+      {
+        "name": "pojntfx/octarchive",
+        "category": "备份同步",
+        "summary": "Octarchive 可把 GitHub、Forgejo 或 Tangled 账号下的代码仓库克隆到本地文件夹，用于保留账号仓库的本地副本。",
+        "platform": "Windows、Linux、macOS；发布页提供对应可执行文件",
+        "cost": "软件及代码托管服务相关费用待核实",
+        "installation": "从发布页下载可执行文件，配置托管平台访问凭据后运行命令，难度中等",
+        "caution": "面向拥有代码仓库的用户；访问令牌应妥善保管，并定期检查本地备份是否完整。",
+        "scenario": "担心托管账号无法访问？将名下仓库批量备份到本地。",
+        "workflow": {
+          "input": "准备托管账号访问令牌",
+          "action": "批量克隆账号仓库",
+          "output": "得到本地仓库副本"
+        },
+        "recommendation_reason": "备份目标和操作方式清楚，但用途限于需要保存代码仓库的人。",
+        "is_featured": false,
+        "url": "https://github.com/pojntfx/octarchive",
+        "description": "Simple tool to back up all repos on a GitHub/Forgejo/Tangled account to a local folder.",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/pojntfx/octarchive/blob/main/LICENSE",
+        "commit": "2026-12-07T22:34:15Z",
+        "commit_url": "https://github.com/pojntfx/octarchive/commit/ac94f97ad33025587ab4c2891910eb61bad49b38",
+        "release": {
+          "tag": "v0.3.0",
+          "date": "2026-12-07T22:47:27Z",
+          "url": "https://github.com/pojntfx/octarchive/releases/tag/v0.3.0"
+        },
+        "readme_url": "https://github.com/pojntfx/octarchive/blob/main/README.md"
+      },
+      {
+        "name": "masterflai/pmca-re-reloaded",
+        "category": "系统工具",
+        "summary": "PMCA-RE RELOADED 是索尼相机资料管理工具，可集中保存相机设置文件、LUT、应用和固件，并通过 USB 查看设备信息、准备存储卡内容；具体能力随相机型号而异。",
+        "platform": "Windows、macOS、Linux；支持的相机型号需逐一核对",
+        "cost": "软件及可能涉及的第三方内容费用待核实",
+        "installation": "从发布页下载桌面应用；连接相机或存储卡后使用，具体安装步骤待核实",
+        "caution": "管理的是相机设置等资料，不是照片和视频备份；修改隐藏设置或固件可能影响设备及保修。",
+        "scenario": "换拍摄项目要找回相机设置？在资料库中查找已保存的设置文件。",
+        "workflow": {
+          "input": "准备相机设置文件",
+          "action": "加入资料库并查找",
+          "output": "找到下次拍摄要用的设置"
+        },
+        "recommendation_reason": "对索尼相机用户有明确用途，资料也说明了设备兼容性和修改设置的风险。",
+        "is_featured": false,
+        "url": "https://github.com/masterflai/pmca-re-reloaded",
+        "description": "Everything around your Sony camera, in one toolkit: keep settings files, LUTs, backups, apps and firmware safe, prepare them for the memory card, install apps and change hidden settings. A Rust rewrite of PMCA-RE (Sony-PMCA-RE) for Windows, macOS and Linux.",
+        "license": "MIT",
+        "license_url": "https://github.com/masterflai/pmca-re-reloaded/blob/main/LICENSE.txt",
+        "commit": "2026-12-07T21:42:56Z",
+        "commit_url": "https://github.com/masterflai/pmca-re-reloaded/commit/cd0830ee30dc7f997309fca972f1c48824a9a3f4",
+        "release": {
+          "tag": "v1.19.0",
+          "date": "2026-12-07T21:29:45Z",
+          "url": "https://github.com/masterflai/pmca-re-reloaded/releases/tag/v1.19.0"
+        },
+        "readme_url": "https://github.com/masterflai/pmca-re-reloaded/blob/main/README.md"
+      },
+      {
+        "name": "nomadkaraoke/karaoke-gen",
+        "category": "设计创作",
+        "summary": "Karaoke Generator 可从音频制作伴奏与同步歌词的卡拉 OK 视频，提供本地和远程命令行方式，并支持在最终渲染前人工校对歌词。",
+        "platform": "需 Python 3.10 至 3.13 和 FFmpeg；具体操作系统支持范围待核实",
+        "cost": "软件及转写、远程处理等服务费用待核实；可选本地 Whisper 转写",
+        "installation": "通过 pip 安装，还需配置 FFmpeg 和转写方式；本地分离音轨建议使用合适的 GPU，难度较高",
+        "caution": "同步歌词必须有转写数据；使用歌曲和歌词制作、分享视频前应确认相关权利。",
+        "scenario": "聚会想用自备歌曲练唱？分离伴奏、校对歌词后制作跟唱视频。",
+        "workflow": {
+          "input": "准备有使用权的歌曲音频",
+          "action": "分离伴奏并校对同步歌词",
+          "output": "得到卡拉OK视频"
+        },
+        "recommendation_reason": "创作成果具体，但依赖较多，更适合愿意配置命令行环境的用户。",
+        "is_featured": false,
+        "url": "https://github.com/nomadkaraoke/karaoke-gen",
+        "description": "Generate karaoke videos, by downloading audio and lyrics, separating instrumentals, synchronising lyrics using transcription models, rendering CDG and uploading videos to YouTube / Dropbox / Google Drive",
+        "license": "MIT",
+        "license_url": "https://github.com/nomadkaraoke/karaoke-gen/blob/main/LICENSE",
+        "commit": "2026-12-08T00:25:49Z",
+        "commit_url": "https://github.com/nomadkaraoke/karaoke-gen/commit/55ad4055975bbcd0237b4bc6ba5372035dda1f24",
+        "release": {
+          "tag": "v0.299.1",
+          "date": "2026-12-08T00:27:30Z",
+          "url": "https://github.com/nomadkaraoke/karaoke-gen/releases/tag/v0.299.1"
+        },
+        "readme_url": "https://github.com/nomadkaraoke/karaoke-gen/blob/main/README.md"
+      }
+    ],
+    "editorial_version": 2,
+    "generated_at": "2026-12-08T01:33:11.194Z",
+    "architecture": {
+      "version": 2,
+      "collected_at": "2026-12-08T01:33:11.194Z",
+      "status": "unavailable",
+      "projects": []
+    },
+    "trending": {
+      "version": 2,
+      "source": "https://github.com/trending?since=daily",
+      "collected_at": "2026-12-08T01:33:16.129Z",
+      "status": "ok",
+      "projects": [
+        {
+          "name": "jesdga95/basalt",
+          "category": "本地大语言模型运行引擎",
+          "summary": "Basalt 在配备 NVIDIA Blackwell GPU 的电脑上运行其支持的大语言模型。部分模型内容可放在系统内存中，并可选用多块 GPU。它提供网页界面，也能通过兼容 OpenAI 和 Anthropic 的接口供其他程序调用。",
+          "what_is": "Basalt 是一款本地大语言模型运行引擎。通常，要在自己的电脑上使用大型模型，需要自行处理模型文件、显存不足和服务接口等问题；它负责加载其支持的模型，并把部分放不进显存的内容留在系统内存，再通过网页界面或接口提供问答服务。使用前仍需准备符合要求的显卡和模型文件。",
+          "audience": "适合有 NVIDIA Blackwell 设备、希望在本机运行模型的开发者或技术用户；配置和运行需要命令行操作，普通读者难以直接使用。",
+          "example": "以下是帮助理解的示例，并非亲测：假设你要在自己的电脑上使用 README 列出的 Qwen 模型，先准备符合要求的 Blackwell 设备和对应的 Basalt 模型文件，再按示例填写配置文件并启动服务。完成后，可在网页界面提问，或让支持相应接口的程序连接本地服务。",
+          "platform": "Linux x86-64、Windows x64 的指定 Blackwell 设备；另支持 Linux Arm64 的 GB10 设备。README 还列出需从源码构建的 Windows on Arm 情况。",
+          "cost": "软件费用待核实；显卡、内存及运行所需资源需自行准备。",
+          "installation": "可下载 Linux 或 Windows 预编译包，也可按 README 用 CMake 和 Ninja 从源码构建；另需准备 CUDA、Python、足够内存及对应模型文件。填写 basalt_config.json 后运行 serve 命令。",
+          "caution": "仅支持 README 列出的设备与模型范围。预编译 Linux 包对系统库有要求，README 明确指出它不能直接运行在 Ubuntu 22.04 上；模型放入系统内存也不代表可以省去内存需求。",
+          "scenario": "在配备 Blackwell GPU 的电脑上运行支持的模型，供本机问答或程序调用。",
+          "workflow": {
+            "input": "准备支持的模型文件和配置",
+            "action": "启动服务并提交问题",
+            "output": "获得模型回复"
+          },
+          "url": "https://github.com/jesdga95/basalt",
+          "description": "Local inference engine optimized for NVIDIA Blackwell",
+          "license": "MIT",
+          "license_url": "https://github.com/jesdga95/basalt/blob/main/LICENSE",
+          "commit": "2026-12-08T00:53:01Z",
+          "commit_url": "https://github.com/jesdga95/basalt/commit/4163370567bf74e12140879bedbdb07c10301139",
+          "release": {
+            "tag": "v0.7.1",
+            "date": "2026-12-06T23:45:26Z",
+            "url": "https://github.com/jesdga95/basalt/releases/tag/v0.7.1"
+          },
+          "readme_url": "https://github.com/jesdga95/basalt/blob/main/README.md",
+          "trending_rank": 6,
+          "stars_today": 523,
+          "is_featured": false
+        },
+        {
+          "name": "magnitudedev/magnitude",
+          "category": "本地大语言模型运行软件",
+          "summary": "Magnitude 帮助用户在已有的 Mac 或 PC 上运行开放模型。它会利用 GPU、系统内存和 SSD 分担模型存储，并提供针对本机硬件的自动配置；README 还介绍了连接 Pi、OpenCode、Hermes、Codex 等已有智能体的功能。",
+          "what_is": "Magnitude 是一款本地模型运行软件，提供桌面安装包和命令行版本。通常，大模型需要较多显存，用户还得自行调整运行配置；它尝试把模型分布在 GPU、系统内存和 SSD 上，并按当前硬件自动配置，让用户在已有电脑上运行模型，也可把本地模型连接到正在使用的智能体工具。",
+          "audience": "适合想在本机使用开放模型的普通用户和开发者；桌面版可从安装包开始使用，命令行及智能体连接需要相应操作经验。",
+          "example": "以下是帮助理解的示例，并非亲测：假设你想让已有的 Codex 使用本机模型，先准备一台有足够存储空间的电脑，安装适合系统的 Magnitude 版本并获取要运行的模型，再按软件提供的连接方式接入 Codex。完成后，Codex 可向本机运行的模型发送请求。",
+          "platform": "提供 macOS 的 Apple Silicon 和 Intel 安装包、Windows x64 安装包，以及 Linux x64、Linux ARM64 安装包；README 称可使用 Apple Silicon、NVIDIA、AMD、Intel 或仅 CPU 的硬件。",
+          "cost": "README 称软件免费且没有按 token 收费；电脑硬件、电力、存储等使用成本需自行承担。",
+          "installation": "桌面使用可按系统下载对应安装包；服务器可选用命令行安装方式，README 也提供 Docker 安装文档。模型获取与具体配置应按项目文档操作。",
+          "caution": "模型能否运行及使用体验仍取决于电脑的内存、存储和处理能力；将模型放在 SSD 上不等于无需本地资源。具体支持的模型和硬件要求需结合项目文档核对。",
+          "scenario": "在已有电脑上运行开放模型，并把它接入常用的智能体工具。",
+          "workflow": {
+            "input": "准备电脑和要运行的模型",
+            "action": "在软件中加载模型并连接工具",
+            "output": "工具获得本地模型回复"
+          },
+          "url": "https://github.com/magnitudedev/magnitude",
+          "description": "Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+          "license": "Apache-2.0",
+          "license_url": "https://github.com/magnitudedev/magnitude/blob/main/LICENSE",
+          "commit": "2026-12-08T00:05:27Z",
+          "commit_url": "https://github.com/magnitudedev/magnitude/commit/7e00001e61cbd4c9ed42d17fe598a3d451301646",
+          "release": {
+            "tag": "@magnitudedev/cli@0.3.20",
+            "date": "2026-12-08T00:19:53Z",
+            "url": "https://github.com/magnitudedev/magnitude/releases/tag/%40magnitudedev/cli%400.3.20"
+          },
+          "readme_url": "https://github.com/magnitudedev/magnitude/blob/main/README.md",
+          "trending_rank": 7,
+          "stars_today": 1026,
+          "is_featured": false
+        },
+        {
+          "name": "flectar/mail",
+          "category": "邮件、日历和联系人客户端",
+          "summary": "Flectar Mail 是整合邮件、日历和联系人的原生客户端。README 称它支持 Gmail、Outlook、Microsoft 365，以及多种标准邮件和日历服务；已同步的邮箱与日历数据可在离线时使用。默认阻止邮件中的远程图片，邮件渲染也不运行其中的脚本。",
+          "what_is": "Flectar Mail 是一款独立的邮件客户端，也把日历和联系人放在同一应用中。原本需要分别打开邮箱、日历和通讯录，或依赖网页邮箱处理日常事务；它让用户在本地界面查看已同步的邮件与日程、管理联系人，并在离线时继续查看已保存的数据。它还默认拦截邮件里的远程图片。",
+          "audience": "适合需要集中处理邮件、日历和联系人的个人或办公用户；属于可直接使用的客户端，日常使用不需要编程或自建服务。",
+          "example": "以下是帮助理解的示例，并非亲测：假设你需要整理工作邮件和当天日程，先准备可登录的邮箱及日历账号，在 Flectar Mail 中添加账号并完成同步。之后可在同一应用里查看收件箱、切换到日历确认安排；断网时仍可查看此前已同步到本地的内容。",
+          "platform": "README 标示支持 Windows、macOS、Linux、Android 和 iOS；各平台安装包的提供情况需核对发布页面。",
+          "cost": "软件及相关邮箱服务的具体费用待核实。",
+          "installation": "可从项目发布页面核对适合设备的版本与安装方式；若自行编译，README 标示项目使用 Rust，具体构建步骤需查阅项目文档。",
+          "caution": "README 明确指出其邮件渲染器仍属实验性质，复杂邮件可能显示不正确。离线可用范围取决于此前已同步的数据。",
+          "scenario": "在一个应用中处理邮箱、查看日程，并在离线时查阅已同步内容。",
+          "workflow": {
+            "input": "准备邮箱和日历账号",
+            "action": "同步后查看邮件与日程",
+            "output": "集中获得消息和安排"
+          },
+          "url": "https://github.com/flectar/mail",
+          "description": "Built from the ground up for speed. Flectar Mail delivers native performance, instant startup, and about 20 MB of private memory at idle.",
+          "license": "AGPL-3.0",
+          "license_url": "https://github.com/flectar/mail/blob/main/LICENSE",
+          "commit": "2026-12-08T00:16:15Z",
+          "commit_url": "https://github.com/flectar/mail/commit/2761c6cdab6730a7a9d48b5e5a3cd319dfa18f8a",
+          "release": {
+            "tag": "v0.1.0-beta.1",
+            "date": "2026-12-03T22:38:06Z",
+            "url": "https://github.com/flectar/mail/releases/tag/v0.1.0-beta.1"
+          },
+          "readme_url": "https://github.com/flectar/mail/blob/main/README.md",
+          "trending_rank": 11,
+          "stars_today": 270,
+          "is_featured": false
+        },
+        {
+          "name": "jackwener/OpenCLI",
+          "category": "浏览器自动化命令行工具",
+          "summary": "OpenCLI 将浏览器操作提供为命令行能力：可打开网页、检查页面、点击、填写表单、提取内容和截图。它还为部分网站提供可复用的专用命令，并允许 AI 智能体借助已登录的 Chrome 浏览器操作网页；需要扩展时可编写网站适配器。",
+          "what_is": "OpenCLI 是一款浏览器自动化命令行工具。通常，重复查看网页或填写表单需要人手操作浏览器，开发者也可能要为网站单独编写自动化步骤；它把打开、检查、点击、填写和提取页面内容等动作变成命令，并为部分网站提供现成命令。配合浏览器扩展后，还能让智能体使用当前已登录的浏览器会话。",
+          "audience": "适合需要重复操作网站的开发者、命令行用户及智能体使用者；需配置浏览器连接，编写新适配器则需要编程。",
+          "example": "以下是帮助理解的示例，并非亲测：假设你要让智能体从自己已登录的网站页面读取信息，先准备 Chrome 或 Chromium 中的登录会话，并配置 OpenCLI 的浏览器扩展。随后让智能体使用其浏览器命令打开页面、检查内容并提取所需文字，最后得到可供后续处理的页面数据。",
+          "platform": "README 推荐在 macOS 或 Windows 使用 OpenCLIApp；命令行版本可通过 npm 安装，浏览器连接使用 Chrome 或 Chromium。其他系统的具体兼容范围待核实。",
+          "cost": "OpenCLI 软件费用待核实；所访问网站或配套智能体服务的费用应分别核对。",
+          "installation": "macOS 或 Windows 可安装 OpenCLIApp，并在应用中设置 opencli 命令；命令行方式需 Node.js 20.18.1 或更新版本，再通过 npm 安装。连接浏览器还需安装 Browser Bridge 扩展。",
+          "caution": "使用已登录浏览器会话时，命令及智能体可能操作该会话可访问的页面；执行填写、点击等动作前应确认目标。网站页面变化也可能影响自动化步骤。",
+          "scenario": "让命令行或智能体通过已登录的浏览器读取页面、填写表单。",
+          "workflow": {
+            "input": "准备目标网页和浏览器会话",
+            "action": "执行页面检查与操作命令",
+            "output": "获得页面数据或操作结果"
+          },
+          "url": "https://github.com/jackwener/OpenCLI",
+          "description": "Make Any Website into CLI & Use your logged-in browser by AI agent. ",
+          "license": "Apache-2.0",
+          "license_url": "https://github.com/jackwener/OpenCLI/blob/main/LICENSE",
+          "commit": "2026-12-07T08:15:48Z",
+          "commit_url": "https://github.com/jackwener/OpenCLI/commit/98c19c700fcd811027515a0d026f9083f6800322",
+          "release": {
+            "tag": "v2.0.3",
+            "date": "2026-11-07T17:45:12Z",
+            "url": "https://github.com/jackwener/OpenCLI/releases/tag/v2.0.3"
+          },
+          "readme_url": "https://github.com/jackwener/OpenCLI/blob/main/README.md",
+          "trending_rank": 12,
+          "stars_today": 124,
+          "is_featured": false
+        },
+        {
+          "name": "avelino/awesome-go",
+          "category": "Go 项目与工具资料库",
+          "summary": "Awesome Go 是按主题整理的 Go 框架、程序库和软件清单。README 提供目录，可按数据库、命令行、人工智能、音频等类别查找相关项目；它用于发现和比较候选工具，本身不是可直接完成这些工作的应用。",
+          "what_is": "Awesome Go 是一份经过整理的 Go 生态资料库，收录框架、程序库和软件的链接，并按用途分类。原本要找适合某项开发任务的工具，往往得分别搜索、收集和整理候选；这份清单把发现候选项目的工作集中到目录里，方便读者从相关类别开始查找。最终选型仍需阅读各项目自己的说明。",
+          "audience": "适合 Go 开发者和需要调研 Go 工具的人；浏览清单不需要编程，真正集成其中的程序库通常需要 Go 开发经验。",
+          "example": "以下是帮助理解的示例，并非亲测：假设你要为 Go 项目挑选数据库工具，先明确需要数据库驱动、迁移工具还是查询构建工具，再打开 Awesome Go 的对应目录查看候选链接。随后阅读各项目的说明和适用条件，最终得到一份供自己进一步比较的候选清单。",
+          "platform": "通过 GitHub README 或项目网站浏览；清单所收录项目的运行平台各不相同。",
+          "cost": "README 称 Awesome Go 没有月费；清单内各项目或相关服务的费用需分别核对。",
+          "installation": "作为在线资料清单，可直接浏览 GitHub README 或项目网站，无需安装；若使用清单中的具体项目，按该项目自身文档安装。",
+          "caution": "收录不代表每个项目都适合当前需求或仍在维护；README 邀请读者提交修正，因此选用前应自行核对候选项目的现状和文档。",
+          "scenario": "为 Go 开发任务按类别寻找程序库、框架或软件候选。",
+          "workflow": {
+            "input": "准备要解决的 Go 开发需求",
+            "action": "按目录浏览并打开候选项目",
+            "output": "得到待评估的工具清单"
+          },
+          "url": "https://github.com/avelino/awesome-go",
+          "description": "A curated list of awesome Go frameworks, libraries and software",
+          "license": "MIT",
+          "license_url": "https://github.com/avelino/awesome-go/blob/main/LICENSE",
+          "commit": "2026-12-06T11:36:28Z",
+          "commit_url": "https://github.com/avelino/awesome-go/commit/55112b70a7c07ee7b348b57efadbe849af50abfb",
+          "release": null,
+          "readme_url": "https://github.com/avelino/awesome-go/blob/main/README.md",
+          "trending_rank": 14,
+          "stars_today": 219,
+          "is_featured": false
+        }
+      ]
+    }
   }
 }
