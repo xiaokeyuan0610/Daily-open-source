@@ -11466,7 +11466,7 @@
     "delivery_format_version": 6
   },
   "2026-12-08": {
-    "status": "sending",
+    "status": "sent",
     "projects": [
       {
         "name": "freeplane/freeplane",
@@ -11927,6 +11927,8 @@
           "is_featured": false
         }
       ]
-    }
+    },
+    "sent_at": "2026-12-08T01:34:22.976Z",
+    "delivery_format_version": 6
   }
 }
