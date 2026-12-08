@@ -11466,7 +11466,7 @@
     "delivery_format_version": 6
   },
   "2026-12-08": {
-    "status": "prepared",
+    "status": "sending",
     "projects": [
       {
         "name": "freeplane/freeplane",
