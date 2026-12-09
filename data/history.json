@@ -11932,7 +11932,7 @@
     "delivery_format_version": 6
   },
   "2026-12-09": {
-    "status": "sending",
+    "status": "sent",
     "projects": [
       {
         "name": "FriesI23/mhabit",
@@ -12401,6 +12401,8 @@
           "is_featured": false
         }
       ]
-    }
+    },
+    "sent_at": "2026-12-09T01:34:21.790Z",
+    "delivery_format_version": 6
   }
 }
