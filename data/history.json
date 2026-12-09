@@ -11932,7 +11932,7 @@
     "delivery_format_version": 6
   },
   "2026-12-09": {
-    "status": "prepared",
+    "status": "sending",
     "projects": [
       {
         "name": "FriesI23/mhabit",
