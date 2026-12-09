@@ -11930,5 +11930,477 @@
     },
     "sent_at": "2026-12-08T01:34:22.976Z",
     "delivery_format_version": 6
+  },
+  "2026-12-09": {
+    "status": "prepared",
+    "projects": [
+      {
+        "name": "FriesI23/mhabit",
+        "category": "任务管理",
+        "summary": "Table Habit 是记录微习惯的应用，可查看习惯评分和成长图表。数据优先保存在本地，按需使用 WebDAV 跨设备同步，不要求注册账号。",
+        "platform": "Android、iOS、Windows、macOS、Linux",
+        "cost": "项目称应用免费、无广告；不同应用商店的收费情况待核实。",
+        "installation": "可从 GitHub Releases 下载，也提供移动端应用商店、微软商店等渠道；按设备选对应版本，安装较容易。",
+        "caution": "WebDAV 同步需要自行配置；首次使用前确认所选下载渠道及其收费情况。",
+        "scenario": "总忘记每天喝水？建立一项微习惯，完成后记录并查看坚持情况。",
+        "workflow": {
+          "input": "准备要坚持的喝水目标",
+          "action": "每天记录完成情况",
+          "output": "查看习惯评分与成长图表"
+        },
+        "recommendation_reason": "今日首选：覆盖 Windows 和手机，有明确下载渠道；无需账号即可先从一项微习惯开始。",
+        "is_featured": true,
+        "url": "https://github.com/FriesI23/mhabit",
+        "description": "Open-source Flutter habit tracker with smart scoring, WebDAV sync, local-first storage, privacy-focused design, and support for Android, iOS, Windows, macOS, and Linux.",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/FriesI23/mhabit/blob/main/LICENSE",
+        "commit": "2026-12-09T00:25:00Z",
+        "commit_url": "https://github.com/FriesI23/mhabit/commit/073b47962baf5e07d002c48d41331e7e9b92bb5a",
+        "release": {
+          "tag": "v1.27.24+213",
+          "date": "2026-11-24T03:02:07Z",
+          "url": "https://github.com/FriesI23/mhabit/releases/tag/v1.27.24%2B213"
+        },
+        "readme_url": "https://github.com/FriesI23/mhabit/blob/main/README.md"
+      },
+      {
+        "name": "krelltunez/lifeGLANCE",
+        "category": "任务管理",
+        "summary": "lifeGLANCE 用可缩放时间线记录过去和未来的重要节点，可在浏览器中使用；也提供 Android 和 iOS 应用，适合回顾里程碑、查看临近的日子。",
+        "platform": "浏览器、Android、iOS；Windows 可通过浏览器使用",
+        "cost": "项目说明 Google Play 版需订阅或一次性解锁，GitHub 提供功能解锁的 Android APK；其他渠道费用待核实。",
+        "installation": "可访问项目提供的网站；Android 可从 Releases 获取 APK，亦有应用商店版本。自行部署需 Docker，难度较高。",
+        "caution": "Android 的商店版与 GitHub APK 签名不同；切换版本前先导出数据，以免卸载时丢失本地记录。",
+        "scenario": "怕忘记家人的重要日子？把日期记入时间线，随时查看即将到来的节点。",
+        "workflow": {
+          "input": "准备重要日期与事件名称",
+          "action": "将事件加入个人时间线",
+          "output": "得到可查看的里程碑列表"
+        },
+        "recommendation_reason": "浏览器即可尝试，适合把重要日期放在一处查看；不同 Android 版本的费用区别也有说明。",
+        "is_featured": false,
+        "url": "https://github.com/krelltunez/lifeGLANCE",
+        "description": "Your life, at a glance",
+        "license": "MIT",
+        "license_url": "https://github.com/krelltunez/lifeGLANCE/blob/main/LICENSE",
+        "commit": "2026-12-09T01:06:40Z",
+        "commit_url": "https://github.com/krelltunez/lifeGLANCE/commit/8d91ff7d5e634bc7a9af0531363b69a04e73a9f5",
+        "release": {
+          "tag": "v5.3.0",
+          "date": "2026-11-30T23:58:29Z",
+          "url": "https://github.com/krelltunez/lifeGLANCE/releases/tag/v5.3.0"
+        },
+        "readme_url": "https://github.com/krelltunez/lifeGLANCE/blob/main/README.md"
+      },
+      {
+        "name": "koreader/koreader",
+        "category": "影音阅读",
+        "summary": "KOReader 主要面向电子墨水设备，也可在 Android 和 Linux 上阅读文档。支持 EPUB、PDF、DjVu 等多种格式，并提供字体、页边距和缩放等阅读设置。",
+        "platform": "Kindle、Kobo 等部分电子书设备，以及 Android、Linux；不含已确认的 Windows 版本",
+        "cost": "软件费用待核实。",
+        "installation": "从 Releases 获取文件，按设备型号参考对应安装说明；电子书设备的安装步骤因型号而异。",
+        "caution": "先核对设备型号和安装指南；项目仅提到 macOS 开发用模拟器，不应视作普通 macOS 阅读版。",
+        "scenario": "电子书和扫描 PDF 分散在不同格式？用同一阅读器打开并调整排版。",
+        "workflow": {
+          "input": "准备 EPUB 或 PDF 文档",
+          "action": "打开文档并调整字号或缩放",
+          "output": "得到适合设备的阅读视图"
+        },
+        "recommendation_reason": "格式支持范围和设备安装入口都有说明，适合想在电子书设备上阅读不同文档的人。",
+        "is_featured": false,
+        "url": "https://github.com/koreader/koreader",
+        "description": "An ebook reader application supporting PDF, DjVu, EPUB, FB2 and many more formats, running on Cervantes, Kindle, Kobo, PocketBook and Android devices",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/koreader/koreader/blob/master/COPYING",
+        "commit": "2026-12-08T11:55:40Z",
+        "commit_url": "https://github.com/koreader/koreader/commit/e2c4915a3e1bd7ebf857a7f3092383d93f5be967",
+        "release": {
+          "tag": "v2026.07.1",
+          "date": "2026-08-01T11:10:30Z",
+          "url": "https://github.com/koreader/koreader/releases/tag/v2026.07.1"
+        },
+        "readme_url": "https://github.com/koreader/koreader/blob/master/README.md"
+      },
+      {
+        "name": "UniversalMediaServer/UniversalMediaServer",
+        "category": "影音阅读",
+        "summary": "Universal Media Server 是媒体服务器，可通过 DLNA、UPnP 和 HTTP(S) 向兼容设备分享电脑中的视频、音乐与图片，并对部分媒体格式进行流式传输或转码。",
+        "platform": "Windows、Linux、macOS；接收端需兼容相应分享方式",
+        "cost": "软件费用待核实。",
+        "installation": "项目提供官方 Releases 和下载页面，可选择对应系统版本；分享前还需配置媒体位置与接收设备，难度中等。",
+        "caution": "接收设备的格式兼容性与转码效果可能不同；分享个人媒体前留意本地网络的访问范围。",
+        "scenario": "想在电视上看电脑里的家庭视频？用媒体服务器向兼容电视分享。",
+        "workflow": {
+          "input": "准备电脑中的家庭视频",
+          "action": "将视频通过媒体服务器分享",
+          "output": "在兼容设备上观看视频"
+        },
+        "recommendation_reason": "有 Windows 版本和明确下载入口，适合已有本地影音库、想在其他设备播放的人。",
+        "is_featured": false,
+        "url": "https://github.com/UniversalMediaServer/UniversalMediaServer",
+        "description": "A DLNA, UPnP and HTTP(S) Media Server.",
+        "license": "GPL-2.0",
+        "license_url": "https://github.com/UniversalMediaServer/UniversalMediaServer/blob/main/LICENSE.txt",
+        "commit": "2026-12-09T00:20:46Z",
+        "commit_url": "https://github.com/UniversalMediaServer/UniversalMediaServer/commit/5cc8c56f26d3ac78e9331d36c11d6d77fa2577ec",
+        "release": {
+          "tag": "15.10.0",
+          "date": "2026-11-01T03:23:59Z",
+          "url": "https://github.com/UniversalMediaServer/UniversalMediaServer/releases/tag/15.10.0"
+        },
+        "readme_url": "https://github.com/UniversalMediaServer/UniversalMediaServer/blob/main/README.md"
+      },
+      {
+        "name": "WizenPainter/shuffle",
+        "category": "文件管理",
+        "summary": "Shuffle 是 macOS 文件管理器，提供双栏、标签页、当前文件夹筛选和文件预览，便于在不同目录之间浏览、定位与整理资料。",
+        "platform": "macOS 12 及以上；预编译安装说明主要面向 Apple 芯片 Mac",
+        "cost": "费用待核实。",
+        "installation": "从 Releases 下载 DMG 后拖入应用程序文件夹，安装较容易；Intel 设备的预编译版本待核实，资料提到可从源码构建。",
+        "caution": "项目自述仍处于早期阶段；预览等可选功能默认关闭，需在设置中开启。",
+        "scenario": "要对照两个文件夹整理照片？打开双栏，分别查看两边的文件。",
+        "workflow": {
+          "input": "准备两个待整理的文件夹",
+          "action": "在双栏中浏览并筛选文件",
+          "output": "找到需要整理的照片"
+        },
+        "recommendation_reason": "双栏和文件夹筛选对应常见整理需求，DMG 安装方式也较清楚；仅推荐给 Mac 用户。",
+        "is_featured": false,
+        "url": "https://github.com/WizenPainter/shuffle",
+        "description": "Fast, open-source, GPU-rendered file manager for macOS. A Finder alternative built in Rust with GPUI.",
+        "license": "MIT",
+        "license_url": "https://github.com/WizenPainter/shuffle/blob/master/LICENSE",
+        "commit": "2026-12-09T00:13:07Z",
+        "commit_url": "https://github.com/WizenPainter/shuffle/commit/92ef2bf76d97941b7602316a8849130a18434360",
+        "release": {
+          "tag": "v0.5.5",
+          "date": "2026-12-03T01:15:28Z",
+          "url": "https://github.com/WizenPainter/shuffle/releases/tag/v0.5.5"
+        },
+        "readme_url": "https://github.com/WizenPainter/shuffle/blob/master/README.md"
+      },
+      {
+        "name": "tanin47/programmable-tooltip",
+        "category": "系统工具",
+        "summary": "Programmable Tooltip 是 macOS 选中文字后的快捷操作工具。选中文本并按快捷键，可调用内置操作或自定义 URL 模板；进阶用户还可编写脚本扩展操作。",
+        "platform": "macOS 15 及以上",
+        "cost": "项目明确称免费，无订阅及应用内购买。",
+        "installation": "可通过 Homebrew 安装，或从 Releases 下载应用并移入应用程序文件夹；首次使用需设置并测试快捷键，难度较低。",
+        "caution": "自定义脚本可能执行命令，应检查脚本内容；在应用中选中文字后才会取得该段文本。",
+        "scenario": "看见一串 Unix 时间戳却读不懂？选中它，按快捷键查看可读日期。",
+        "workflow": {
+          "input": "准备一段 Unix 时间戳",
+          "action": "选中文字并调用转换操作",
+          "output": "得到可读日期"
+        },
+        "recommendation_reason": "安装和快捷键设置有具体说明，内置文本操作能解决明确的小问题；但仅支持较新的 macOS。",
+        "is_featured": false,
+        "url": "https://github.com/tanin47/programmable-tooltip",
+        "description": "Free, open-source programmable macOS tooltip: select text in any app, press a shortcut, and get actions you program.",
+        "license": "MIT",
+        "license_url": "https://github.com/tanin47/programmable-tooltip/blob/main/LICENSE",
+        "commit": "2026-12-09T01:29:10Z",
+        "commit_url": "https://github.com/tanin47/programmable-tooltip/commit/326a98eded549a9ee27f71a43eaa4e26fbc661cf",
+        "release": {
+          "tag": "v4.1.0",
+          "date": "2026-12-07T07:04:55Z",
+          "url": "https://github.com/tanin47/programmable-tooltip/releases/tag/v4.1.0"
+        },
+        "readme_url": "https://github.com/tanin47/programmable-tooltip/blob/main/README.md"
+      },
+      {
+        "name": "HenryXiaoYang/realtime-tex",
+        "category": "笔记写作",
+        "summary": "Realtime TeX 为 LaTeX 写作提供段落级实时预览。通过 VS Code 扩展使用时，编辑段落可看到更新；页码、目录和引用等全局变化仍交由后台完整编译处理。",
+        "platform": "Windows、macOS、Linux；需在 VS Code 等受支持编辑器中使用",
+        "cost": "软件费用待核实。",
+        "installation": "可在 VS Code 扩展市场安装 Realtime TeX 扩展；资料称首次使用会安装所需引擎及必要时的精简 TeX Live，难度中等。",
+        "caution": "实时预览不等于整篇文档已完成编译；修改导言区或涉及页面状态的内容可能要等待后台编译。",
+        "scenario": "写公式时反复编译太打断思路？在 VS Code 中边改段落边看预览。",
+        "workflow": {
+          "input": "准备一份 LaTeX 文档",
+          "action": "编辑段落并查看实时预览",
+          "output": "看到更新后的段落排版"
+        },
+        "recommendation_reason": "对 LaTeX 写作者的问题很具体，有 Windows 预构建引擎和扩展安装说明。",
+        "is_featured": false,
+        "url": "https://github.com/HenryXiaoYang/realtime-tex",
+        "description": "Realtime TeX: re-typesets only the paragraph you edit in ~1 ms with an unmodified LuaTeX. Exact, embeddable.",
+        "license": "MIT",
+        "license_url": "https://github.com/HenryXiaoYang/realtime-tex/blob/main/LICENSE",
+        "commit": "2026-12-09T00:39:52Z",
+        "commit_url": "https://github.com/HenryXiaoYang/realtime-tex/commit/b3545523fa5628ed8dcf9eba715dea171e33515f",
+        "release": {
+          "tag": "v0.0.10",
+          "date": "2026-12-08T15:57:58Z",
+          "url": "https://github.com/HenryXiaoYang/realtime-tex/releases/tag/v0.0.10"
+        },
+        "readme_url": "https://github.com/HenryXiaoYang/realtime-tex/blob/main/README.md"
+      },
+      {
+        "name": "YishenTu/claudian",
+        "category": "笔记写作",
+        "summary": "Claudian 是 Obsidian 桌面插件，可在笔记库中调用已配置的 AI 代理，读取、搜索和编辑笔记；选中文本后也可进行行内修改并预览差异。",
+        "platform": "Windows、macOS、Linux 桌面版；需 Obsidian 1.13.0 及以上",
+        "cost": "插件自身费用待核实；使用时还需要兼容的 AI 服务订阅或 API 提供方，可能产生费用。",
+        "installation": "可在 Obsidian 社区插件中搜索并启用 Claudian；还须安装至少一个受支持的代理工具并配置服务，难度中等偏高。",
+        "caution": "代理可读写笔记并运行命令；先备份笔记库，审查授权范围与修改内容，敏感资料还需留意模型服务的数据处理方式。",
+        "scenario": "一段笔记写得不清楚？选中文字让代理修改，再查看差异。",
+        "workflow": {
+          "input": "准备一段待修改的笔记",
+          "action": "选中文本并请求行内编辑",
+          "output": "得到可核对差异的修改内容"
+        },
+        "recommendation_reason": "能直接在已有笔记中处理具体写作问题，但依赖 Obsidian 和额外 AI 服务，更适合已有相关工具的用户。",
+        "is_featured": false,
+        "url": "https://github.com/YishenTu/claudian",
+        "description": "An Obsidian plugin that embeds Claude Code, Codex and other agents as an AI collaborator in your vault.",
+        "license": "MIT",
+        "license_url": "https://github.com/YishenTu/claudian/blob/main/LICENSE",
+        "commit": "2026-12-08T07:16:51Z",
+        "commit_url": "https://github.com/YishenTu/claudian/commit/d68766469e16e83eb4ff43578c6d32c587eec181",
+        "release": {
+          "tag": "2.3.54",
+          "date": "2026-12-08T07:20:01Z",
+          "url": "https://github.com/YishenTu/claudian/releases/tag/2.3.54"
+        },
+        "readme_url": "https://github.com/YishenTu/claudian/blob/main/README.md"
+      },
+      {
+        "name": "offen/docker-volume-backup",
+        "category": "备份同步",
+        "summary": "docker-volume-backup 以 Docker 伴随容器运行，可对已有 Docker 卷执行一次性或定期备份，保存到本地目录，也支持按需配置远端存储、备份轮换和 GPG 加密。",
+        "platform": "已有 Docker 环境的平台；具体主机系统兼容性待核实",
+        "cost": "软件费用待核实；远端存储可能另行收费。",
+        "installation": "在 Docker Compose 中增加备份服务、挂载目标卷并配置备份位置；需要理解容器和卷，难度较高。",
+        "caution": "备份正在写入的数据时应考虑一致性；若选择挂载 Docker socket 以暂停容器，须评估权限风险，并定期验证备份可用性。",
+        "scenario": "担心自建应用的 Docker 卷丢失？定期把卷备份到本地目录。",
+        "workflow": {
+          "input": "准备自建应用的数据卷",
+          "action": "配置定期卷备份到本地",
+          "output": "得到轮换保存的备份文件"
+        },
+        "recommendation_reason": "备份对象、存储位置和基本配置方式都有说明，适合已经用 Docker 托管个人服务的人。",
+        "is_featured": false,
+        "url": "https://github.com/offen/docker-volume-backup",
+        "description": "Backup Docker volumes locally or to any S3, WebDAV, Azure Blob Storage, Dropbox, Google Drive or SSH compatible storage",
+        "license": "MPL-2.0",
+        "license_url": "https://github.com/offen/docker-volume-backup/blob/main/LICENSE",
+        "commit": "2026-12-03T12:06:57Z",
+        "commit_url": "https://github.com/offen/docker-volume-backup/commit/1b7c96fa19549ba1eda4f620f988ceb86e06763f",
+        "release": {
+          "tag": "v2.51.0",
+          "date": "2026-11-29T20:33:53Z",
+          "url": "https://github.com/offen/docker-volume-backup/releases/tag/v2.51.0"
+        },
+        "readme_url": "https://github.com/offen/docker-volume-backup/blob/main/README.md"
+      },
+      {
+        "name": "FennelFetish/qapyq",
+        "category": "设计创作",
+        "summary": "qapyq 是面向大量图片和视频素材的桌面整理工具，提供图库浏览、图像比较、裁剪、遮罩及图片说明文字编辑，主要服务于图像模型训练素材的整理。",
+        "platform": "桌面应用；具体支持的操作系统待核实",
+        "cost": "费用待核实。",
+        "installation": "资料说明它是 Qt 桌面应用，但所给内容未明确安装包或安装步骤；安装方式与难度待核实。",
+        "caution": "主要面向图像训练素材流程，并非通用修图软件；使用前应确认平台兼容性及素材处理需求。",
+        "scenario": "要整理一批训练用图片？逐张查看、裁剪并修改说明文字。",
+        "workflow": {
+          "input": "准备待整理的图片素材",
+          "action": "浏览图片并裁剪、编辑说明",
+          "output": "得到整理后的训练素材"
+        },
+        "recommendation_reason": "裁剪、比较和说明编辑可集中处理图片素材；平台与安装信息不足，建议先核实再尝试。",
+        "is_featured": false,
+        "url": "https://github.com/FennelFetish/qapyq",
+        "description": "AI-assisted media curator for large image/video datasets. Streamlined captioning, cropping, masking for LoRA/diffusion training workflows.",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/FennelFetish/qapyq/blob/main/LICENSE",
+        "commit": "2026-12-08T20:58:01Z",
+        "commit_url": "https://github.com/FennelFetish/qapyq/commit/dc727270f37bb840d9a88f96b4409c83b85cc40d",
+        "release": null,
+        "readme_url": "https://github.com/FennelFetish/qapyq/blob/main/README.md"
+      }
+    ],
+    "editorial_version": 2,
+    "generated_at": "2026-12-09T01:33:11.401Z",
+    "architecture": {
+      "version": 2,
+      "collected_at": "2026-12-09T01:33:11.401Z",
+      "status": "unavailable",
+      "projects": []
+    },
+    "trending": {
+      "version": 2,
+      "source": "https://github.com/trending?since=daily",
+      "collected_at": "2026-12-09T01:33:17.419Z",
+      "status": "ok",
+      "projects": [
+        {
+          "name": "helm/helm",
+          "category": "Kubernetes 应用包管理",
+          "summary": "Helm 用 Chart 管理 Kubernetes 应用。Chart 是一组预先配置好的集群资源文件；Helm 可以获取、安装和管理这些包，也能把自己的应用制作成 Chart。它会根据模板生成 Kubernetes 配置，并与集群接口通信。",
+          "what_is": "Helm 是管理 Kubernetes 应用包的命令行工具。过去部署应用往往需要分别整理、提交多份集群配置文件，并自行跟踪后续变更；Helm 把相关配置组织成 Chart，再根据模板生成配置，帮助使用者安装应用和管理已部署的版本。它不是供普通读者直接使用的桌面软件。",
+          "audience": "适合管理 Kubernetes 集群的运维人员和开发者；使用现成 Chart 不一定要编程，但需要了解集群并拥有相应访问权限。",
+          "example": "以下是假设示例，并非亲测：你要在已有的 Kubernetes 集群运行一个提供 Helm Chart 的应用。先准备集群访问权限并找到对应 Chart，再用 Helm 获取和安装它；之后可以通过 Helm 管理这次部署，而不必逐份手动提交 Chart 中的资源配置。",
+          "platform": "命令行；可在笔记本电脑或 CI/CD 环境运行，目标为 Kubernetes 集群。",
+          "cost": "软件获取费用及运行集群、第三方服务的费用，需分别核实。",
+          "installation": "可从项目 Releases 下载客户端，解压后把 helm 可执行文件加入 PATH；README 也列出 Homebrew、Winget 等包管理器的安装方式。实际使用还需要可访问的 Kubernetes 集群。",
+          "caution": "Chart 的配置和部署效果取决于所选软件包及集群环境；安装前应检查其内容和所需权限。",
+          "scenario": "运维人员用现成 Chart 部署并管理集群中的应用。",
+          "workflow": {
+            "input": "集群访问权限和目标 Chart",
+            "action": "用 Helm 安装并管理部署",
+            "output": "集群中的应用及其部署记录"
+          },
+          "url": "https://github.com/helm/helm",
+          "description": "The Kubernetes Package Manager",
+          "license": "Apache-2.0",
+          "license_url": "https://github.com/helm/helm/blob/main/LICENSE",
+          "commit": "2026-12-08T16:15:31Z",
+          "commit_url": "https://github.com/helm/helm/commit/726597fae99d1400d383b3be8be0e09134d425a1",
+          "release": {
+            "tag": "v4.3.3",
+            "date": "2026-12-06T22:37:48Z",
+            "url": "https://github.com/helm/helm/releases/tag/v4.3.3"
+          },
+          "readme_url": "https://github.com/helm/helm/blob/main/README.md",
+          "trending_rank": 2,
+          "stars_today": 23,
+          "is_featured": false
+        },
+        {
+          "name": "ruvnet/ruflo",
+          "category": "AI 编程代理协作框架",
+          "summary": "Ruflo 是面向 Claude Code、Codex 等 AI 编程工具的代理协调框架。README 展示了在项目目录初始化代理、钩子、记忆组件和 MCP 服务，再让编程代理协作审查代码、补充测试的用法。MCP 是让工具与 AI 客户端对接的接口方式；实际改动仍需人工检查。",
+          "what_is": "Ruflo 是供 AI 编程代理使用的协作框架，不是打开就能独立完成工作的聊天软件。原本使用者需要自己安排代理如何分工、怎样接入项目工具并保留任务上下文；它通过初始化代理、钩子、记忆组件和 MCP 服务，帮助已有的 Claude Code 等工具组织多代理任务。MCP 是连接 AI 客户端与外部工具的接口。",
+          "audience": "适合使用 AI 编程工具的开发者；需要项目目录和兼容客户端，通常要能阅读代码，普通读者不能直接当作成品软件使用。",
+          "example": "以下是假设示例，并非亲测：你有一个需要审查的代码仓库，且已配置 Claude Code。先在项目目录运行 README 给出的初始化命令，再请代理找出风险较高的模块、为其补充测试并说明改动；最后查看它选了哪个模块、测试内容、运行命令和结果，并人工检查代码差异。",
+          "platform": "项目目录中的命令行工具；README 提及 Claude Code、Codex 及其他 MCP 客户端。",
+          "cost": "Ruflo 本身及所接入 AI 客户端、模型服务的具体费用需分别核实；不能据此认定整套流程免费。",
+          "installation": "README 给出的起点是在项目目录运行 npx ruflo@latest init，然后重启或打开同目录的 Claude Code。其他 MCP 客户端需指向 README 所列的 MCP 启动命令；相关运行环境要求待核实。",
+          "caution": "候选资料中的 README 在快速入门段落截断，更多配置和限制待核实。代理生成的测试、报告和代码改动不能跳过人工复核。",
+          "scenario": "开发者让多个 AI 代理协作审查仓库并补充测试。",
+          "workflow": {
+            "input": "代码仓库和明确的审查任务",
+            "action": "让已配置的代理协作处理",
+            "output": "待复核的改动与测试报告"
+          },
+          "url": "https://github.com/ruvnet/ruflo",
+          "description": "🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intelligence, federation, vector RAG integration, and native Claude Code / Codex / Hermes and many more Integrated",
+          "license": "MIT",
+          "license_url": "https://github.com/ruvnet/ruflo/blob/main/LICENSE",
+          "commit": "2026-12-08T16:41:50Z",
+          "commit_url": "https://github.com/ruvnet/ruflo/commit/5d50375c5d9266dab0ca8b3f59e2675e18c3eecd",
+          "release": {
+            "tag": "v3.85.1",
+            "date": "2026-12-08T17:07:55Z",
+            "url": "https://github.com/ruvnet/ruflo/releases/tag/v3.85.1"
+          },
+          "readme_url": "https://github.com/ruvnet/ruflo/blob/main/README.md",
+          "trending_rank": 4,
+          "stars_today": 129,
+          "is_featured": false
+        },
+        {
+          "name": "prettier/prettier",
+          "category": "代码与文档格式化",
+          "summary": "Prettier 按自身规则解析并重新排版代码，帮助项目保持一致的格式。README 列出的支持对象包括 JavaScript、TypeScript、JSON、CSS、HTML、Markdown 和 YAML 等；可在编辑器保存时、提交前或持续集成流程中运行。",
+          "what_is": "Prettier 是代码格式化工具，不是检查程序功能是否正确的测试工具。过去团队可能要手动调整换行、缩进等排版，并在代码审查中反复讨论风格；它读取文件后按统一规则重新输出，在需要时自动换行，帮助开发者把格式整理这一步交给工具处理。",
+          "audience": "适合编写代码、配置文件或 Markdown 的开发者和技术写作者；使用现成编辑器集成通常无需编程，但要会处理相关文件。",
+          "example": "以下是假设示例，并非亲测：你和同事共同维护一个含 JavaScript、JSON 与 Markdown 文件的项目，已准备好需要整理的文件。按照项目文档接入 Prettier，在编辑器保存时运行，或在提交前运行；最终得到按同一套规则排版的文件，仍需另行检查内容和程序行为。",
+          "platform": "命令行、支持集成的编辑器、提交前流程和 CI 环境；具体系统要求待核实。",
+          "cost": "README 未说明所有使用方式及相关服务的费用；具体成本待核实。",
+          "installation": "README 提供安装文档、编辑器集成、命令行和在线 Playground 的入口；具体安装命令未在候选 README 中列出，需参照其安装文档。",
+          "caution": "它有自己的格式规则，可能改动大量排版；格式统一不代表代码逻辑正确，提交前仍应检查差异。",
+          "scenario": "团队在保存文件或提交代码前统一代码与文档排版。",
+          "workflow": {
+            "input": "待整理的代码或文档文件",
+            "action": "运行 Prettier 格式化",
+            "output": "按统一规则排版的文件"
+          },
+          "url": "https://github.com/prettier/prettier",
+          "description": "Prettier is an opinionated code formatter.",
+          "license": "MIT",
+          "license_url": "https://github.com/prettier/prettier/blob/main/LICENSE",
+          "commit": "2026-12-08T12:25:12Z",
+          "commit_url": "https://github.com/prettier/prettier/commit/81209616ee00cbf5fcf34a12aaae7e02f60a9f95",
+          "release": {
+            "tag": "3.10.2",
+            "date": "2026-12-03T08:37:46Z",
+            "url": "https://github.com/prettier/prettier/releases/tag/3.10.2"
+          },
+          "readme_url": "https://github.com/prettier/prettier/blob/main/README.md",
+          "trending_rank": 5,
+          "stars_today": 19,
+          "is_featured": false
+        },
+        {
+          "name": "fluxcd/flux2",
+          "category": "Kubernetes 持续交付",
+          "summary": "Flux 让 Kubernetes 集群持续与 Git 仓库、OCI 工件等配置来源保持同步，并支持在有新代码可部署时自动更新配置。它由运行在集群中的控制器及相关接口组成，也提供管理 Helm 发布、镜像更新等能力的指南。GitOps 指以版本化配置作为部署依据。",
+          "what_is": "Flux 是面向 Kubernetes 的持续交付系统，不是普通用户安装后就能使用的桌面应用。过去团队需要在配置变更后手动将其应用到集群，并另行跟踪集群是否仍与配置一致；Flux 持续读取 Git 仓库等来源，让集群按声明的配置同步，还可配合组件处理 Helm 发布和镜像更新。",
+          "audience": "适合负责 Kubernetes 部署的运维和平台工程团队；需要管理集群与配置仓库，使用和扩展时需要相关技术能力。",
+          "example": "以下是假设示例，并非亲测：你负责一个 Kubernetes 集群，已把示例应用的部署配置放在 Git 仓库。按照项目入门指南在集群中引导 Flux，并指定该配置来源；之后更新仓库中的配置，Flux 会将集群与来源同步。上线前仍要检查变更内容和部署状态。",
+          "platform": "Kubernetes 集群及 Git 仓库、OCI 工件等配置来源。",
+          "cost": "项目运行费用、Kubernetes 集群及相关仓库或制品服务的费用需分别核实。",
+          "installation": "README 指向官方入门指南，介绍在 Kubernetes 上引导 Flux 并部署示例应用；候选 README 未列出完整安装命令。需要先准备集群及可用的配置来源。",
+          "caution": "自动同步会把配置变更带入集群，应控制仓库权限、审查变更并观察部署状态；它不替代上线审核。",
+          "scenario": "平台团队让集群部署状态持续跟随 Git 中的配置。",
+          "workflow": {
+            "input": "集群和版本化部署配置",
+            "action": "让 Flux 同步配置来源",
+            "output": "与配置来源同步的集群状态"
+          },
+          "url": "https://github.com/fluxcd/flux2",
+          "description": "Open and extensible continuous delivery solution for Kubernetes. Powered by GitOps Toolkit.",
+          "license": "Apache-2.0",
+          "license_url": "https://github.com/fluxcd/flux2/blob/main/LICENSE",
+          "commit": "2026-12-07T10:09:38Z",
+          "commit_url": "https://github.com/fluxcd/flux2/commit/2a9f4adcfb593eb9b2e04a2d21dfde59e3fc5663",
+          "release": {
+            "tag": "v2.10.1",
+            "date": "2026-11-20T13:08:41Z",
+            "url": "https://github.com/fluxcd/flux2/releases/tag/v2.10.1"
+          },
+          "readme_url": "https://github.com/fluxcd/flux2/blob/main/README.md",
+          "trending_rank": 6,
+          "stars_today": 13,
+          "is_featured": false
+        },
+        {
+          "name": "rohitg00/ai-engineering-from-scratch",
+          "category": "AI 工程学习资料",
+          "summary": "这是围绕 AI 工程的课程与练习资料库，主题包括模型内部实现、检索流程和代理运行机制。README 提供网站学习、让编程代理充当辅导工具，以及运行本地代码等路径，并强调通过测试、检查失败和保留评估结果来学习。候选 README 在后半部分截断，具体课程安排需核实。",
+          "what_is": "这是 AI 工程学习资料库，不是可直接替人完成 AI 项目的成品软件。学习者原本需要自行寻找模型原理、检索流程和代理系统的资料，再设计练习验证理解；项目把课程、实验和项目挑战集中起来，引导读者动手实现、测试并检查失败结果。阅读内容可以从网站开始，实践部分则需要编程。",
+          "audience": "适合想系统学习 AI 工程的开发者和技术学习者；阅读课程可直接从网站开始，完成代码实验需要编程。",
+          "example": "以下是假设示例，并非亲测：你想理解检索流程如何工作，先打开课程网站选择相关学习路径，准备本地编码环境和课程所需材料，再按练习实现流程、运行测试并查看失败情况；最后保留自己的代码和评估结果，用来复盘哪些环节尚未掌握。",
+          "platform": "课程网站、代码仓库和本地开发环境；README 提及 Python、TypeScript、Rust、Julia、Go。",
+          "cost": "README 称网站学习资料可免费获取；本地环境、编程代理或其他外部服务可能产生费用，具体待核实。",
+          "installation": "阅读课程可从 README 给出的网站入口开始。若要让编程代理充当导师，README 给出 npx skills add rohitg00/ai-engineering-from-scratch；本地代码环境的具体配置需参照其环境设置页面。",
+          "caution": "候选 README 后半部分截断，各练习的具体要求和外部服务依赖待核实；资料库提供学习路径，不等于完成课程后即可直接交付生产系统。",
+          "scenario": "学习者按课程实现 AI 组件，并用测试结果复盘。",
+          "workflow": {
+            "input": "选定课程和练习材料",
+            "action": "实现练习并检查失败",
+            "output": "代码与评估结果"
+          },
+          "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+          "description": "Learn AI Engineering! Learn it. Build it. Ship it for others.",
+          "license": "MIT",
+          "license_url": "https://github.com/rohitg00/ai-engineering-from-scratch/blob/main/LICENSE",
+          "commit": "2026-12-08T10:31:42Z",
+          "commit_url": "https://github.com/rohitg00/ai-engineering-from-scratch/commit/37de61e822a7b7054554a94e099cd3bf65d6427b",
+          "release": {
+            "tag": "v2026.12.1",
+            "date": "2026-12-06T20:35:05Z",
+            "url": "https://github.com/rohitg00/ai-engineering-from-scratch/releases/tag/v2026.12.1"
+          },
+          "readme_url": "https://github.com/rohitg00/ai-engineering-from-scratch/blob/main/README.md",
+          "trending_rank": 7,
+          "stars_today": 219,
+          "is_featured": false
+        }
+      ]
+    }
   }
 }
