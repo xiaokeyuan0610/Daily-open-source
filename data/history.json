@@ -12406,7 +12406,7 @@
     "delivery_format_version": 6
   },
   "2026-12-10": {
-    "status": "sending",
+    "status": "sent",
     "projects": [
       {
         "name": "leafOfTree/WindowTabs",
@@ -12709,6 +12709,8 @@
       "collected_at": "2026-12-10T01:32:48.521Z",
       "status": "unavailable",
       "projects": []
-    }
+    },
+    "sent_at": "2026-12-10T01:35:05.719Z",
+    "delivery_format_version": 6
   }
 }
