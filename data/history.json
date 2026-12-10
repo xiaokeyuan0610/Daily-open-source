@@ -12712,5 +12712,477 @@
     },
     "sent_at": "2026-12-10T01:35:05.719Z",
     "delivery_format_version": 6
+  },
+  "2026-12-11": {
+    "status": "prepared",
+    "projects": [
+      {
+        "name": "krelltunez/lastGLANCE",
+        "category": "任务管理",
+        "summary": "记录家务、日常维护和联系人最近一次处理的时间，帮助判断哪些事该做、哪些人该联系。网页版可在浏览器中使用，无须账号。",
+        "platform": "浏览器、Android、iPhone、iPad",
+        "cost": "网页版费用待核实；GitHub 提供功能解锁的 Android APK；Google Play 版需订阅或一次性购买，iOS 版需购买。",
+        "installation": "网页版直接使用，难度低；移动端可从应用商店安装，Android 也可从项目发布页获取 APK。",
+        "caution": "它侧重记录距上次完成已有多久，不是日历排程工具。更换 Android 安装来源前应先导出数据，卸载会清除本地数据。",
+        "scenario": "忘了上次清洗空调滤网是什么时候？查完成记录，再决定是否该清洗。",
+        "workflow": {
+          "input": "准备要跟进的家务事项",
+          "action": "完成后记录处理时间",
+          "output": "查看距上次完成的时间"
+        },
+        "recommendation_reason": "浏览器即可使用，无须账号；用一个明确的记录动作解决容易遗忘的日常问题，值得先尝试。",
+        "is_featured": true,
+        "url": "https://github.com/krelltunez/lastGLANCE",
+        "description": "When did you last...?",
+        "license": "MIT",
+        "license_url": "https://github.com/krelltunez/lastGLANCE/blob/main/LICENSE",
+        "commit": "2026-12-10T16:33:49Z",
+        "commit_url": "https://github.com/krelltunez/lastGLANCE/commit/682910b77bc58fee5a96e3777cdf83745a08bf13",
+        "release": {
+          "tag": "v3.4.0",
+          "date": "2026-12-09T01:53:58Z",
+          "url": "https://github.com/krelltunez/lastGLANCE/releases/tag/v3.4.0"
+        },
+        "readme_url": "https://github.com/krelltunez/lastGLANCE/blob/main/README.md"
+      },
+      {
+        "name": "jhspetersson/fselect",
+        "category": "文件管理",
+        "summary": "用类似 SQL 的条件查询本地文件，可按文件名、大小、日期及部分媒体元数据筛选，并以 CSV、JSON 等格式输出结果。",
+        "platform": "Windows、Linux、macOS",
+        "cost": "软件费用待核实。",
+        "installation": "Windows 可下载预编译压缩包，或通过 winget、Chocolatey、Scoop 安装；需要使用命令行，难度中等。",
+        "caution": "查询语法需要学习；使用 Everything 索引加速属于可选配置，并非默认能力。",
+        "scenario": "下载文件夹太乱？按扩展名和大小筛选，找出占空间的大文件。",
+        "workflow": {
+          "input": "准备要检查的文件夹",
+          "action": "按类型和大小查询",
+          "output": "得到符合条件的文件列表"
+        },
+        "recommendation_reason": "提供 Windows 预编译版本和多种安装途径，适合需要精确筛选文件、能接受命令行的用户。",
+        "is_featured": false,
+        "url": "https://github.com/jhspetersson/fselect",
+        "description": "Find files with SQL-like queries",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/jhspetersson/fselect/blob/master/LICENSE-APACHE",
+        "commit": "2026-12-10T14:01:55Z",
+        "commit_url": "https://github.com/jhspetersson/fselect/commit/633018cd17bed7f8ee7097307784af7a2796de4a",
+        "release": {
+          "tag": "0.10.5",
+          "date": "2026-11-28T11:18:12Z",
+          "url": "https://github.com/jhspetersson/fselect/releases/tag/0.10.5"
+        },
+        "readme_url": "https://github.com/jhspetersson/fselect/blob/master/README.md"
+      },
+      {
+        "name": "dev2ex/twig",
+        "category": "文件管理",
+        "summary": "Android 双栏文件管理器，可在同一目录树中浏览本地存储、压缩包及已配置的远程存储，并在两栏之间操作文件。",
+        "platform": "Android",
+        "cost": "软件费用待核实。",
+        "installation": "从项目发布页下载已签名 APK 安装；需允许安装来自该来源的应用，难度较低。",
+        "caution": "远程存储需要自行配置；发布页有不同架构和功能版本，选包时应核对设备与所需功能。",
+        "scenario": "手机里两个文件夹要对照整理？用双栏分别打开，再复制需要的文件。",
+        "workflow": {
+          "input": "准备两个待整理文件夹",
+          "action": "双栏浏览并复制文件",
+          "output": "得到整理后的文件夹"
+        },
+        "recommendation_reason": "有现成 APK，双栏操作对应手机上常见的文件整理需求；无需为此配置远程服务。",
+        "is_featured": false,
+        "url": "https://github.com/dev2ex/twig",
+        "description": "Dual-pane Android file manager: local storage, archives, FTP, SFTP, SMB, NFS, WebDAV, S3, restic and Jellyfin/Emby in one tree. Plain Kotlin, compact APK.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/dev2ex/twig/blob/main/LICENSE",
+        "commit": "2026-12-10T14:24:51Z",
+        "commit_url": "https://github.com/dev2ex/twig/commit/11cc9a965b476260ea7d591aaea695d7ec463a0d",
+        "release": {
+          "tag": "v1.18.4",
+          "date": "2026-12-03T09:03:10Z",
+          "url": "https://github.com/dev2ex/twig/releases/tag/v1.18.4"
+        },
+        "readme_url": "https://github.com/dev2ex/twig/blob/main/README.md"
+      },
+      {
+        "name": "wangkefan0309-ui/guanlan",
+        "category": "影音阅读",
+        "summary": "Obsidian 阅读插件 Tidepool，汇集 RSS、播客、YouTube 频道和网页剪藏；阅读时可高亮、批注，并将选中的内容整理为 Markdown 阅读卡片。",
+        "platform": "Obsidian 桌面版；具体操作系统待核实",
+        "cost": "README 称插件可免费使用；可选 AI 服务的费用待核实。",
+        "installation": "在 Obsidian 桌面版社区插件中搜索 Tidepool 并启用；要求 Obsidian 桌面版 1.13 或更高版本，难度较低。",
+        "caution": "需要先使用 Obsidian；AI 功能是可选项。订阅原文与正式笔记分开存放，需主动整理值得保留的内容。",
+        "scenario": "订阅文章挤满笔记库？先在插件中阅读，只把值得保留的内容整理成卡片。",
+        "workflow": {
+          "input": "准备 RSS 订阅地址",
+          "action": "阅读文章并摘录重点",
+          "output": "得到 Markdown 阅读卡片"
+        },
+        "recommendation_reason": "安装途径和基本阅读流程明确，适合已经使用 Obsidian、又不想让订阅内容淹没笔记的人。",
+        "is_featured": false,
+        "url": "https://github.com/wangkefan0309-ui/guanlan",
+        "description": "观澜 · An Obsidian workbench for subscriptions, focused reading, and knowledge handoff.",
+        "license": "MIT",
+        "license_url": "https://github.com/wangkefan0309-ui/guanlan/blob/main/LICENSE",
+        "commit": "2026-12-10T16:27:42Z",
+        "commit_url": "https://github.com/wangkefan0309-ui/guanlan/commit/0a40463f1d5caed86d93c2a4aca8b82d5d22ab9b",
+        "release": {
+          "tag": "0.24.0",
+          "date": "2026-12-02T06:01:51Z",
+          "url": "https://github.com/wangkefan0309-ui/guanlan/releases/tag/0.24.0"
+        },
+        "readme_url": "https://github.com/wangkefan0309-ui/guanlan/blob/main/README.md"
+      },
+      {
+        "name": "RSSNext/Folo",
+        "category": "影音阅读",
+        "summary": "聚合博客、新闻、播客和视频频道等订阅内容的 RSS 阅读器，可在多个设备上阅读，并同步订阅及阅读状态；还提供摘要和翻译等 AI 辅助功能。",
+        "platform": "浏览器、Windows、macOS、Linux、iOS、Android",
+        "cost": "费用及 AI 功能的使用额度待核实。",
+        "installation": "可使用网页版；桌面版有项目发布页下载途径，移动版有应用商店途径，安装难度较低。",
+        "caution": "跨设备同步涉及服务端；具体账号要求、数据处理方式及 AI 功能限制待核实。",
+        "scenario": "常看的博客和频道分散各处？加入订阅后，在同一时间线查看更新。",
+        "workflow": {
+          "input": "准备博客或频道订阅源",
+          "action": "添加订阅并阅读更新",
+          "output": "得到汇总的更新列表"
+        },
+        "recommendation_reason": "覆盖 Windows、手机和浏览器，适合想集中查看多个信息来源的普通用户。",
+        "is_featured": false,
+        "url": "https://github.com/RSSNext/Folo",
+        "description": "🧡 Folo is the AI RSS Reader",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/RSSNext/Folo/blob/dev/LICENSE",
+        "commit": "2026-12-10T14:36:13Z",
+        "commit_url": "https://github.com/RSSNext/Folo/commit/2238e789121721384c822bde252ab2504665174a",
+        "release": {
+          "tag": "desktop/v1.18.0",
+          "date": "2026-11-15T11:16:07Z",
+          "url": "https://github.com/RSSNext/Folo/releases/tag/desktop/v1.18.0"
+        },
+        "readme_url": "https://github.com/RSSNext/Folo/blob/dev/README.md"
+      },
+      {
+        "name": "docling-project/docling",
+        "category": "办公处理",
+        "summary": "文档解析工具，支持 PDF、Word、演示文稿、表格等格式，可识别 PDF 的阅读顺序和表格结构，并导出 Markdown、HTML 或 JSON。",
+        "platform": "Python 环境；具体操作系统兼容性待核实",
+        "cost": "软件费用待核实；可选模型及服务的费用待核实。",
+        "installation": "提供 Python 包和命令行工具；需配置 Python 环境，难度中等。",
+        "caution": "扫描件识别效果取决于原件和所选处理方式；复杂版式转换后应核对表格及文本顺序。",
+        "scenario": "要从 PDF 报告整理文字和表格？解析文档并导出便于编辑的 Markdown。",
+        "workflow": {
+          "input": "准备一份 PDF 报告",
+          "action": "解析内容并导出 Markdown",
+          "output": "得到可编辑的文档内容"
+        },
+        "recommendation_reason": "支持的输入和导出格式写得清楚，适合经常需要从办公文档提取内容的用户。",
+        "is_featured": false,
+        "url": "https://github.com/docling-project/docling",
+        "description": "Get your documents ready for gen AI",
+        "license": "MIT",
+        "license_url": "https://github.com/docling-project/docling/blob/main/LICENSE",
+        "commit": "2026-12-10T16:23:50Z",
+        "commit_url": "https://github.com/docling-project/docling/commit/b7d528cc60cfd43866ffe592d7de0eb7e258e50d",
+        "release": {
+          "tag": "v2.158.0",
+          "date": "2026-12-10T16:23:53Z",
+          "url": "https://github.com/docling-project/docling/releases/tag/v2.158.0"
+        },
+        "readme_url": "https://github.com/docling-project/docling/blob/main/README.md"
+      },
+      {
+        "name": "cypht-org/cypht",
+        "category": "办公处理",
+        "summary": "自托管网页邮件客户端，可将多个邮箱账号集中到一个界面，浏览文件夹、收发邮件，也可作为新闻阅读器使用。",
+        "platform": "网页界面；服务端可通过 Docker 或 PHP 相关方式部署，具体系统兼容性待核实",
+        "cost": "软件费用待核实；自托管所需服务器费用需自行承担。",
+        "installation": "提供 Docker 镜像、Composer 包及安装指南；需要部署服务并配置邮箱账号，难度较高。",
+        "caution": "需妥善保护邮箱凭据和部署环境；连接 Exchange 等账号前，应确认相应协议可用。",
+        "scenario": "工作和私人邮件分散在不同邮箱？接入账号后，在一个界面分别收发。",
+        "workflow": {
+          "input": "准备已有邮箱账号",
+          "action": "接入账号并查看邮件",
+          "output": "得到集中的邮件视图"
+        },
+        "recommendation_reason": "多邮箱集中管理的用途明确，适合愿意自托管邮件客户端的用户。",
+        "is_featured": false,
+        "url": "https://github.com/cypht-org/cypht",
+        "description": "Cypht: Lightweight Open Source webmail aggregator [PHP, JS].  Supports IMAP/SMTP, JMAP and EWS (Exchange Web Services)",
+        "license": "LGPL-2.1",
+        "license_url": "https://github.com/cypht-org/cypht/blob/master/LICENSE",
+        "commit": "2026-12-10T15:20:16Z",
+        "commit_url": "https://github.com/cypht-org/cypht/commit/4f022bea2faf507ad1a350435062165f5926a296",
+        "release": {
+          "tag": "v2.15.0",
+          "date": "2026-11-23T10:59:04Z",
+          "url": "https://github.com/cypht-org/cypht/releases/tag/v2.15.0"
+        },
+        "readme_url": "https://github.com/cypht-org/cypht/blob/master/README.md"
+      },
+      {
+        "name": "linearmouse/linearmouse",
+        "category": "系统工具",
+        "summary": "面向 Mac 的鼠标和触控板工具。资料明确说明其用途和下载方式，但未列出具体可调节项目。",
+        "platform": "macOS",
+        "cost": "费用待核实。",
+        "installation": "从项目发布页下载 DMG 安装，难度较低。",
+        "caution": "具体功能、所需系统版本及权限要求，所给资料未说明，使用前应核实。",
+        "scenario": "想调整 Mac 的鼠标或触控板使用体验？先核对工具提供的设置项。",
+        "workflow": {
+          "input": "准备要调整的输入设备",
+          "action": "核实并设置支持的选项",
+          "output": "得到调整后的设备设置"
+        },
+        "recommendation_reason": "提供直接下载的 Mac 安装包；但功能细节在所给资料中不足，应先核实再决定是否使用。",
+        "is_featured": false,
+        "url": "https://github.com/linearmouse/linearmouse",
+        "description": "The mouse and trackpad utility for Mac.",
+        "license": "MIT",
+        "license_url": "https://github.com/linearmouse/linearmouse/blob/main/LICENSE",
+        "commit": "2026-12-10T13:59:17Z",
+        "commit_url": "https://github.com/linearmouse/linearmouse/commit/e36ee2f7fbefc058ac122e3802dfe5ef51bae74a",
+        "release": {
+          "tag": "v0.13.0",
+          "date": "2026-11-15T07:06:14Z",
+          "url": "https://github.com/linearmouse/linearmouse/releases/tag/v0.13.0"
+        },
+        "readme_url": "https://github.com/linearmouse/linearmouse/blob/main/README.md"
+      },
+      {
+        "name": "Portabase/portabase",
+        "category": "备份同步",
+        "summary": "自托管备份与恢复工具，面向 PostgreSQL、MySQL、SQLite、MongoDB 等数据源，并通过配套代理管理备份操作。",
+        "platform": "资料标示支持 Linux、macOS、Windows；部署方式要求 Docker 环境",
+        "cost": "软件及相关服务费用待核实；自行部署可能产生设备或服务器费用。",
+        "installation": "提供自动化 CLI、Docker Run、Docker Compose 和 Helm 等方式；需先准备 Docker，难度较高。",
+        "caution": "各数据源的恢复支持并不相同，例如 README 标示 Redis 不支持恢复；正式使用前应验证备份能否还原。",
+        "scenario": "担心小型网站的数据库误删？配置备份，并定期验证能否恢复。",
+        "workflow": {
+          "input": "准备数据库连接信息",
+          "action": "配置并运行数据库备份",
+          "output": "得到可用于恢复的备份"
+        },
+        "recommendation_reason": "备份对象和安装路径较明确，适合管理数据库、愿意承担部署与恢复验证工作的用户。",
+        "is_featured": false,
+        "url": "https://github.com/Portabase/portabase",
+        "description": "Portabase - Database backup & restore tool for PostgreSQL, MySQL, MsSQL, MariaDB, Firebird SQL, SQLite, MongoDB, Redis, Files and Docker Volume",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/Portabase/portabase/blob/main/LICENSE",
+        "commit": "2026-11-30T10:37:08Z",
+        "commit_url": "https://github.com/Portabase/portabase/commit/02e248815e2582ee71c9fc1c0da7e14d9b9442f0",
+        "release": {
+          "tag": "1.37.1",
+          "date": "2026-11-29T15:46:31Z",
+          "url": "https://github.com/Portabase/portabase/releases/tag/1.37.1"
+        },
+        "readme_url": "https://github.com/Portabase/portabase/blob/main/README.md"
+      },
+      {
+        "name": "git-town/git-town",
+        "category": "开发辅助",
+        "summary": "为 Git 增加分支管理命令，可创建基于主分支的功能分支、同步已有分支，并通过文本界面切换分支。",
+        "platform": "资料显示有 Windows 测试；其他平台及具体安装包形式待核实",
+        "cost": "费用待核实。",
+        "installation": "README 提供安装文档入口；具体安装步骤需查看该文档，难度待核实。",
+        "caution": "会操作 Git 分支，执行同步或清理前应检查未提交的改动和远端状态；需要具备基本 Git 使用经验。",
+        "scenario": "开发新功能前总要手动更新主分支？用命令创建与主分支同步的新分支。",
+        "workflow": {
+          "input": "准备现有 Git 仓库",
+          "action": "创建最新的功能分支",
+          "output": "得到可开始开发的分支"
+        },
+        "recommendation_reason": "解决反复创建和同步分支的具体问题，但面向已有 Git 使用经验的用户。",
+        "is_featured": false,
+        "url": "https://github.com/git-town/git-town",
+        "description": "Git branches made easy",
+        "license": "MIT",
+        "license_url": "https://github.com/git-town/git-town/blob/main/LICENSE",
+        "commit": "2026-12-10T14:54:47Z",
+        "commit_url": "https://github.com/git-town/git-town/commit/1ae97f563d1d3d0f95a4fad47622a441430229d9",
+        "release": {
+          "tag": "v24.2.0",
+          "date": "2026-11-17T13:57:21Z",
+          "url": "https://github.com/git-town/git-town/releases/tag/v24.2.0"
+        },
+        "readme_url": "https://github.com/git-town/git-town/blob/main/README.md"
+      }
+    ],
+    "editorial_version": 2,
+    "generated_at": "2026-12-10T16:43:41.547Z",
+    "architecture": {
+      "version": 2,
+      "collected_at": "2026-12-10T16:43:41.547Z",
+      "status": "unavailable",
+      "projects": []
+    },
+    "trending": {
+      "version": 2,
+      "source": "https://github.com/trending?since=daily",
+      "collected_at": "2026-12-10T16:43:46.748Z",
+      "status": "ok",
+      "projects": [
+        {
+          "name": "langbot-app/LangBot",
+          "category": "多平台聊天机器人搭建与管理",
+          "summary": "LangBot 用于把大语言模型接入聊天平台，在网页管理界面配置、调试和监控机器人。README 提到多轮对话、知识库、插件和可视化工作流；工作流仍处于测试阶段。它支持 Slack、Discord、Telegram、微信等平台，也提供云端使用和自行部署的入口。",
+          "what_is": "LangBot 是搭建即时通讯 AI 机器人的平台。原本要分别处理聊天平台接入、模型调用、对话管理和运行监控；它把这些工作集中到网页管理界面，并提供知识库、插件和可视化工作流，帮助团队配置能回答问题或执行任务的机器人。实际可用功能仍取决于所选平台和模型的配置。",
+          "audience": "适合运营团队和机器人开发者；云端入口可降低部署门槛，自建及平台接入仍需配置，不能视为打开即用。",
+          "example": "以下仅为帮助理解的假设示例：假设你要在 Slack 中提供资料问答，先准备可用于问答的资料、Slack 接入信息及模型服务配置，再在 LangBot 中建立机器人、配置知识库并测试对话。配置完成后，团队成员可在对应聊天渠道提问；具体接入效果需自行验证。",
+          "platform": "浏览器管理界面；支持 README 所列的 Slack、Discord、Telegram、微信等聊天平台；自建安装说明提到 macOS 和 Linux。",
+          "cost": "README 提供云端和自建入口，但未说明各项收费；云服务、模型调用及部署资源费用待核实。",
+          "installation": "可从 README 指向的 LangBot Cloud 使用云端入口；自建可按官方文档的 macOS／Linux 安装指引操作。候选 README 的安装命令不完整，具体步骤待核实。",
+          "caution": "可视化工作流标为测试功能；上线前需核对目标聊天平台的接入条件、权限及模型服务配置。",
+          "scenario": "在团队聊天渠道配置一个可查询内部资料的 AI 机器人。",
+          "workflow": {
+            "input": "问答资料、渠道及模型配置",
+            "action": "配置机器人并测试对话",
+            "output": "聊天渠道中的问答机器人"
+          },
+          "url": "https://github.com/langbot-app/LangBot",
+          "description": "Production-grade platform for building agentic IM bots - 生产级多平台智能机器人开发平台/ Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. Integrated with ChatGPT(GPT), DeepSeek, Dify, n8n, Langflow, Coze, Claude, Gemini, GLM, Ollama, SiliconFlow, Kimi, openclaw / hermes agent, Multica",
+          "license": "Apache-2.0",
+          "license_url": "https://github.com/langbot-app/LangBot/blob/master/LICENSE",
+          "commit": "2026-12-10T15:57:26Z",
+          "commit_url": "https://github.com/langbot-app/LangBot/commit/5fe2b78f7dca6e32291bdec6281a4ebe3a199017",
+          "release": {
+            "tag": "v4.12.1",
+            "date": "2026-12-08T12:36:15Z",
+            "url": "https://github.com/langbot-app/LangBot/releases/tag/v4.12.1"
+          },
+          "readme_url": "https://github.com/langbot-app/LangBot/blob/master/README.md",
+          "trending_rank": 1,
+          "stars_today": 845,
+          "is_featured": false
+        },
+        {
+          "name": "forcedotcom/sf-skills",
+          "category": "Salesforce 开发技能与插件资料库",
+          "summary": "这是供 AI 编程工具使用的 Salesforce 技能、插件和示例应用集合，覆盖 Agentforce、Lightning、Flow、Apex、SOQL 等开发领域。插件还可组合命令、钩子和其他工具能力，辅助构建、测试及部署 Salesforce 应用。它是开发辅助资料，不是面向普通用户的独立应用。",
+          "what_is": "sf-skills 是 Salesforce 应用开发用的技能与插件资料库，不是安装后就能使用的业务软件。开发者原本需要自行查找平台规范、组织开发步骤并在工具之间切换；这些技能为支持它们的 AI 编程工具提供分领域的操作指引，相关插件则把开发、测试和部署流程所需的组件组合起来。",
+          "audience": "适合 Salesforce 开发者及使用 AI 编程工具的团队；需要开发知识和相应工具，普通读者不能直接当成应用使用。",
+          "example": "以下仅为帮助理解的假设示例：假设你要开发一个 Salesforce Lightning 应用，先准备需求、开发环境和可用的 Salesforce 开发工具，再让支持技能的 AI 编程工具加载仓库中的相关技能，按指引生成、测试并部署应用。最终得到的是待检查的应用成果，而非无需审核的自动交付。",
+          "platform": "面向 Salesforce 平台；README 列出 Agentforce Vibes、Claude Code、Codex 等可使用技能或插件的工具。",
+          "cost": "仓库资料的具体使用成本、AI 工具及 Salesforce 环境费用，候选资料未完整说明，需分别核实。",
+          "installation": "Agentforce Vibes 中技能会自动安装和更新；独立技能可按 README 使用 `npx skills add forcedotcom/sf-skills`。插件需遵循相应客户端的安装文档和版本要求。",
+          "caution": "README 提醒技能和插件可能改名、重组或移除；不同客户端能加载的组件也不同，使用前应核对当前文档。",
+          "scenario": "开发者借助 AI 编程工具完成 Salesforce 应用开发流程。",
+          "workflow": {
+            "input": "应用需求和开发环境",
+            "action": "调用相关技能编写与测试",
+            "output": "待审核的 Salesforce 应用"
+          },
+          "url": "https://github.com/forcedotcom/sf-skills",
+          "description": "Salesforce's curated collection of agent skills for building applications. Optimized for Agentforce Vibes, compatible with all AI tools.",
+          "license": "Apache-2.0",
+          "license_url": "https://github.com/forcedotcom/sf-skills/blob/main/LICENSE.txt",
+          "commit": "2026-12-09T05:08:51Z",
+          "commit_url": "https://github.com/forcedotcom/sf-skills/commit/17cd7cfdf33347e1d2ae129e54e6c324b5cc080c",
+          "release": {
+            "tag": "1.74.0",
+            "date": "2026-12-09T05:08:53Z",
+            "url": "https://github.com/forcedotcom/sf-skills/releases/tag/1.74.0"
+          },
+          "readme_url": "https://github.com/forcedotcom/sf-skills/blob/main/README.md",
+          "trending_rank": 4,
+          "stars_today": 4,
+          "is_featured": false
+        },
+        {
+          "name": "hindsightai/hindsight",
+          "category": "AI 智能体长期记忆系统",
+          "summary": "Hindsight 为 AI 智能体提供长期记忆能力，重点不只是保存并找回历史对话，还包括让智能体利用积累的信息形成后续可用的认识。README 列出记忆保留、回忆和反思等操作，并提供服务端、客户端及 Python 嵌入式使用路径。它是供开发者集成的组件，不是现成的聊天助手。",
+          "what_is": "Hindsight 是供开发者接入 AI 智能体的记忆系统。普通聊天程序往往只传入近期对话，较早的信息需要开发者另外保存、检索和整理；它提供保留、回忆与反思记忆的能力，让智能体在后续任务中使用积累的信息。用户仍需自行把它接入现有应用或智能体。",
+          "audience": "适合构建长期对话或持续任务智能体的开发者；需要编程集成，可选择运行服务或研究 Python 嵌入式方式。",
+          "example": "以下仅为帮助理解的假设示例：假设你在开发持续服务同一用户的智能体，先准备应用中的相关对话内容和模型服务配置，再将 Hindsight 接入程序，在交互中保存并调用记忆。最终智能体可在后续对话中使用已保留的信息；记忆是否准确仍需测试。",
+          "platform": "README 提到 Docker 服务端、客户端及无需独立服务的 Python 嵌入式方式；具体环境要求待核实。",
+          "cost": "候选资料未给出云服务或运行费用明细；自行运行所需资源及模型调用成本需核实。",
+          "installation": "README 推荐通过 Docker 启动服务，并展示设置模型服务密钥的步骤；也列有客户端连接和 Python 嵌入式路径。应按完整官方文档配置。",
+          "caution": "记忆内容可能影响后续回答；接入实际用户数据前，应核对隐私处理、访问控制和回答准确性。",
+          "scenario": "为需要跨多次对话延续上下文的 AI 智能体加入记忆。",
+          "workflow": {
+            "input": "对话内容和模型配置",
+            "action": "保留并按需调用记忆",
+            "output": "可供后续对话使用的信息"
+          },
+          "url": "https://github.com/hindsightai/hindsight",
+          "description": "Hindsight: Agent Memory That Learns",
+          "license": "MIT",
+          "license_url": "https://github.com/hindsightai/hindsight/blob/main/LICENSE",
+          "commit": "2026-12-10T16:07:45Z",
+          "commit_url": "https://github.com/hindsightai/hindsight/commit/bef84903010ce56a41ee5421e86c2b648da05b2a",
+          "release": {
+            "tag": "v1.3.1",
+            "date": "2026-12-02T14:51:08Z",
+            "url": "https://github.com/hindsightai/hindsight/releases/tag/v1.3.1"
+          },
+          "readme_url": "https://github.com/hindsightai/hindsight/blob/main/README.md",
+          "trending_rank": 6,
+          "stars_today": 2236,
+          "is_featured": false
+        },
+        {
+          "name": "XiaomingX/ai-money-maker-handbook",
+          "category": "AI 副业思路与创业资料合集",
+          "summary": "这是汇集 AI 副业方法、工具、案例线索和创业文章的资料库，涵盖内容创作、图片与文案服务、开发工具等方向，也列有面向初创团队的相关文章。读者可以据此寻找选题并继续核查，不应将其中的收益表述当作已验证的个人结果或保证。",
+          "what_is": "ai-money-maker-handbook 是阅读和投稿用的资料库，不是自动赚钱软件。想探索 AI 副业的人原本需要分散查找文章、工具和项目想法；仓库把内容创作、技术服务及创业相关线索集中列出，帮助读者比较方向并找到进一步阅读的入口。是否适合实施仍需自行调查。",
+          "audience": "适合寻找副业选题的创作者、独立开发者和创业者；阅读无需编程，落实技术类方案可能需要编程。",
+          "example": "以下仅为帮助理解的假设示例：假设你想评估用 AI 辅助制作商品广告图片，先准备自己的技能、可投入时间和目标客户需求，再阅读仓库中图片副业相关条目，整理所需工具与待验证的问题。最终得到一份调研清单，而不是已经获得客户或收入。",
+          "platform": "GitHub 上的文档资料库，可通过浏览器阅读；部分条目链接到其他文章或资源。",
+          "cost": "阅读仓库本身的费用未在候选资料中说明；条目涉及的 AI 工具、平台或实际经营成本需逐项核实。",
+          "installation": "无需安装软件，打开仓库 README 阅读索引并进入相关条目；投稿方式是提交 issue。",
+          "caution": "资料包含项目思路和外部链接，不代表收益保证；涉及内容版权、平台规则和成本时应独立核查。",
+          "scenario": "从资料索引中挑选一个 AI 副业方向，列出验证问题。",
+          "workflow": {
+            "input": "兴趣方向和可投入资源",
+            "action": "阅读条目并核查可行性",
+            "output": "待验证的副业方案清单"
+          },
+          "url": "https://github.com/XiaomingX/ai-money-maker-handbook",
+          "description": "ai副业赚钱大集合，教你如何利用ai做一些副业项目，赚取更多额外收益。The Ultimate Guide to Making Money with AI Side Hustles: Learn how to leverage AI for some cool side gigs and rake in some extra cash. Check out the English version for more insights.",
+          "license": "Apache-2.0",
+          "license_url": "https://github.com/XiaomingX/ai-money-maker-handbook/blob/main/LICENSE",
+          "commit": "2026-12-10T11:23:23Z",
+          "commit_url": "https://github.com/XiaomingX/ai-money-maker-handbook/commit/d4b78b835f4e3db314cd69425964f042a98697f9",
+          "release": null,
+          "readme_url": "https://github.com/XiaomingX/ai-money-maker-handbook/blob/main/README.md",
+          "trending_rank": 7,
+          "stars_today": 1193,
+          "is_featured": false
+        },
+        {
+          "name": "koala73/worldmonitor",
+          "category": "全球资讯与态势监测",
+          "summary": "World Monitor 将新闻聚合、地缘政治监测和基础设施追踪集中在一个态势看板中。候选资料还列出网页应用、桌面下载入口、终端看板，以及供开发者使用的软件包。它适合汇总观察信息；具体数据来源、更新频率和准确性需要查阅完整文档。",
+          "what_is": "World Monitor 是全球资讯与态势监测工具，提供集中查看信息的看板。原本关注国际新闻、地缘政治和基础设施动态，需要在多个信息源之间切换并自行整理；它把这些线索汇集到统一界面，帮助读者浏览和跟踪变化。候选 README 片段未充分说明各项数据的来源与核验方式。",
+          "audience": "适合关注国际动态的研究者、记者和分析人员；网页看板可直接访问，使用开发接口或自行部署则需要技术能力。",
+          "example": "以下仅为帮助理解的假设示例：假设你要准备一份国际动态简报，先确定关注的地区和议题，再打开 World Monitor 网页看板浏览聚合新闻及相关监测信息，记录需要追查的线索。最终得到简报素材清单；正式引用前仍应回到原始来源核实。",
+          "platform": "README 列出网页应用、Windows／macOS／Linux 桌面下载入口及终端看板；也列有开发者软件包。",
+          "cost": "候选 README 片段未说明网页、桌面版或相关服务的收费条件，需核实。",
+          "installation": "可直接访问 README 所列网页应用；桌面版可从列出的系统下载入口获取，终端看板标有 `npx worldmonitor`。自行部署要求待核实。",
+          "caution": "聚合信息不应直接等同于已核实事实；发布分析或作出决策前，应检查来源及时间。仓库还提醒不要将分支版本冒充官方网站。",
+          "scenario": "汇集国际动态线索，供简报撰写前进一步核实。",
+          "workflow": {
+            "input": "关注的地区和议题",
+            "action": "浏览看板并记录线索",
+            "output": "待核实的简报素材"
+          },
+          "url": "https://github.com/koala73/worldmonitor",
+          "description": "Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+          "license": "AGPL-3.0",
+          "license_url": "https://github.com/koala73/worldmonitor/blob/main/LICENSE",
+          "commit": "2026-12-10T16:27:24Z",
+          "commit_url": "https://github.com/koala73/worldmonitor/commit/53a67af315795ef8e03bf444dfe821e85776fa8d",
+          "release": {
+            "tag": "v2.11.11",
+            "date": "2026-12-07T14:28:58Z",
+            "url": "https://github.com/koala73/worldmonitor/releases/tag/v2.11.11"
+          },
+          "readme_url": "https://github.com/koala73/worldmonitor/blob/main/README.md",
+          "trending_rank": 9,
+          "stars_today": 357,
+          "is_featured": false
+        }
+      ]
+    }
   }
 }
