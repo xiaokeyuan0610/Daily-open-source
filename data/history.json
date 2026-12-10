@@ -12714,7 +12714,7 @@
     "delivery_format_version": 6
   },
   "2026-12-11": {
-    "status": "sending",
+    "status": "sent",
     "projects": [
       {
         "name": "krelltunez/lastGLANCE",
@@ -13183,6 +13183,8 @@
           "is_featured": false
         }
       ]
-    }
+    },
+    "sent_at": "2026-12-10T16:45:16.740Z",
+    "delivery_format_version": 6
   }
 }
