@@ -12406,7 +12406,7 @@
     "delivery_format_version": 6
   },
   "2026-12-10": {
-    "status": "prepared",
+    "status": "sending",
     "projects": [
       {
         "name": "leafOfTree/WindowTabs",
