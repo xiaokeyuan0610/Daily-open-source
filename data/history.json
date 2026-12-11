@@ -13186,5 +13186,477 @@
     },
     "sent_at": "2026-12-10T16:45:16.740Z",
     "delivery_format_version": 6
+  },
+  "2026-12-12": {
+    "status": "prepared",
+    "projects": [
+      {
+        "name": "Loecedas/SnapFind",
+        "category": "截图识别",
+        "summary": "Windows 截图文字识别工具。框选屏幕内容后可在本地识别文字并复制到剪贴板，也支持连续框选多个区域。",
+        "platform": "Windows",
+        "cost": "软件费用待核实；可选识别引擎需另行下载",
+        "installation": "从发布页获取程序；具体安装包形式待核实，入门难度较低",
+        "caution": "识别结果仍需校对；可选翻译插件和检查更新可能使用网络。",
+        "scenario": "图片里的文字无法复制？框选屏幕区域，识别后直接粘贴。",
+        "workflow": {
+          "input": "屏幕上无法复制的文字",
+          "action": "框选区域并本地识别",
+          "output": "得到可粘贴的文字"
+        },
+        "recommendation_reason": "Windows 可用，解决日常复制图片文字的问题；内置识别引擎，无须先配置云端服务。",
+        "is_featured": true,
+        "url": "https://github.com/Loecedas/SnapFind",
+        "description": "一款专为 Windows 深度定制的高性能、纯本地离线截图 OCR 识别与搜索工具。支持 PaddleOCR 双模型热切换、多选区跨界面连续暂存，常驻内存仅 ~10MB，100% 保护隐私。",
+        "license": "MIT",
+        "license_url": "https://github.com/Loecedas/SnapFind/blob/main/LICENSE.md",
+        "commit": "2026-12-11T15:19:11Z",
+        "commit_url": "https://github.com/Loecedas/SnapFind/commit/10a4e23ee0f314412344d23e3d00fcd4b1a8c9be",
+        "release": {
+          "tag": "v2.5.9",
+          "date": "2026-12-07T15:18:33Z",
+          "url": "https://github.com/Loecedas/SnapFind/releases/tag/v2.5.9"
+        },
+        "readme_url": "https://github.com/Loecedas/SnapFind/blob/main/README.md"
+      },
+      {
+        "name": "rheeloaded/paperpull",
+        "category": "办公处理",
+        "summary": "账单与收据归档工具。用户自行在浏览器登录受支持的机构后，可下载历史 PDF，并将收据项目或账单交易整理成表格。",
+        "platform": "Windows 10/11、macOS；Linux 可从源码运行，也提供 Docker 服务端",
+        "cost": "项目说明桌面版和服务端免费；机构账户或自备设备的费用待核实",
+        "installation": "Windows 从发布页下载安装程序；macOS 提供 DMG，桌面版难度较低",
+        "caution": "需自行登录账户；支持范围取决于机构，导出的财务数据应妥善保管。",
+        "scenario": "报税前要找多年账单？登录对应机构，批量归档已有的 PDF。",
+        "workflow": {
+          "input": "已有账户及历史账单",
+          "action": "登录机构并获取文档",
+          "output": "得到本地账单 PDF"
+        },
+        "recommendation_reason": "针对逐月下载账单的重复劳动，提供明确的本地归档流程和 Windows 安装包。",
+        "is_featured": false,
+        "url": "https://github.com/rheeloaded/paperpull",
+        "description": "Download years of statements, receipts, pay stubs and tax forms from 90+ banks, cards, employers, stores and utilities as PDFs, then turn them into spreadsheets. You sign in, and it only downloads, never paying a bill, moving money or changing a setting. Free, open source, no cloud. Windows, Mac, or a Docker server beside Paperless-ngx.",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/rheeloaded/paperpull/blob/main/LICENSE",
+        "commit": "2026-12-11T17:29:43Z",
+        "commit_url": "https://github.com/rheeloaded/paperpull/commit/cbe577af0de576f3d3a266cc5e44a479397d7d33",
+        "release": {
+          "tag": "v0.75.0",
+          "date": "2026-12-09T02:26:35Z",
+          "url": "https://github.com/rheeloaded/paperpull/releases/tag/v0.75.0"
+        },
+        "readme_url": "https://github.com/rheeloaded/paperpull/blob/main/README.md"
+      },
+      {
+        "name": "zelon88/HRConvert2",
+        "category": "办公处理",
+        "summary": "自托管文件转换服务。在自己的服务器上通过浏览器上传文件，按可用工具转换格式，也支持文档转 PDF、压缩及多步骤工作流。",
+        "platform": "自托管 Web 服务；可通过浏览器使用，服务器系统要求待核实",
+        "cost": "软件费用待核实；自备服务器及运行成本需自行承担",
+        "installation": "提供 Docker 镜像；需要部署服务并配置转换所需工具，难度较高",
+        "caution": "可选操作取决于服务器已配置的工具；上传文件会进入自建服务器，应设置访问权限。",
+        "scenario": "合同不便交给陌生转换网站？在自建服务中转成 PDF。",
+        "workflow": {
+          "input": "需要转换的合同文件",
+          "action": "上传并选择 PDF 格式",
+          "output": "下载转换后的 PDF"
+        },
+        "recommendation_reason": "适合已有家用服务器、希望自行掌控文件转换过程的人。",
+        "is_featured": false,
+        "url": "https://github.com/zelon88/HRConvert2",
+        "description": "A self-hosted, resource aware file conversion server supporting 530+ formats in 26 languages.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/zelon88/HRConvert2/blob/master/LICENSE",
+        "commit": "2026-12-11T16:19:56Z",
+        "commit_url": "https://github.com/zelon88/HRConvert2/commit/8c1df5a4c58c2999769a453791e9f6c876149698",
+        "release": {
+          "tag": "v4.4.4",
+          "date": "2026-12-11T14:52:35Z",
+          "url": "https://github.com/zelon88/HRConvert2/releases/tag/v4.4.4"
+        },
+        "readme_url": "https://github.com/zelon88/HRConvert2/blob/master/README.md"
+      },
+      {
+        "name": "pixop/video-compare",
+        "category": "影音阅读",
+        "summary": "双视频同步对比工具。可并排播放两个视频，观察压缩、缩放等处理造成的画面差异，并提供交互式播放控制。",
+        "platform": "Windows 10、macOS、Linux",
+        "cost": "软件费用待核实",
+        "installation": "Windows 下载预编译 ZIP，解压后从命令行运行；需要输入文件路径，难度中等",
+        "caution": "Windows 原项目程序以命令行启动；第三方图形启动器并非本仓库的一部分。",
+        "scenario": "导出视频后担心画质下降？同步播放原片和成片逐帧查看。",
+        "workflow": {
+          "input": "原片和导出视频",
+          "action": "同步播放并对比画面",
+          "output": "找出可见的画质差异"
+        },
+        "recommendation_reason": "用途明确，提供 Windows 预编译版本，适合核对视频导出效果。",
+        "is_featured": false,
+        "url": "https://github.com/pixop/video-compare",
+        "description": "Split-screen video comparison tool using FFmpeg and SDL2",
+        "license": "GPL-2.0",
+        "license_url": "https://github.com/pixop/video-compare/blob/master/LICENSE.md",
+        "commit": "2026-12-11T12:45:34Z",
+        "commit_url": "https://github.com/pixop/video-compare/commit/b817557faabfdf99b72d92a447a1102a7e5eec3b",
+        "release": {
+          "tag": "20261123",
+          "date": "2026-11-23T06:25:15Z",
+          "url": "https://github.com/pixop/video-compare/releases/tag/20261123"
+        },
+        "readme_url": "https://github.com/pixop/video-compare/blob/master/README.md"
+      },
+      {
+        "name": "flusio/Flus",
+        "category": "影音阅读",
+        "summary": "集订阅阅读、稍后读和链接收藏于一体的 Web 应用。可关注信息源，把链接分组、加标签和注释，并按需分享。",
+        "platform": "Web；提供可安装到手机的 Web 应用及浏览器扩展",
+        "cost": "提供免费演示；托管服务可订阅，自托管的运营费用需自行承担",
+        "installation": "可先使用在线演示；自行部署需按管理员文档配置服务器，难度较高",
+        "caution": "演示站不宜作为长期资料库；托管服务的适用地区与收费需确认。",
+        "scenario": "文章链接散落各处？收藏并标注，留待有空时集中阅读。",
+        "workflow": {
+          "input": "想稍后阅读的链接",
+          "action": "收藏链接并添加标签",
+          "output": "得到可检索的阅读清单"
+        },
+        "recommendation_reason": "把订阅、稍后读和链接整理放在同一处，且能先通过演示站了解操作。",
+        "is_featured": false,
+        "url": "https://github.com/flusio/Flus",
+        "description": " Collect, organise, annotate and share links from around the Web. ",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/flusio/Flus/blob/main/LICENSE.txt",
+        "commit": "2026-12-11T16:52:20Z",
+        "commit_url": "https://github.com/flusio/Flus/commit/79b986ea14d8d436ba283be95dece770ef176115",
+        "release": {
+          "tag": "v3.0.4",
+          "date": "2026-12-09T10:27:14Z",
+          "url": "https://github.com/flusio/Flus/releases/tag/v3.0.4"
+        },
+        "readme_url": "https://github.com/flusio/Flus/blob/main/README.md"
+      },
+      {
+        "name": "zk-org/zk",
+        "category": "笔记写作",
+        "summary": "面向纯文本笔记的命令行助手。支持按模板创建 Markdown 笔记，并利用标签、链接和提及内容搜索、筛选已有记录。",
+        "platform": "Windows、macOS、Linux",
+        "cost": "软件费用待核实",
+        "installation": "发布页提供预编译程序；需使用命令行，难度中等",
+        "caution": "它不是笔记编辑器；Windows 预编译文件未签名，项目提示可能触发安全软件警报。",
+        "scenario": "笔记越积越多找不到？按标签和笔记链接筛出相关记录。",
+        "workflow": {
+          "input": "已有 Markdown 笔记",
+          "action": "按标签和链接筛选",
+          "output": "找到相关笔记"
+        },
+        "recommendation_reason": "适合已有 Markdown 笔记、希望保持文件可迁移的人；需接受命令行操作。",
+        "is_featured": false,
+        "url": "https://github.com/zk-org/zk",
+        "description": "A plain text note-taking assistant",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/zk-org/zk/blob/main/LICENSE",
+        "commit": "2026-12-11T15:51:04Z",
+        "commit_url": "https://github.com/zk-org/zk/commit/0d0f5515a5e705c32a3d5ae483e13e4b5a345f9d",
+        "release": {
+          "tag": "v0.15.7",
+          "date": "2026-10-15T12:42:35Z",
+          "url": "https://github.com/zk-org/zk/releases/tag/v0.15.7"
+        },
+        "readme_url": "https://github.com/zk-org/zk/blob/main/README.md"
+      },
+      {
+        "name": "poco-ai/Agentero",
+        "category": "笔记写作",
+        "summary": "本地文献阅读与笔记工作台。可阅读、搜索和批注 PDF，将笔记与论文关联，并把选中的原文交给配置好的 Agent 分析。",
+        "platform": "桌面端；具体支持的操作系统待核实",
+        "cost": "软件及内置服务的费用待核实；使用自选模型服务可能另有费用",
+        "installation": "仓库提供发布页；对应平台的安装包及安装难度待核实",
+        "caution": "论文和笔记保存在本地，但交给 Agent 的材料如何处理取决于所选 Agent 配置。",
+        "scenario": "读论文时问题和批注分散？选中原文提问，并把要点记回笔记。",
+        "workflow": {
+          "input": "论文 PDF 和阅读问题",
+          "action": "选中原文并向 Agent 提问",
+          "output": "得到可对照原文的回答"
+        },
+        "recommendation_reason": "将 PDF 阅读、批注与笔记关联，适合需要反复核对论文原文的人。",
+        "is_featured": false,
+        "url": "https://github.com/poco-ai/Agentero",
+        "description": "Unified research workspace for humans & agents — PDF Q&A with citations, Vault, writing. 为人与 Agent 协作的科研工作台；补齐 Zotero 时代的人机上下文断点。",
+        "license": "MIT",
+        "license_url": "https://github.com/poco-ai/Agentero/blob/main/LICENSE",
+        "commit": "2026-12-11T17:11:46Z",
+        "commit_url": "https://github.com/poco-ai/Agentero/commit/530595f73192a6ac675f1351b75b8bd83edc1634",
+        "release": {
+          "tag": "v0.20.3",
+          "date": "2026-12-11T03:57:16Z",
+          "url": "https://github.com/poco-ai/Agentero/releases/tag/v0.20.3"
+        },
+        "readme_url": "https://github.com/poco-ai/Agentero/blob/main/README.md"
+      },
+      {
+        "name": "filegator/filegator",
+        "category": "文件管理",
+        "summary": "自托管浏览器文件管理器。可管理本地磁盘、SFTP 或 S3 中的文件，并为不同用户设置角色、主目录和文件夹权限。",
+        "platform": "自托管 Web 服务；客户端可使用浏览器，服务器系统要求待核实",
+        "cost": "项目说明软件免费；服务器及存储服务可能产生费用",
+        "installation": "提供 Docker 镜像；需配置存储及用户权限，难度中等",
+        "caution": "示例部署使用公开的初始账户密码；正式使用前必须更改并限制访问。",
+        "scenario": "家人要分别管理共享文件夹？设置账户和目录权限后用浏览器访问。",
+        "workflow": {
+          "input": "共享文件夹和成员名单",
+          "action": "分配账户与目录权限",
+          "output": "得到分权限的文件入口"
+        },
+        "recommendation_reason": "适合已有服务器、需要多人通过浏览器管理文件的家庭或小团队。",
+        "is_featured": false,
+        "url": "https://github.com/filegator/filegator",
+        "description": "Powerful Multi-User File Manager",
+        "license": "MIT",
+        "license_url": "https://github.com/filegator/filegator/blob/main/LICENSE",
+        "commit": "2026-12-11T15:28:39Z",
+        "commit_url": "https://github.com/filegator/filegator/commit/e1cf10d2a779f8bd00d19868576d1ee92d90026b",
+        "release": {
+          "tag": "v8.0.0",
+          "date": "2026-12-11T14:09:18Z",
+          "url": "https://github.com/filegator/filegator/releases/tag/v8.0.0"
+        },
+        "readme_url": "https://github.com/filegator/filegator/blob/main/README.md"
+      },
+      {
+        "name": "senapati484/teledrive",
+        "category": "备份同步",
+        "summary": "利用私人 Telegram 频道存放文件的跨平台桌面应用，旨在将频道作为个人云端文件空间使用。",
+        "platform": "跨平台；具体支持的桌面系统待核实",
+        "cost": "项目说明无自身服务器费用或订阅费；Telegram 服务限制及其他费用待核实",
+        "installation": "资料提供下载入口；各平台安装包及配置步骤待核实",
+        "caution": "依赖 Telegram 账户及其服务；不要把“无限存储”宣传理解为已确认的容量保障，也不宜作为唯一备份。",
+        "scenario": "想在云端留一份个人文件？通过私人频道存放并取回。",
+        "workflow": {
+          "input": "需要留存的个人文件",
+          "action": "通过应用存入私人频道",
+          "output": "得到可取回的云端文件"
+        },
+        "recommendation_reason": "提供一种利用现有账户存放文件的方式，但服务依赖与容量限制需要先确认。",
+        "is_featured": false,
+        "url": "https://github.com/senapati484/teledrive",
+        "description": "TeleDrive is a modern, cross-platform, zero-overhead cloud storage application that transforms a private Telegram channel into your own unlimited personal drive. Built on top of Tauri v2, React 19, Vite, Tailwind CSS v4, and GramJS.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/senapati484/teledrive/blob/main/LICENSE",
+        "commit": "2026-12-11T17:09:25Z",
+        "commit_url": "https://github.com/senapati484/teledrive/commit/f97ce38a90e6af75f2a631f81121695462ad803e",
+        "release": {
+          "tag": "v0.1.6",
+          "date": "2026-12-05T05:41:25Z",
+          "url": "https://github.com/senapati484/teledrive/releases/tag/v0.1.6"
+        },
+        "readme_url": "https://github.com/senapati484/teledrive/blob/main/README.md"
+      },
+      {
+        "name": "Higangssh/homebutler",
+        "category": "系统工具",
+        "summary": "家用服务器状态变化报告工具。运行报告命令后保存快照，下次运行时对比容器、进程、端口和磁盘等变化，并列出值得检查的项目。",
+        "platform": "服务器命令行环境；具体支持的操作系统待核实",
+        "cost": "软件费用待核实",
+        "installation": "发布页提供程序；需在服务器环境运行命令，难度中等",
+        "caution": "首次运行只建立对比基线；报告提示需结合实际配置核查，不能替代备份。",
+        "scenario": "家用服务器昨晚有服务失联？生成报告查看哪个容器或端口变了。",
+        "workflow": {
+          "input": "已运行过基线报告的服务器",
+          "action": "再次生成状态变化报告",
+          "output": "得到需核查的变化清单"
+        },
+        "recommendation_reason": "对已有家用服务器的人，快照对比比单看当前状态更容易定位变化。",
+        "is_featured": false,
+        "url": "https://github.com/Higangssh/homebutler",
+        "description": "🏠 Tells you what changed on your server — only what's worth telling. Single Go binary, no database, nothing running on the machines it watches. MCP server built in.",
+        "license": "MIT",
+        "license_url": "https://github.com/Higangssh/homebutler/blob/main/LICENSE",
+        "commit": "2026-12-11T16:03:00Z",
+        "commit_url": "https://github.com/Higangssh/homebutler/commit/e84060334f8d597953da0ebeb899e717a0b7027f",
+        "release": {
+          "tag": "v1.12.1",
+          "date": "2026-12-11T15:57:50Z",
+          "url": "https://github.com/Higangssh/homebutler/releases/tag/v1.12.1"
+        },
+        "readme_url": "https://github.com/Higangssh/homebutler/blob/main/README.md"
+      }
+    ],
+    "editorial_version": 2,
+    "generated_at": "2026-12-11T17:57:30.001Z",
+    "architecture": {
+      "version": 2,
+      "collected_at": "2026-12-11T17:57:30.001Z",
+      "status": "unavailable",
+      "projects": []
+    },
+    "trending": {
+      "version": 2,
+      "source": "https://github.com/trending?since=daily",
+      "collected_at": "2026-12-11T17:57:34.762Z",
+      "status": "ok",
+      "projects": [
+        {
+          "name": "cloudflare/security-audit-skill",
+          "category": "代码安全审计",
+          "summary": "一套供 AI 编程助手加载的安全审计技能，可检查整个代码库、审查分支改动，或起草威胁模型。审计报告会列出问题的攻击路径、影响、修复建议及独立复核结果。",
+          "what_is": "这不是独立运行的安全扫描软件，而是安装到 AI 编程助手中的技能。以往开发者需要自行通读代码、追踪潜在攻击路径，再整理审计结论；它让助手按预设流程完成代码检查、复核发现并生成报告。报告提供的是待确认的线索，不能代替人工验证。",
+          "audience": "适合维护代码库的开发者和安全人员；需要会使用 AI 编程助手及 Git，普通读者不能直接当作网页工具使用。",
+          "example": "以下是帮助理解的示例，并非亲测：假设你要检查一个准备上线的代码仓库，先准备仓库和已配置的编程助手，再在仓库中提出“security audit this codebase”。助手会说明拟运行的流程并征求必要授权，最后给出含攻击路径、影响、修复建议和复核意见的报告。",
+          "platform": "支持 README 列出的 OpenCode、Claude Code、Codex 和 Pi / oh-my-pi；脚本需要 Node.js 18 或更高版本及 Git。",
+          "cost": "仓库使用费用待核实；运行所用模型可能产生费用。助手会在启动代理前说明预计成本，实际金额随仓库和配置变化。",
+          "installation": "克隆仓库，将完整的 skills/security-audit 目录复制到所用编程助手的 skills 目录，重开会话并确认技能已加载；需要 Node.js 18 或更高版本和 Git。",
+          "caution": "默认审计不运行代码，发现并非漏洞证明，处理前须复核；启动代理、查询公开依赖包名及获取依赖源码前会请求许可。",
+          "scenario": "上线前检查代码库，并让团队逐条核实审计报告中的风险线索。",
+          "workflow": {
+            "input": "待检查的代码仓库",
+            "action": "向助手提出安全审计请求",
+            "output": "含复核意见的风险报告"
+          },
+          "url": "https://github.com/cloudflare/security-audit-skill",
+          "description": "A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+          "license": "MIT",
+          "license_url": "https://github.com/cloudflare/security-audit-skill/blob/main/LICENSE",
+          "commit": "2026-12-09T20:49:34Z",
+          "commit_url": "https://github.com/cloudflare/security-audit-skill/commit/b76cf16b6b6b9d386f37ca15dbc8b4d292c9a7f6",
+          "release": null,
+          "readme_url": "https://github.com/cloudflare/security-audit-skill/blob/main/README.md",
+          "trending_rank": 2,
+          "stars_today": 453,
+          "is_featured": false
+        },
+        {
+          "name": "KKKKhazix/khazix-skills",
+          "category": "AI 助手技能合集",
+          "summary": "面向支持 Agent Skills 的 AI 助手提供多项可选技能，涵盖多模型协作、目标定义、磁盘清理、资讯查询、项目文档整理、研究分析和写作。各技能需要按任务分别安装。",
+          "what_is": "这是供 AI 助手加载的结构化指令与配套脚本合集，不是一个打开即可使用的独立应用。原本用户需要自行组织多个 AI 工具、描述任务步骤，或手动整理项目资料；安装相应技能后，可以让具备文件或联网权限的助手按技能流程处理对应任务。具体能力取决于所选技能。",
+          "audience": "适合已使用 Claude Code、Codex 等工具的人；部分任务无需编程，但需配置助手及权限，纯网页聊天用户不能直接使用。",
+          "example": "以下是帮助理解的示例，并非亲测：假设你要让另一个模型检查一份代码修改，先准备项目和已登录的命令行 AI 工具，安装 agent-cast 后向主助手提出审查请求。主助手可把改动交给其他工具审阅，再核对返回的问题，供你决定是否修改。",
+          "platform": "支持符合 Agent Skills 标准的助手；其中 agent-cast 的 README 列出 macOS、Linux 和 Windows，并要求 Python 3.9 或更高版本。",
+          "cost": "技能仓库本身的使用费用待核实；调用模型、搜索工具或其他服务可能另行计费。",
+          "installation": "在支持 Agent Skills 的工具中要求安装指定技能，或将该技能的整个文件夹放入工具读取的 skills 目录；README 也提供 Claude Code、Codex 的插件安装方式。",
+          "caution": "不要只复制 SKILL.md，配套脚本和资料也可能必需。磁盘扫描、联网调研等任务需要相应权限；agent-cast 的只读约束不是系统级隔离。",
+          "scenario": "让已配置的 AI 编程助手请另一个模型审阅当前代码改动。",
+          "workflow": {
+            "input": "项目改动与可用的 AI 工具",
+            "action": "请求主助手调用审阅技能",
+            "output": "经主助手核对的审阅意见"
+          },
+          "url": "https://github.com/KKKKhazix/khazix-skills",
+          "description": "数字生命卡兹克开源的 AI Skills 合集 | agent-cast（多模型协作）、leader、storage-analyzer、aihot、neat-freak、hv-analysis、khazix-writer — Claude Code, Codex & 40+ agents",
+          "license": "MIT",
+          "license_url": "https://github.com/KKKKhazix/khazix-skills/blob/main/LICENSE",
+          "commit": "2026-12-09T21:51:59Z",
+          "commit_url": "https://github.com/KKKKhazix/khazix-skills/commit/d7d6b2b20e6372e9be012d57897b7113d49b4f96",
+          "release": {
+            "tag": "v1.4.3",
+            "date": "2026-12-09T21:43:54Z",
+            "url": "https://github.com/KKKKhazix/khazix-skills/releases/tag/v1.4.3"
+          },
+          "readme_url": "https://github.com/KKKKhazix/khazix-skills/blob/main/README.md",
+          "trending_rank": 5,
+          "stars_today": 175,
+          "is_featured": false
+        },
+        {
+          "name": "MiniMax-AI/minimax-code",
+          "category": "AI 编程工具与开发组件",
+          "summary": "提供交互式终端编程助手、本地运行时、面向自动化任务的命令行入口，以及 TypeScript、Python 开发组件和编辑器接入服务。可连接 MiniMax 账户或按所支持的协议配置自己的模型接口；Bunny 多任务协调功能标为预览。",
+          "what_is": "这是 AI 编程工具及其运行组件，不只是一个模型或提示词。以往开发者要分别搭建终端交互、自动化调用和编辑器接入流程；它把这些使用入口放在同一套项目中，让助手围绕代码任务工作，也允许开发者通过命令行或开发组件将其接入现有流程。使用前仍需配置模型来源。",
+          "audience": "适合写代码、维护项目或搭建开发自动化的人员；终端入口需要基本命令行能力，使用开发组件则需要编程。",
+          "example": "以下是帮助理解的示例，并非亲测：假设你要审查一个项目中的代码改动，先准备项目、可用的模型账户或接口密钥，再按文档配置 MiniMax Code，使用其终端入口或 README 提到的 exec review 自动化入口发起审查。最终得到助手对改动的审阅结果，仍需自行核对。",
+          "platform": "README 提及终端、自动化命令行、Node.js 与 Python 应用及支持 ACP 的编辑器；下载入口标示 macOS、Windows 和命令行版本。",
+          "cost": "仓库使用费用待核实；MiniMax 账户方案或自带模型接口的费用取决于所选服务。",
+          "installation": "README 提供 MCode 下载入口和命令行快速开始入口；所给 README 摘录未包含具体安装命令。Node.js 兼容版本见项目文档，安装前需核对所选入口的要求。",
+          "caution": "需要配置模型账户或接口；Bunny 协调功能标为预览。所给资料不足以确认各平台安装细节及费用。",
+          "scenario": "在终端中借助 AI 助手处理代码任务，或将审查步骤接入自动化流程。",
+          "workflow": {
+            "input": "代码项目与模型接入信息",
+            "action": "发起终端任务或改动审查",
+            "output": "助手的代码处理或审查结果"
+          },
+          "url": "https://github.com/MiniMax-AI/minimax-code",
+          "description": "MiniMax Code: Delivering Intelligence Under Cost and Attention Constraints",
+          "license": "MIT",
+          "license_url": "https://github.com/MiniMax-AI/minimax-code/blob/main/LICENSE",
+          "commit": "2026-12-10T10:05:54Z",
+          "commit_url": "https://github.com/MiniMax-AI/minimax-code/commit/eccd4e06eef3dac11878fecdc33c034ef215b9f3",
+          "release": {
+            "tag": "v0.8.5",
+            "date": "2026-12-07T17:36:05Z",
+            "url": "https://github.com/MiniMax-AI/minimax-code/releases/tag/v0.8.5"
+          },
+          "readme_url": "https://github.com/MiniMax-AI/minimax-code/blob/main/README.md",
+          "trending_rank": 8,
+          "stars_today": 413,
+          "is_featured": false
+        },
+        {
+          "name": "MervinPraison/PraisonAI",
+          "category": "AI 智能体开发框架",
+          "summary": "以 Python 智能体框架为核心，提供团队协作、工作流、记忆和工具调用能力；仓库还列出聊天平台机器人、终端代码助手、MCP 接入和模型训练等组件。可配置云端模型，也可配合本地模型离线运行。",
+          "what_is": "这是以 Python 开发框架为核心的 AI 智能体项目，同时提供若干独立组件，并非注册后即可使用的现成在线助手。原本开发者需要自行连接模型、编写任务流程并接入工具；它提供创建智能体及组织这些能力的基础。若选择本地模型，可以在自己的电脑上运行，但仍需准备模型和运行环境。",
+          "audience": "适合开发内部助手、机器人或自动化流程的 Python 开发者；普通读者可了解其用途，但搭建智能体需要编程或配置服务。",
+          "example": "以下是帮助理解的示例，并非亲测：假设你要做一个回答内部常见问题的本地助手，先准备问题、Python 环境及可在电脑上运行的 Ollama 模型，再参照 README 创建 Agent 并指定本地模型，向它提交问题。最终得到模型生成的回答，内容仍需按业务资料核对。",
+          "platform": "以 Python 环境为主；可连接云端模型，或配合 Ollama 在本机运行。具体操作系统支持范围待核实。",
+          "cost": "仓库使用费用待核实；云端模型可能收费，本地运行无需模型接口密钥，但需自备计算资源。",
+          "installation": "README 给出的基础安装命令为 pip install praisonai；仅使用轻量核心可安装 praisonaiagents。云端使用需配置模型密钥，本地使用需另备 Ollama 和模型。",
+          "caution": "README 中面向受监管团队的 Private AI 标为早期访问，不能将其描述为已全面可用；离线运行须选择并准备本地模型。",
+          "scenario": "开发一个在本机运行、回答指定问题的 Python 智能体。",
+          "workflow": {
+            "input": "任务说明与可用模型",
+            "action": "创建 Agent 并提交问题",
+            "output": "模型生成的回答"
+          },
+          "url": "https://github.com/MervinPraison/PraisonAI",
+          "description": "Private AI agents for highly regulated teams, and for anyone who wants AI on their own computer. Open-source Python agent framework that runs fully offline.",
+          "license": "MIT",
+          "license_url": "https://github.com/MervinPraison/PraisonAI/blob/main/LICENSE",
+          "commit": "2026-12-11T17:44:45Z",
+          "commit_url": "https://github.com/MervinPraison/PraisonAI/commit/b0734b478a31ee7e9ae9d7b748e25438fb9774c9",
+          "release": {
+            "tag": "v4.9.0",
+            "date": "2026-12-10T20:06:49Z",
+            "url": "https://github.com/MervinPraison/PraisonAI/releases/tag/v4.9.0"
+          },
+          "readme_url": "https://github.com/MervinPraison/PraisonAI/blob/main/README.md",
+          "trending_rank": 9,
+          "stars_today": 24,
+          "is_featured": false
+        },
+        {
+          "name": "DietrichGebert/ponytail",
+          "category": "AI 编程助手技能",
+          "summary": "面向 AI 编程助手的技能，主张在修改代码时优先考虑更简洁的实现，并关注有风险逻辑的测试。它改变助手处理开发任务的方式，本身不是代码编辑器或独立开发软件。",
+          "what_is": "这是一项给 AI 编程助手使用的技能，而不是能独立运行、自动完成项目的软件。开发者以往需要反复提醒助手避免不必要的代码，并检查改动是否配有合适测试；它试图把这种审慎、精简的工作取向带入助手的编码过程。最终方案是否正确、测试是否充分，仍须由使用者核查。",
+          "audience": "适合已用 AI 助手编写或审阅代码的开发者；需要有项目和兼容的助手，普通读者不能将其当作独立应用直接使用。",
+          "example": "以下是帮助理解的示例，并非亲测：假设你要修复项目里一处重复的判断逻辑，先准备相关代码和预期行为，在已加载 Ponytail 的 AI 编程助手中描述问题并请其修改。助手可能提出较精简的改动及相关测试；你再检查代码和测试结果，决定是否采用。",
+          "platform": "供兼容的 AI 编程助手使用；所给 README 摘录未列出完整的平台和版本要求，待核实。",
+          "cost": "仓库使用费用待核实；所用 AI 编程助手及模型可能另行收费。",
+          "installation": "所给 README 摘录未包含具体安装步骤；需查阅项目完整安装文档，确认所用助手的兼容性和技能加载方式。",
+          "caution": "README 展示的效果数字来自项目方测试，不能推断每个项目都有相同结果；所给资料不足以确认具体安装命令。",
+          "scenario": "让 AI 助手修改现有代码时兼顾简洁性和必要的测试。",
+          "workflow": {
+            "input": "现有代码与预期行为",
+            "action": "请助手提出并检查改动",
+            "output": "待人工验收的代码与测试"
+          },
+          "url": "https://github.com/DietrichGebert/ponytail",
+          "description": "Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+          "license": "MIT",
+          "license_url": "https://github.com/DietrichGebert/ponytail/blob/main/LICENSE",
+          "commit": "2026-12-11T01:04:04Z",
+          "commit_url": "https://github.com/DietrichGebert/ponytail/commit/14f133a35df6c6e629faaec19135c0aa79d05665",
+          "release": {
+            "tag": "v5.3.3",
+            "date": "2026-10-29T03:11:08Z",
+            "url": "https://github.com/DietrichGebert/ponytail/releases/tag/v5.3.3"
+          },
+          "readme_url": "https://github.com/DietrichGebert/ponytail/blob/main/README.md",
+          "trending_rank": 10,
+          "stars_today": 645,
+          "is_featured": false
+        }
+      ]
+    }
   }
 }
