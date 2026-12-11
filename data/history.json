@@ -13188,7 +13188,7 @@
     "delivery_format_version": 6
   },
   "2026-12-12": {
-    "status": "sending",
+    "status": "sent",
     "projects": [
       {
         "name": "Loecedas/SnapFind",
@@ -13657,6 +13657,8 @@
           "is_featured": false
         }
       ]
-    }
+    },
+    "sent_at": "2026-12-11T17:58:22.255Z",
+    "delivery_format_version": 6
   }
 }
