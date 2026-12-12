@@ -13662,7 +13662,7 @@
     "delivery_format_version": 6
   },
   "2026-12-13": {
-    "status": "sending",
+    "status": "sent",
     "projects": [
       {
         "name": "DevXDojo/MrRSS",
@@ -14098,6 +14098,8 @@
           "is_featured": false
         }
       ]
-    }
+    },
+    "sent_at": "2026-12-12T16:48:25.559Z",
+    "delivery_format_version": 6
   }
 }
