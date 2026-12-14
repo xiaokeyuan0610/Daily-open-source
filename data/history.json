@@ -14101,5 +14101,444 @@
     },
     "sent_at": "2026-12-12T16:48:25.559Z",
     "delivery_format_version": 6
+  },
+  "2026-12-14": {
+    "status": "prepared",
+    "projects": [
+      {
+        "name": "houqp/kiorg",
+        "category": "文件管理",
+        "summary": "Kiorg 是跨平台文件管理器，支持多标签浏览、书签、模糊定位目录，以及预览图片、视频、PDF 和 EPUB 等文件。它以键盘操作为特色，也能撤销或重做文件操作。",
+        "platform": "Windows、macOS、Linux",
+        "cost": "待核实",
+        "installation": "从发布页下载对应平台的预编译程序；无需自行编译，上手需适应键盘快捷键。",
+        "caution": "快捷键借鉴 Vim；不熟悉这类操作的用户可能需要先查看内置帮助。",
+        "scenario": "资料散在多个文件夹？用书签和模糊定位快速切换目录，边浏览边预览文件。",
+        "workflow": {
+          "input": "准备要整理的本地文件",
+          "action": "切换目录并预览文件",
+          "output": "找到需要处理的资料"
+        },
+        "recommendation_reason": "有明确的跨平台预编译版本，文件浏览和预览用途直观，适合先从日常找文件开始尝试。",
+        "is_featured": true,
+        "url": "https://github.com/houqp/kiorg",
+        "description": "A hacker's file manager with VIM inspired keybind",
+        "license": "MIT",
+        "license_url": "https://github.com/houqp/kiorg/blob/main/LICENSE",
+        "commit": "2026-12-14T00:17:52Z",
+        "commit_url": "https://github.com/houqp/kiorg/commit/04e290b24b5bb268328590db24add03d0a20f5ca",
+        "release": {
+          "tag": "v1.7.1",
+          "date": "2026-12-04T09:24:23Z",
+          "url": "https://github.com/houqp/kiorg/releases/tag/v1.7.1"
+        },
+        "readme_url": "https://github.com/houqp/kiorg/blob/main/README.md"
+      },
+      {
+        "name": "linx-systems/clamui",
+        "category": "系统工具",
+        "summary": "ClamUI 为 ClamAV 提供 Linux 桌面图形界面，可查看扫描状态和最近的扫描结果，让不习惯命令行的用户通过界面使用杀毒扫描功能。",
+        "platform": "Linux",
+        "cost": "待核实",
+        "installation": "先安装主机上的 ClamAV，再通过 Flathub、发行版软件包或 AppImage 安装；有前置依赖，难度中等。",
+        "caution": "它依赖主机上的 ClamAV，并非安装界面后就能独立扫描；资料未说明支持 Windows。",
+        "scenario": "想检查 Linux 电脑上的文件？装好 ClamAV 后，用图形界面查看扫描结果。",
+        "workflow": {
+          "input": "准备要检查的文件",
+          "action": "通过界面启动扫描",
+          "output": "查看扫描结果"
+        },
+        "recommendation_reason": "为已有扫描工具补上图形界面，适合希望少用命令行的 Linux 用户。",
+        "is_featured": false,
+        "url": "https://github.com/linx-systems/clamui",
+        "description": "ClamAV Desktop application ( GUI )",
+        "license": "MIT",
+        "license_url": "https://github.com/linx-systems/clamui/blob/master/LICENSE",
+        "commit": "2026-12-14T01:24:46Z",
+        "commit_url": "https://github.com/linx-systems/clamui/commit/a48d67fec6a59f3b262ef409320a2e38d4ee81dc",
+        "release": {
+          "tag": "v0.6.2",
+          "date": "2026-12-05T15:20:08Z",
+          "url": "https://github.com/linx-systems/clamui/releases/tag/v0.6.2"
+        },
+        "readme_url": "https://github.com/linx-systems/clamui/blob/master/README.md"
+      },
+      {
+        "name": "razeencheng/iosbackup",
+        "category": "备份同步",
+        "summary": "iOS Backup 可通过浏览器管理 iPhone、iPad 到自有 Linux 主机或 NAS 的备份。它支持首次 USB 配对与备份、后续 Wi-Fi 备份、定时任务和备份记录查看。",
+        "platform": "Linux 主机或 NAS；通过浏览器管理 iPhone、iPad 备份",
+        "cost": "待核实",
+        "installation": "Linux 或 NAS 可用 Docker Compose 部署；群晖 DSM 7.2+ 可手动安装发布页软件包。需准备数据线和足够存储空间，难度较高。",
+        "caution": "容器要求特权模式，须在可信主机和网络中运行；不要将管理页面直接暴露到公网。首次设置需通过 USB 配对。",
+        "scenario": "担心手机没有近期备份？先用 USB 配对，再设置回家后通过 Wi-Fi 定时备份到 NAS。",
+        "workflow": {
+          "input": "准备手机和 NAS 存储空间",
+          "action": "USB 配对后设置备份",
+          "output": "获得设备备份记录"
+        },
+        "recommendation_reason": "备份目标由用户掌控，手动与定时备份流程都有说明，适合已有 NAS 的家庭。",
+        "is_featured": false,
+        "url": "https://github.com/razeencheng/iosbackup",
+        "description": "A self-hosted iPhone/iPad backup tool for NAS/Linux, with USB/Wi-Fi support, scheduled backups, encryption, and notifications. 丨 自托管的 iPhone/iPad 备份工具，通过 USB 或 Wi-Fi 备份到 NAS/Linux，支持定时备份、加密和通知。",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/razeencheng/iosbackup/blob/main/LICENSE",
+        "commit": "2026-12-14T01:11:52Z",
+        "commit_url": "https://github.com/razeencheng/iosbackup/commit/820ec2885d60d72c27bfc870de537056bc071ac8",
+        "release": {
+          "tag": "v1.5.7",
+          "date": "2026-11-22T04:44:42Z",
+          "url": "https://github.com/razeencheng/iosbackup/releases/tag/v1.5.7"
+        },
+        "readme_url": "https://github.com/razeencheng/iosbackup/blob/main/README.md"
+      },
+      {
+        "name": "qpdf/qpdf",
+        "category": "办公处理",
+        "summary": "qpdf 是处理 PDF 文件结构的命令行工具，可拆分、合并 PDF，并支持加密等转换。它侧重保留文档内容，不负责显示页面或提取文字。",
+        "platform": "Windows、macOS、Linux；具体安装包需按平台核实",
+        "cost": "待核实",
+        "installation": "项目提供发布文件，README 明确提到 macOS 二进制文件；其他平台的具体安装方式待核实。需要使用命令行。",
+        "caution": "不能用它阅读 PDF 或识别、提取文字；处理重要文件时应保留原件。",
+        "scenario": "几份 PDF 要合成一个附件？用命令将它们合并后再发送。",
+        "workflow": {
+          "input": "准备多份 PDF 文件",
+          "action": "运行合并命令",
+          "output": "得到一份合并的 PDF"
+        },
+        "recommendation_reason": "拆分、合并 PDF 是明确的日常需求，功能边界也说明得清楚。",
+        "is_featured": false,
+        "url": "https://github.com/qpdf/qpdf",
+        "description": "qpdf: A content-preserving PDF document transformer",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/qpdf/qpdf/blob/main/LICENSE.txt",
+        "commit": "2026-12-14T00:18:32Z",
+        "commit_url": "https://github.com/qpdf/qpdf/commit/004d625cca66c7686d732b153e8f116c84753b02",
+        "release": {
+          "tag": "v12.4.3",
+          "date": "2026-12-05T13:59:23Z",
+          "url": "https://github.com/qpdf/qpdf/releases/tag/v12.4.3"
+        },
+        "readme_url": "https://github.com/qpdf/qpdf/blob/main/README.md"
+      },
+      {
+        "name": "RAGTUX-COM/Scoria",
+        "category": "笔记写作",
+        "summary": "Scoria 是可直接打开 Obsidian 笔记库的桌面知识库应用，无需导入或转换文件。它支持 Markdown 阅读与编辑、库内搜索、链接查看，并可打开画布文件。",
+        "platform": "Windows、macOS、Linux",
+        "cost": "待核实",
+        "installation": "项目设有发布页；各平台安装包形式及具体步骤待核实。已有笔记库可直接打开，无需迁移。",
+        "caution": "项目自述仍处于早期阶段；在现有笔记库中编辑前，建议先备份文件。",
+        "scenario": "想换个界面查看已有 Obsidian 笔记？直接打开原笔记文件夹，无需复制一份。",
+        "workflow": {
+          "input": "准备已有笔记文件夹",
+          "action": "打开笔记库并搜索",
+          "output": "找到并编辑目标笔记"
+        },
+        "recommendation_reason": "直接使用原有 Markdown 笔记库，降低试用时迁移资料的成本。",
+        "is_featured": false,
+        "url": "https://github.com/RAGTUX-COM/Scoria",
+        "description": "A native knowledge base in Rust and GPUI that opens Obsidian vaults unchanged: same folder, .obsidian config, Markdown, canvas and bases.",
+        "license": "MIT",
+        "license_url": "https://github.com/RAGTUX-COM/Scoria/blob/main/LICENSE",
+        "commit": "2026-12-13T23:09:40Z",
+        "commit_url": "https://github.com/RAGTUX-COM/Scoria/commit/dfb412ea118b1df9bf8483d671e713c88892d0e0",
+        "release": {
+          "tag": "v0.8.1",
+          "date": "2026-12-13T18:24:09Z",
+          "url": "https://github.com/RAGTUX-COM/Scoria/releases/tag/v0.8.1"
+        },
+        "readme_url": "https://github.com/RAGTUX-COM/Scoria/blob/main/README.md"
+      },
+      {
+        "name": "html2rss/html2rss-web",
+        "category": "影音阅读",
+        "summary": "html2rss-web 能把网页内容转换为 RSS 或 JSON Feed。用户在网页界面粘贴新闻、更新日志等列表页地址，即可创建供阅读器订阅的信息源。",
+        "platform": "支持 Docker Compose 的主机；通过浏览器使用",
+        "cost": "待核实",
+        "installation": "按项目提供的 Compose 配置部署，再在浏览器中使用；需具备 Docker 基础，难度中等。",
+        "caution": "快速体验配置使用示例访问令牌，仅供评估；长期使用需设置自己的密钥和令牌，公开访问还需配置 HTTPS。",
+        "scenario": "常看的更新页面没有 RSS？粘贴页面地址，生成可加入阅读器的订阅源。",
+        "workflow": {
+          "input": "准备网站列表页地址",
+          "action": "粘贴地址并创建订阅源",
+          "output": "得到 RSS 或 JSON Feed"
+        },
+        "recommendation_reason": "将反复手动查看网页变成订阅阅读，使用目标具体，网页界面操作也清晰。",
+        "is_featured": false,
+        "url": "https://github.com/html2rss/html2rss-web",
+        "description": "🕸 Turn almost any website into an RSS feed and serve it instantly. Automatic scraping. Start fast with Docker.",
+        "license": "MIT",
+        "license_url": "https://github.com/html2rss/html2rss-web/blob/main/LICENSE",
+        "commit": "2026-12-13T22:51:31Z",
+        "commit_url": "https://github.com/html2rss/html2rss-web/commit/2a6d10f94836a29da90a6b76904f2d13bdfe90e1",
+        "release": {
+          "tag": "v1.20.0",
+          "date": "2026-12-01T13:39:25Z",
+          "url": "https://github.com/html2rss/html2rss-web/releases/tag/v1.20.0"
+        },
+        "readme_url": "https://github.com/html2rss/html2rss-web/blob/main/README.md"
+      },
+      {
+        "name": "fif7y/dimble",
+        "category": "系统工具",
+        "summary": "Dimble 是 macOS 菜单栏管理工具，可将不常用图标移入隐藏区域，并通过悬停、点击或快捷键重新显示；也支持调整图标分组与顺序。",
+        "platform": "macOS 27 或更新版本",
+        "cost": "项目说明免费；可选择赞助",
+        "installation": "从发布页下载应用；具体安装步骤待核实。系统版本要求较高。",
+        "caution": "仅适用于资料注明的 macOS 27 及更新版本，安装前应先确认系统版本。",
+        "scenario": "菜单栏图标挤在一起？把不常用的图标隐藏，需要时再唤出。",
+        "workflow": {
+          "input": "找出不常用的菜单栏图标",
+          "action": "将图标移入隐藏分组",
+          "output": "得到更整洁的菜单栏"
+        },
+        "recommendation_reason": "解决菜单栏拥挤这一具体问题，但系统版本限制使适用人群较窄。",
+        "is_featured": false,
+        "url": "https://github.com/fif7y/dimble",
+        "description": "A calm menu bar for your Mac. Hides the icons you don't need until you do.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/fif7y/dimble/blob/main/LICENSE",
+        "commit": "2026-12-10T12:29:19Z",
+        "commit_url": "https://github.com/fif7y/dimble/commit/e8e35d5e62d0ba46961b3afc3d7f73665343a778",
+        "release": {
+          "tag": "v1.0.0",
+          "date": "2026-12-02T17:57:23Z",
+          "url": "https://github.com/fif7y/dimble/releases/tag/v1.0.0"
+        },
+        "readme_url": "https://github.com/fif7y/dimble/blob/main/README.md"
+      },
+      {
+        "name": "JiangNanGenius/floe-agent",
+        "category": "办公处理",
+        "summary": "Floe Agent 是面向代码、文档和设计工作的 AI 工作台，以 iPad 使用体验为重点，也提供 Android 和 Mac 版本。它允许用户接入自己的模型；README 展示了在 iPad 上生成网页、预览并修改内容的流程。",
+        "platform": "iOS、iPadOS 26+；Android 9+ ARM64；Apple 芯片 Mac，macOS 15+",
+        "cost": "应用及所接模型的费用待核实",
+        "installation": "iPhone、iPad 可查看 App Store 渠道，Android 可下载 APK，Mac 可从发布页下载；各渠道可用性需以对应发布信息为准。",
+        "caution": "部分工作需要自行接入模型；不同平台的功能和限制可能不同，iOS 安装渠道也可能因地区而异。",
+        "scenario": "在 iPad 上准备活动网页？描述需求生成初稿，预览后修改页面内容。",
+        "workflow": {
+          "input": "准备网页需求和文案",
+          "action": "生成页面并修改内容",
+          "output": "得到可预览的网页初稿"
+        },
+        "recommendation_reason": "资料给出了具体的生成、预览和修改流程，但模型费用与平台差异需要先确认。",
+        "is_featured": false,
+        "url": "https://github.com/JiangNanGenius/floe-agent",
+        "description": "Open-source AI Agent for iOS, iPadOS and Android, designed primarily for iPadOS. On-device Linux, 3D/CAD, Notes, Office, Canvas, Python/Node.js, terminal, Git, voice and Skill Hub. BYOK AI; supported local models and native 3D editing on iOS. 开源设备端 AI 工作台，以 iPadOS 体验为核心。",
+        "license": "MPL-2.0",
+        "license_url": "https://github.com/JiangNanGenius/floe-agent/blob/main/LICENSE",
+        "commit": "2026-12-14T01:31:15Z",
+        "commit_url": "https://github.com/JiangNanGenius/floe-agent/commit/d725a4a48b2e6bf530c586d33a95883f2f963d6a",
+        "release": {
+          "tag": "v1.8.101",
+          "date": "2026-12-14T00:09:54Z",
+          "url": "https://github.com/JiangNanGenius/floe-agent/releases/tag/v1.8.101"
+        },
+        "readme_url": "https://github.com/JiangNanGenius/floe-agent/blob/main/README.md"
+      },
+      {
+        "name": "SysAdminDoc/HushFeed",
+        "category": "影音阅读",
+        "summary": "HushFeed 是用于 TikTok 的 Morphe 补丁集合。用户可按需选择补丁，在修改后的应用设置中控制信息流内容、播放行为及部分隐私选项。",
+        "platform": "Android；依赖 Morphe Manager 和指定版本的 TikTok 安装包",
+        "cost": "待核实",
+        "installation": "需取得资料指定版本的 TikTok 安装包，并使用符合版本要求的 Morphe Manager 在手机上打补丁；步骤较多，难度较高。",
+        "caution": "补丁针对特定 TikTok 版本，版本不符可能无法使用；安装修改版应用前应考虑来源、账户安全及平台规则。",
+        "scenario": "刷视频时总被不想看的内容打断？按需启用信息流过滤补丁。",
+        "workflow": {
+          "input": "准备兼容的 TikTok 安装包",
+          "action": "选择并启用过滤补丁",
+          "output": "得到调整后的信息流"
+        },
+        "recommendation_reason": "过滤信息流的用途明确，但依赖特定版本和补丁工具，更适合愿意自行维护的用户。",
+        "is_featured": false,
+        "url": "https://github.com/SysAdminDoc/HushFeed",
+        "description": "Hushfeed Morphe patches for TikTok.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/SysAdminDoc/HushFeed/blob/main/LICENSE",
+        "commit": "2026-12-14T00:58:54Z",
+        "commit_url": "https://github.com/SysAdminDoc/HushFeed/commit/447a103909710ddd933d7c560f0d573ce92c75b9",
+        "release": {
+          "tag": "v0.88.0",
+          "date": "2026-12-13T04:22:40Z",
+          "url": "https://github.com/SysAdminDoc/HushFeed/releases/tag/v0.88.0"
+        },
+        "readme_url": "https://github.com/SysAdminDoc/HushFeed/blob/main/README.md"
+      },
+      {
+        "name": "bubkoo/html-to-image",
+        "category": "截图识别",
+        "summary": "html-to-image 是供网页开发者使用的 JavaScript 库，可将指定网页 DOM 元素转换为 PNG、JPEG 或 SVG 等格式。适合在已有网页应用中加入局部内容导出图片的能力，并非独立截图软件。",
+        "platform": "浏览器及 Node.js 开发环境；具体浏览器兼容范围待核实",
+        "cost": "待核实",
+        "installation": "通过 npm 安装并在网页项目中调用；需要编写代码，普通用户无法直接安装后使用。",
+        "caution": "它处理指定 DOM 元素，不是任意桌面窗口截图工具；网页资源和样式的转换效果需在目标页面核实。",
+        "scenario": "网页里的收据要导出成图片？在网页项目中调用它转换收据区域。",
+        "workflow": {
+          "input": "准备网页中的收据元素",
+          "action": "调用接口转换为 PNG",
+          "output": "得到收据图片数据"
+        },
+        "recommendation_reason": "能解决网页局部内容导图的问题，但属于开发库，适用面比桌面工具窄。",
+        "is_featured": false,
+        "url": "https://github.com/bubkoo/html-to-image",
+        "description": "✂️ Generates an image from a DOM node using HTML5 canvas and SVG.",
+        "license": "MIT",
+        "license_url": "https://github.com/bubkoo/html-to-image/blob/master/LICENSE",
+        "commit": "2026-12-14T01:05:26Z",
+        "commit_url": "https://github.com/bubkoo/html-to-image/commit/a537c01828383c2b82c073567a3375e3497334db",
+        "release": {
+          "tag": "v1.11.13",
+          "date": "2025-02-14T01:43:50Z",
+          "url": "https://github.com/bubkoo/html-to-image/releases/tag/v1.11.13"
+        },
+        "readme_url": "https://github.com/bubkoo/html-to-image/blob/master/README.md"
+      }
+    ],
+    "editorial_version": 2,
+    "generated_at": "2026-12-14T01:32:54.611Z",
+    "architecture": {
+      "version": 2,
+      "collected_at": "2026-12-14T01:32:54.611Z",
+      "status": "unavailable",
+      "projects": []
+    },
+    "trending": {
+      "version": 2,
+      "source": "https://github.com/trending?since=daily",
+      "collected_at": "2026-12-14T01:32:58.292Z",
+      "status": "ok",
+      "projects": [
+        {
+          "name": "KeygraphHQ/shannon",
+          "category": "网站与接口安全测试",
+          "summary": "Shannon 是在本地命令行运行的 AI 安全测试工具。它阅读网站或接口的源代码，寻找可能的攻击路径，再对运行中的目标尝试实际利用；最终报告只收录有可运行验证过程的漏洞。它面向生产上线前的安全检查，但不能替代人工渗透测试。",
+          "what_is": "这是一个需要自行运行的安全测试软件，不是打开网页就能使用的扫描服务。以往团队要由安全人员阅读代码、寻找薄弱环节，再对运行中的网站逐项验证；Shannon 帮助完成代码分析、攻击路径探索和实际验证，并把验证成功的问题写进报告。由于它会执行真实攻击操作，使用范围必须事先确认。",
+          "audience": "适合获授权测试自家网站或接口的安全人员、开发团队；需懂目标系统及命令行，普通读者不能直接拿它测试他人网站。",
+          "example": "以下仅是帮助理解的示例，并非亲测：假设你的团队要检查即将上线的网站，先准备网站源代码、可运行的测试环境和测试授权；在本地启动 Shannon，让它分析代码并针对测试环境验证可能的漏洞；最后阅读有实际验证过程支持的报告，再由团队判断和修复问题。",
+          "platform": "本地命令行；具体操作系统支持范围待核实。",
+          "cost": "仓库提供可自行运行的版本；运行费用、所用 AI 服务的计费方式待核实，不能据此认定使用过程免费。",
+          "installation": "README 给出的启动命令是 `npx @keygraph/shannon@latest`，随后由交互式启动器引导设置和首次测试；详细环境要求及凭据配置待核实。",
+          "caution": "它会对运行中的应用及接口执行真实利用尝试，只能在明确授权和限定范围内使用，宜先选测试环境。报告仅收录成功验证的漏洞，不代表未报告处一定安全。",
+          "scenario": "上线前，在授权的测试环境中验证网站和接口的安全问题。",
+          "workflow": {
+            "input": "网站源代码、运行目标和授权",
+            "action": "分析代码并验证攻击路径",
+            "output": "有实际验证过程的漏洞报告"
+          },
+          "url": "https://github.com/KeygraphHQ/shannon",
+          "description": "Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they reach production.",
+          "license": "AGPL-3.0",
+          "license_url": "https://github.com/KeygraphHQ/shannon/blob/main/LICENSE",
+          "commit": "2026-12-02T08:47:22Z",
+          "commit_url": "https://github.com/KeygraphHQ/shannon/commit/ccd96a286f635c6d1d7ccab1e353f7146ed81fc0",
+          "release": {
+            "tag": "v3.7.0",
+            "date": "2026-12-02T09:11:26Z",
+            "url": "https://github.com/KeygraphHQ/shannon/releases/tag/v3.7.0"
+          },
+          "readme_url": "https://github.com/KeygraphHQ/shannon/blob/main/README.md",
+          "trending_rank": 6,
+          "stars_today": 83,
+          "is_featured": false
+        },
+        {
+          "name": "AlexsJones/llmfit",
+          "category": "本地 AI 模型选型",
+          "summary": "llmfit 检测电脑的处理器、内存、显卡和显存，结合模型大小、压缩格式等信息，推荐适合当前硬件运行的开源大语言模型。它提供终端界面、网页仪表盘和供程序调用的接口；也支持查看多显卡配置，并为集群中的模型部署提供规划。",
+          "what_is": "这是帮助选择本地大语言模型的工具，不是聊天模型本身。过去想在自己的电脑上运行模型，通常得逐个查看模型所需内存、显卡条件，再尝试部署；llmfit 自动读取硬件信息，估算不同模型能否装入内存及其运行表现，帮助用户缩小选择范围。估算结果用于选型，不能代替在目标设备上的实际测试。",
+          "audience": "适合准备在个人电脑或集群运行模型的开发者、运维人员；基本选型可用界面查看，集群规划和接口集成需要技术经验。",
+          "example": "以下仅是帮助理解的示例，并非亲测：假设你想在自己的笔记本上运行开源语言模型，先准备一台可供检测的电脑；打开 llmfit 的终端界面，查看它识别出的内存与显卡，并按适配情况筛选模型；最后得到可进一步下载和试跑的候选名单，而不是已经部署好的聊天助手。",
+          "platform": "macOS（Apple Silicon、Intel）、Linux（x86_64、ARM64）、Windows（x86_64）。",
+          "cost": "工具及其所列模型、运行服务的具体费用需分别确认；候选资料未说明部署和集群资源的费用。",
+          "installation": "README 摘录说明可使用终端界面、命令行和网页仪表盘，但未给出完整安装步骤；安装命令及各平台依赖待核实。",
+          "caution": "模型速度和内存占用属于估算，实际表现仍需在目标硬件上测试。集群模式涉及 Kubernetes、Ray 或配置文件，并非普通用户即开即用。",
+          "scenario": "运行本地模型前，按电脑硬件筛选值得尝试的模型。",
+          "workflow": {
+            "input": "待检测的电脑及选型需求",
+            "action": "检测硬件并筛选模型",
+            "output": "适配情况和候选模型"
+          },
+          "url": "https://github.com/AlexsJones/llmfit",
+          "description": "Hundreds of models & providers. One command to find what runs on your hardware.",
+          "license": "MIT",
+          "license_url": "https://github.com/AlexsJones/llmfit/blob/main/LICENSE",
+          "commit": "2026-12-13T13:11:17Z",
+          "commit_url": "https://github.com/AlexsJones/llmfit/commit/bfb9fc49940a4a86ae4a548e89a707dfaf1514fd",
+          "release": {
+            "tag": "v1.1.24",
+            "date": "2026-12-13T13:11:33Z",
+            "url": "https://github.com/AlexsJones/llmfit/releases/tag/v1.1.24"
+          },
+          "readme_url": "https://github.com/AlexsJones/llmfit/blob/main/README.md",
+          "trending_rank": 7,
+          "stars_today": 202,
+          "is_featured": false
+        },
+        {
+          "name": "shiyu-coder/Kronos",
+          "category": "金融 K 线预测研究",
+          "summary": "Kronos 是针对金融市场 K 线序列训练的模型系列。它先把开盘价、最高价、最低价、收盘价和成交量等连续数据转换成模型可处理的离散表示，再用于金融时间序列任务。仓库提供不同规模的预训练模型、预测用的程序接口和微调脚本；另有展示预测结果的网页演示。",
+          "what_is": "这是一组面向金融 K 线数据的模型及配套代码，不是自动交易软件。研究人员原本需要自行设计数据表示方法、训练模型，再编写预测流程；Kronos 提供已训练的模型、处理 K 线数据的配套组件和预测接口，帮助开展预测或后续研究。K 线是用价格和成交量描述一段交易情况的数据；模型输出不等于可靠的交易建议。",
+          "audience": "适合量化研究人员、金融数据开发者；本地使用需会 Python 并准备 K 线数据。普通读者可查看网页演示，但不能直接当作交易工具。",
+          "example": "以下仅是帮助理解的示例，并非亲测：假设你要研究某个交易品种的后续走势，先准备包含开高低收价格及成交量的历史 K 线数据，并选择仓库提供的模型及对应组件；按项目的预测流程调用 `KronosPredictor`；最后得到供分析的预测结果，再结合其他信息评估，而不据此直接下单。",
+          "platform": "本地运行要求 Python 3.10 及以上；具体操作系统和硬件要求待核实。另有网页演示。",
+          "cost": "仓库提供部分预训练模型；数据获取、计算资源及其他使用费用待核实。",
+          "installation": "先安装 Python 3.10 及以上，在项目目录执行 `pip install -r requirements.txt`；还需选取可用的模型及对应数据处理组件。完整预测配置以项目文档为准。",
+          "caution": "金融预测有不确定性，不能将演示或模型输出视为投资建议。README 所列模型并非全部提供下载，选型时需核对模型及对应组件是否可用。",
+          "scenario": "用历史 K 线数据开展价格走势预测研究。",
+          "workflow": {
+            "input": "历史 K 线及对应模型",
+            "action": "调用预测接口处理数据",
+            "output": "供研究评估的预测结果"
+          },
+          "url": "https://github.com/shiyu-coder/Kronos",
+          "description": "Kronos: A Foundation Model for the Language of Financial Markets",
+          "license": "MIT",
+          "license_url": "https://github.com/shiyu-coder/Kronos/blob/master/LICENSE",
+          "commit": "2026-04-13T12:38:49Z",
+          "commit_url": "https://github.com/shiyu-coder/Kronos/commit/67b630e67f6a18c9e9be918d9b4337c960db1e9a",
+          "release": null,
+          "readme_url": "https://github.com/shiyu-coder/Kronos/blob/master/README.md",
+          "trending_rank": 9,
+          "stars_today": 67,
+          "is_featured": false
+        },
+        {
+          "name": "abhinavxd/libredesk",
+          "category": "自建客户支持系统",
+          "summary": "LibreDesk 是可自行部署的客户支持软件，将邮件、网站实时聊天和 WhatsApp 会话集中到共享收件箱。团队可以分配、标记和搜索对话，建立帮助中心，设置自动处理规则、回复目标并查看服务数据；还提供基于知识库的 AI 问答及客服回复辅助功能。",
+          "what_is": "这是一套需要自行部署的客服系统，不是无需配置就能使用的在线客服账号。过去团队可能分别查看邮箱、网站聊天和 WhatsApp，再手工转交问题、整理常见回答；LibreDesk 将这些会话放进共享收件箱，提供分配、自动处理、知识库和服务统计等功能。它以单个程序文件分发，但部署时仍需按文档配置相关服务和渠道。",
+          "audience": "适合需要统一处理客户咨询的客服团队和网站运营者；试用演示不需编程，自建服务则需部署与渠道配置能力。",
+          "example": "以下仅是帮助理解的示例，并非亲测：假设一家网站要统一处理客户咨询，先准备可部署的服务环境、客服账号和需要接入的邮件或网站聊天渠道；部署 LibreDesk 后配置共享收件箱、团队分配规则及帮助中心内容；最终客服可以在同一处查看和回复接入渠道的会话。",
+          "platform": "可自行部署；README 提供 Railway、Docker 和程序文件安装方式，具体服务器操作系统要求待核实。",
+          "cost": "自行部署所需主机、数据库、Redis、渠道及第三方服务可能产生费用；项目资料未给出完整费用清单。",
+          "installation": "可通过 Railway 模板部署，或按 README 使用 Docker Compose 并编辑 `config.toml`；程序文件方式需配置 PostgreSQL、运行 `./libredesk --install`、设置系统用户密码后启动。默认访问地址为 `http://localhost:9000`。",
+          "caution": "“单个程序文件”不等于无需配套服务：Docker 部署涉及 PostgreSQL 和 Redis，程序文件方式需配置数据库。WhatsApp 接入使用 Meta Cloud API，启用前应核对渠道条件与费用。",
+          "scenario": "把邮件和网站聊天集中给客服团队处理，并按规则分配咨询。",
+          "workflow": {
+            "input": "客服团队、接入渠道和处理规则",
+            "action": "集中查看、分配并回复会话",
+            "output": "已处理会话及服务统计"
+          },
+          "url": "https://github.com/abhinavxd/libredesk",
+          "description": "Open-source, self-hosted customer support desk in a single binary. A lightweight alternative to Intercom, Zendesk, Chatwoot.",
+          "license": "AGPL-3.0",
+          "license_url": "https://github.com/abhinavxd/libredesk/blob/main/LICENSE",
+          "commit": "2026-12-13T19:16:15Z",
+          "commit_url": "https://github.com/abhinavxd/libredesk/commit/554b77bd6125e83a8262c7ad49a5ab506b0b7b3a",
+          "release": {
+            "tag": "v2.10.0",
+            "date": "2026-12-02T18:11:08Z",
+            "url": "https://github.com/abhinavxd/libredesk/releases/tag/v2.10.0"
+          },
+          "readme_url": "https://github.com/abhinavxd/libredesk/blob/main/README.md",
+          "trending_rank": 12,
+          "stars_today": 134,
+          "is_featured": false
+        }
+      ]
+    }
   }
 }
