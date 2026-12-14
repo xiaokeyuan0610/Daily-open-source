@@ -14544,7 +14544,7 @@
     "delivery_format_version": 6
   },
   "2026-12-15": {
-    "status": "sending",
+    "status": "sent",
     "projects": [
       {
         "name": "westpoint-io/mimik",
@@ -14947,6 +14947,8 @@
           "is_featured": false
         }
       ]
-    }
+    },
+    "sent_at": "2026-12-14T17:11:37.313Z",
+    "delivery_format_version": 6
   }
 }
