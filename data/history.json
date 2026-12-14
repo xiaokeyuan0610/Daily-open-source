@@ -14542,5 +14542,411 @@
     },
     "sent_at": "2026-12-14T01:33:41.168Z",
     "delivery_format_version": 6
+  },
+  "2026-12-15": {
+    "status": "prepared",
+    "projects": [
+      {
+        "name": "westpoint-io/mimik",
+        "category": "截图识别",
+        "summary": "Mimik 可在浏览器或桌面录制操作过程，把点击等操作整理成带标注截图的分步指南；录制后可编辑和导出。浏览器扩展适合网页操作，桌面版可录制其他应用。",
+        "platform": "Windows、Linux；浏览器扩展支持 Chrome、Firefox、Edge",
+        "cost": "基础功能是否收费待核实；可选 AI 功能的费用待核实",
+        "installation": "Windows 可下载桌面版 .exe，浏览器版可从对应扩展商店安装；难度较低",
+        "caution": "录制可能包含账号或私人信息，分享前应检查截图；智能模糊和网页引导仅限扩展版。",
+        "scenario": "同事总问报表怎么导出？录一遍操作，整理成带截图的步骤指南。",
+        "workflow": {
+          "input": "准备要演示的操作流程",
+          "action": "录制点击并编辑步骤",
+          "output": "得到带截图的操作指南"
+        },
+        "recommendation_reason": "Windows 有直接下载的桌面版，也有浏览器扩展；用途明确，适合先拿一项日常操作试用。",
+        "is_featured": true,
+        "url": "https://github.com/westpoint-io/mimik",
+        "description": "🎬 A browser extension and desktop app that turns your clicks into step-by-step guides with annotated screenshots 📖",
+        "license": "MIT",
+        "license_url": "https://github.com/westpoint-io/mimik/blob/dev/LICENSE",
+        "commit": "2026-12-14T17:00:34Z",
+        "commit_url": "https://github.com/westpoint-io/mimik/commit/651cb7261ecb938313321ab36fc43c6937395042",
+        "release": {
+          "tag": "desktop-v1.3.0",
+          "date": "2026-12-09T18:25:08Z",
+          "url": "https://github.com/westpoint-io/mimik/releases/tag/desktop-v1.3.0"
+        },
+        "readme_url": "https://github.com/westpoint-io/mimik/blob/dev/README.md"
+      },
+      {
+        "name": "nimbra-mail/desktop",
+        "category": "办公处理",
+        "summary": "Nimbra 是桌面邮件客户端，支持 Gmail、Microsoft 邮箱、IMAP 和 JMAP，可将多个账户的邮件集中查看和搜索，并提供回复、稍后处理等操作。",
+        "platform": "Windows 10/11、macOS 12+、Linux（Ubuntu 24.04+）",
+        "cost": "软件及邮件服务的费用待核实",
+        "installation": "仓库提供发布版本链接；具体安装包形式和步骤待核实",
+        "caution": "需要连接自己的邮箱账户；启用助手集成时，应确认授权账户和可访问的邮件范围。",
+        "scenario": "工作和私人邮件分散在不同邮箱？集中查看并搜索各账户的邮件。",
+        "workflow": {
+          "input": "准备已有邮箱账户",
+          "action": "添加账户并搜索邮件",
+          "output": "找到需要处理的邮件"
+        },
+        "recommendation_reason": "覆盖常见邮箱类型和 Windows，能解决多账户邮件分散的问题。",
+        "is_featured": false,
+        "url": "https://github.com/nimbra-mail/desktop",
+        "description": "Blazing fast mail. No bloat. A native email client written in Rust.",
+        "license": "MIT",
+        "license_url": "https://github.com/nimbra-mail/desktop/blob/main/LICENSE",
+        "commit": "2026-12-14T16:58:17Z",
+        "commit_url": "https://github.com/nimbra-mail/desktop/commit/b8224170a9a2422c7b4cb981726ffba4ce3cfa88",
+        "release": {
+          "tag": "v0.1.62",
+          "date": "2026-12-13T22:57:34Z",
+          "url": "https://github.com/nimbra-mail/desktop/releases/tag/v0.1.62"
+        },
+        "readme_url": "https://github.com/nimbra-mail/desktop/blob/main/README.md"
+      },
+      {
+        "name": "liliu-z/stashbase",
+        "category": "笔记写作",
+        "summary": "StashBase 是以本地文件夹为基础的桌面工作区，可保存写作说明、模板和过往资料，供重复写作时复用；也能浏览、编辑文件，并逐项审核 AI 对 Markdown 文档的修改。",
+        "platform": "Windows 10+ x64、macOS 12+；Linux 部分发行版由社区支持",
+        "cost": "本地文档浏览、编辑和关键词搜索无需账户；内置代理有免费月度额度及付费档，其他模型服务可能另计费",
+        "installation": "Windows 可从发布页下载 x64 .exe；安装难度较低，使用代理需额外配置",
+        "caution": "使用 AI 代理时，提示词和相关上下文会发送至模型服务；安装包默认共享使用统计和错误诊断。",
+        "scenario": "每周都要写客户进展？保存常用模板和旧稿，起草后逐项审核修改。",
+        "workflow": {
+          "input": "准备模板和过往进展",
+          "action": "引用资料起草并审核修改",
+          "output": "得到可确认的进展稿"
+        },
+        "recommendation_reason": "本地文件可直接查看和编辑，适合经常复用资料写同类文稿的人。",
+        "is_featured": false,
+        "url": "https://github.com/liliu-z/stashbase",
+        "description": "Open-source local AI workspace for recurring work. Keep your instructions, templates, and past work in local files, ready for Claude Code, Codex, and Antigravity.",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/liliu-z/stashbase/blob/main/LICENSE",
+        "commit": "2026-12-14T17:09:29Z",
+        "commit_url": "https://github.com/liliu-z/stashbase/commit/18e8aac8c281b4ce6bb9547f5144de68ad4011fd",
+        "release": {
+          "tag": "v2.21.2",
+          "date": "2026-12-11T10:41:45Z",
+          "url": "https://github.com/liliu-z/stashbase/releases/tag/v2.21.2"
+        },
+        "readme_url": "https://github.com/liliu-z/stashbase/blob/main/README.md"
+      },
+      {
+        "name": "silverbulletmd/silverbullet",
+        "category": "笔记写作",
+        "summary": "SilverBullet 是基于 Markdown 文件夹的知识库，可从个人笔记扩展到团队文档，并支持多人编辑；需要运行服务端，再通过浏览器使用。",
+        "platform": "浏览器客户端；服务端具体支持平台待核实",
+        "cost": "软件使用费用待核实；自行运行服务可能产生设备或托管费用",
+        "installation": "文档提供独立服务端程序及 Docker 构建示例；需要部署服务，难度中等",
+        "caution": "不是即装即用的普通桌面笔记应用；多人使用前应配置访问权限，并自行备份 Markdown 文件。",
+        "scenario": "笔记散落在多个文档里？用一个 Markdown 文件夹整理成可持续维护的知识库。",
+        "workflow": {
+          "input": "准备笔记和文档",
+          "action": "在知识库中编写整理",
+          "output": "得到集中存放的笔记"
+        },
+        "recommendation_reason": "笔记以 Markdown 文件保存，适合希望自己管理资料、又需要浏览器编辑的人。",
+        "is_featured": false,
+        "url": "https://github.com/silverbulletmd/silverbullet",
+        "description": "The malleable knowledge base for you and your team. Powered by Markdown and Lua.",
+        "license": "MIT",
+        "license_url": "https://github.com/silverbulletmd/silverbullet/blob/main/LICENSE.md",
+        "commit": "2026-12-14T16:07:18Z",
+        "commit_url": "https://github.com/silverbulletmd/silverbullet/commit/1faeabbd9fc472d2493dbc15af3443e64382787a",
+        "release": {
+          "tag": "3.0.1",
+          "date": "2026-11-26T11:02:19Z",
+          "url": "https://github.com/silverbulletmd/silverbullet/releases/tag/3.0.1"
+        },
+        "readme_url": "https://github.com/silverbulletmd/silverbullet/blob/main/README.md"
+      },
+      {
+        "name": "Torrunt/vimage",
+        "category": "影音阅读",
+        "summary": "vimage 是 Windows 图片查看器，可浏览文件夹中的图片，缩放、旋转、翻转和裁切显示区域，也支持暂停及逐帧查看部分动图格式。",
+        "platform": "Windows",
+        "cost": "费用待核实",
+        "installation": "仓库有发布版本；具体安装包形式和安装步骤待核实",
+        "caution": "裁切是查看时的显示操作，资料未确认会修改原图；格式支持依赖其图片加载组件。",
+        "scenario": "要逐张检查一组照片？用方向键浏览，并放大查看细节。",
+        "workflow": {
+          "input": "准备一文件夹图片",
+          "action": "逐张浏览并缩放查看",
+          "output": "找出需要使用的图片"
+        },
+        "recommendation_reason": "功能集中在看图，适合需要快速翻阅本地图片的 Windows 用户。",
+        "is_featured": false,
+        "url": "https://github.com/Torrunt/vimage",
+        "description": "A simplistic image viewer for Windows, inspired by vjpeg.",
+        "license": "MIT",
+        "license_url": "https://github.com/Torrunt/vimage/blob/master/LICENSE",
+        "commit": "2026-12-14T13:39:19Z",
+        "commit_url": "https://github.com/Torrunt/vimage/commit/592fbcc2408264a761a28790485df41d9dcb112c",
+        "release": {
+          "tag": "v21",
+          "date": "2026-01-20T11:56:04Z",
+          "url": "https://github.com/Torrunt/vimage/releases/tag/v21"
+        },
+        "readme_url": "https://github.com/Torrunt/vimage/blob/master/README.md"
+      },
+      {
+        "name": "van-geaux/lagrange-reader",
+        "category": "影音阅读",
+        "summary": "Lagrange Reader 是面向自建书库的 Android 阅读客户端，可连接 BookOrbit、Komga、Kavita 或 Grimmory，浏览并下载书籍供离线阅读；资料还列出漫画、PDF 和部分有声书支持。",
+        "platform": "Android 8.0 及以上",
+        "cost": "软件费用待核实；所连接书库的费用取决于服务提供方",
+        "installation": "从项目发布页安装 Android 版本，再填写已有书库的服务器地址和账户；难度中等",
+        "caution": "必须已有受支持的书库服务器及账户；它不是独立提供书籍的阅读器。外网连接宜使用 HTTPS。",
+        "scenario": "通勤时网络不稳定？提前从自己的书库下载书籍，路上离线阅读。",
+        "workflow": {
+          "input": "准备书库账户和书籍",
+          "action": "下载书籍并离线阅读",
+          "output": "获得可离线阅读的书"
+        },
+        "recommendation_reason": "对已有自建书库的用户，离线下载解决了出门后无法稳定连接的问题。",
+        "is_featured": false,
+        "url": "https://github.com/van-geaux/lagrange-reader",
+        "description": "Offline-first Android reader for self-hosted book servers. EPUB, PDF, comics, audiobooks, offline downloads, and reading progress sync.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/van-geaux/lagrange-reader/blob/main/LICENSE",
+        "commit": "2026-12-14T16:29:24Z",
+        "commit_url": "https://github.com/van-geaux/lagrange-reader/commit/8b4d8eaa28690bc9a8185e69afb33fb799246cb9",
+        "release": {
+          "tag": "v2.2.0",
+          "date": "2026-11-26T04:38:14Z",
+          "url": "https://github.com/van-geaux/lagrange-reader/releases/tag/v2.2.0"
+        },
+        "readme_url": "https://github.com/van-geaux/lagrange-reader/blob/main/README.md"
+      },
+      {
+        "name": "XayahSuSuSu/Android-DataBackup",
+        "category": "备份同步",
+        "summary": "DataBackup 是 Android 数据备份应用，提供应用数据备份及云端相关能力，项目列有发布页 APK 和应用商店下载入口。",
+        "platform": "Android 7.0 及以上",
+        "cost": "项目称应用免费；云端相关服务是否收费待核实",
+        "installation": "可从 F-Droid、IzzyOnDroid 或项目发布页安装；需已有 Root 权限，使用门槛较高",
+        "caution": "备份功能需要 Root。重要数据应核对备份文件及恢复步骤，不宜仅凭项目对完整性的宣传作保证。",
+        "scenario": "准备更换已 Root 的安卓手机？先备份应用数据，减少迁移时遗漏。",
+        "workflow": {
+          "input": "准备已 Root 手机和应用数据",
+          "action": "选择数据执行备份",
+          "output": "得到应用数据备份"
+        },
+        "recommendation_reason": "安装渠道和 Root 前提写得明确，适合已经具备条件的安卓用户。",
+        "is_featured": false,
+        "url": "https://github.com/XayahSuSuSu/Android-DataBackup",
+        "description": "DataBackup for Android 7.0+",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/XayahSuSuSu/Android-DataBackup/blob/main/LICENSE",
+        "commit": "2026-12-14T14:52:07Z",
+        "commit_url": "https://github.com/XayahSuSuSu/Android-DataBackup/commit/edcbf4b1d68fbad5ace623363eeb08488535cb7d",
+        "release": {
+          "tag": "2.0.12",
+          "date": "2025-09-20T09:36:11Z",
+          "url": "https://github.com/XayahSuSuSu/Android-DataBackup/releases/tag/2.0.12"
+        },
+        "readme_url": "https://github.com/XayahSuSuSu/Android-DataBackup/blob/main/README.md"
+      },
+      {
+        "name": "gitmichaelqiu/DesktopRenamer",
+        "category": "系统工具",
+        "summary": "DesktopRenamer 是 macOS 菜单栏工具，可为不同桌面空间设置自定义名称，并显示当前桌面的名称，帮助区分工作区。",
+        "platform": "macOS 13.0 及以上",
+        "cost": "费用待核实",
+        "installation": "从发布页下载后拖入“应用程序”文件夹，或通过 Homebrew 安装；难度较低",
+        "caution": "发布版本可能触发 macOS 未验证开发者提示；应确认下载来源后再决定是否放行。",
+        "scenario": "几个虚拟桌面总分不清？给它们命名，切换时看菜单栏确认位置。",
+        "workflow": {
+          "input": "准备多个桌面空间",
+          "action": "为桌面设置不同名称",
+          "output": "更易辨认当前桌面"
+        },
+        "recommendation_reason": "解决多桌面难辨认的小问题，安装和主要用途都比较清楚。",
+        "is_featured": false,
+        "url": "https://github.com/gitmichaelqiu/DesktopRenamer",
+        "description": "Rename macOS desktops/spaces.",
+        "license": "MIT",
+        "license_url": "https://github.com/gitmichaelqiu/DesktopRenamer/blob/main/LICENSE",
+        "commit": "2026-12-14T15:13:54Z",
+        "commit_url": "https://github.com/gitmichaelqiu/DesktopRenamer/commit/5a41963fb09d09d3f3e8acf2bf0b11b2c8c7bf63",
+        "release": {
+          "tag": "v1.17.3",
+          "date": "2026-12-14T15:13:28Z",
+          "url": "https://github.com/gitmichaelqiu/DesktopRenamer/releases/tag/v1.17.3"
+        },
+        "readme_url": "https://github.com/gitmichaelqiu/DesktopRenamer/blob/main/README.md"
+      },
+      {
+        "name": "pantafive/fader",
+        "category": "系统工具",
+        "summary": "Fader 是 macOS 菜单栏音量工具，可切换音频输出设备、连接已配对的蓝牙耳机，并分别调节应用音量；也支持为应用指定输出设备。",
+        "platform": "Apple 芯片 Mac，macOS 15 及以上",
+        "cost": "项目说明软件免费",
+        "installation": "可下载 DMG，或通过 Homebrew 安装；难度较低",
+        "caution": "逐应用调节音量需授予系统音频录制权限；不支持 Intel Mac 或较早版本 macOS。",
+        "scenario": "开会时音乐盖过人声？单独降低音乐应用音量，再切换到耳机输出。",
+        "workflow": {
+          "input": "准备正在播放声音的应用",
+          "action": "调节应用音量并切换输出",
+          "output": "得到合适的收听音量"
+        },
+        "recommendation_reason": "能分别处理应用音量和输出设备，适合经常在扬声器与耳机间切换的人。",
+        "is_featured": false,
+        "url": "https://github.com/pantafive/fader",
+        "description": "Menu bar volume mixer for macOS: per-app volume, one-click audio output switching, Bluetooth headphone control. Free, native, no telemetry.",
+        "license": "MIT",
+        "license_url": "https://github.com/pantafive/fader/blob/main/LICENSE",
+        "commit": "2026-12-14T14:04:21Z",
+        "commit_url": "https://github.com/pantafive/fader/commit/cf7388d580c5fe0df9721ca042e213bf51f44a29",
+        "release": {
+          "tag": "v0.24.0",
+          "date": "2026-12-14T14:28:38Z",
+          "url": "https://github.com/pantafive/fader/releases/tag/v0.24.0"
+        },
+        "readme_url": "https://github.com/pantafive/fader/blob/main/README.md"
+      },
+      {
+        "name": "podman-desktop/podman-desktop",
+        "category": "开发辅助",
+        "summary": "Podman Desktop 是管理容器和 Kubernetes 的桌面图形工具，可查看和操作容器、镜像、Pod 与卷，也能在本地安装和配置 Podman。",
+        "platform": "桌面端；具体支持的操作系统版本待核实",
+        "cost": "项目说明软件免费且开源；相关云端或外部服务费用待核实",
+        "installation": "从项目提供的下载页面获取桌面程序；容器环境仍需配置，难度中等",
+        "caution": "主要面向需要运行容器的开发者；连接远程环境或镜像仓库时，需自行管理凭据和访问权限。",
+        "scenario": "本地测试服务的容器状态看不清？在图形界面查看并管理容器。",
+        "workflow": {
+          "input": "准备要测试的容器镜像",
+          "action": "运行容器并查看状态",
+          "output": "得到可检查的测试环境"
+        },
+        "recommendation_reason": "图形界面覆盖常见容器操作，适合希望少用命令行管理本地测试环境的人。",
+        "is_featured": false,
+        "url": "https://github.com/podman-desktop/podman-desktop",
+        "description": "Podman Desktop is the best free and open source tool to work with Containers and Kubernetes for developers. Get an intuitive and user-friendly interface to effortlessly build, manage, and deploy containers and Kubernetes — all from your desktop.",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/podman-desktop/podman-desktop/blob/main/LICENSE",
+        "commit": "2026-12-14T16:58:09Z",
+        "commit_url": "https://github.com/podman-desktop/podman-desktop/commit/3ee75e21a4d7f12a0607e5c31af2def428aa1c2b",
+        "release": {
+          "tag": "v1.31.0",
+          "date": "2026-11-18T23:51:18Z",
+          "url": "https://github.com/podman-desktop/podman-desktop/releases/tag/v1.31.0"
+        },
+        "readme_url": "https://github.com/podman-desktop/podman-desktop/blob/main/README.md"
+      }
+    ],
+    "editorial_version": 2,
+    "generated_at": "2026-12-14T17:10:48.983Z",
+    "architecture": {
+      "version": 2,
+      "collected_at": "2026-12-14T17:10:48.983Z",
+      "status": "unavailable",
+      "projects": []
+    },
+    "trending": {
+      "version": 2,
+      "source": "https://github.com/trending?since=daily",
+      "collected_at": "2026-12-14T17:10:56.585Z",
+      "status": "ok",
+      "projects": [
+        {
+          "name": "heygen-com/hyperframes",
+          "category": "视频创作与编辑",
+          "summary": "HyperFrames 可根据文字描述或用户提供的素材创建、修改视频，并生成仍可继续编辑的项目。它提供浏览器中的 Studio，也提供面向开发者和 AI 编程助手的框架：用 HTML、CSS、JavaScript 和媒体素材制作画面，再渲染为 MP4。",
+          "what_is": "这是兼有浏览器编辑界面和开发框架的 AI 视频工具。以往要分别准备画面、安排镜头和字幕，再用视频软件反复修改；它允许用户描述目标或导入自己的片段，生成可继续调整的项目，也能让开发者用网页代码制作画面并渲染成 MP4。浏览器 Studio 可不写代码使用，框架则需要编程。",
+          "audience": "视频创作者可用浏览器 Studio，无需编程；需要定制视频制作流程的开发者可使用框架。",
+          "example": "以下是假设示例，并非亲测：假设你要把拍好的产品片段做成介绍视频，先准备视频素材和希望呈现的文案，在浏览器 Studio 中导入片段并描述目标，再提出放大标题或修改字幕的要求，最后得到一个还能继续逐帧调整的视频项目。",
+          "platform": "浏览器；桌面应用提供 macOS、Windows、Linux 版本；框架可在本地使用。",
+          "cost": "README 称浏览器 Studio 可免费试用，框架免费；其他服务或使用额度的费用待核实。",
+          "installation": "浏览器 Studio 无需安装，但 README 提到需登录 HeyGen 账户。桌面应用可从 README 链接下载；本地框架的具体安装命令因所给 README 截断而待核实，资料中的 Node.js 要求为 22.19 或更高版本。",
+          "caution": "所给 README 内容截断，桌面版操作细节、本地安装步骤及服务费用范围待核实。",
+          "scenario": "已有产品视频素材，希望用文字要求制作并反复修改介绍片。",
+          "workflow": {
+            "input": "准备视频素材和目标文案",
+            "action": "导入素材并描述修改要求",
+            "output": "获得可继续编辑的视频项目"
+          },
+          "url": "https://github.com/heygen-com/hyperframes",
+          "description": "Open-source AI video editor: edit your own footage, or create and remake any video with Claude Code, Codex or the free Studio app. Write HTML, render MP4. By HeyGen.",
+          "license": "Apache-2.0",
+          "license_url": "https://github.com/heygen-com/hyperframes/blob/main/LICENSE",
+          "commit": "2026-12-14T15:59:17Z",
+          "commit_url": "https://github.com/heygen-com/hyperframes/commit/e7dd4e6c11a1b2fbc02d2946840625f55c036794",
+          "release": {
+            "tag": "v0.10.44",
+            "date": "2026-12-14T15:25:05Z",
+            "url": "https://github.com/heygen-com/hyperframes/releases/tag/v0.10.44"
+          },
+          "readme_url": "https://github.com/heygen-com/hyperframes/blob/main/README.md",
+          "trending_rank": 1,
+          "stars_today": 2731,
+          "is_featured": false
+        },
+        {
+          "name": "openai/openai-cookbook",
+          "category": "OpenAI API 示例与指南",
+          "summary": "OpenAI Cookbook 是介绍 OpenAI API 常见任务的示例代码和指南集合，供读者查找做法并运行示例。多数代码使用 Python；运行时需要 OpenAI 账户和 API 密钥。",
+          "what_is": "这是开发资料库，不是打开后就能替你完成任务的独立软件。开发者原本需要自行查阅接口文档、设计调用方式并编写测试代码；它把常见任务的做法整理成指南和示例，帮助开发者理解如何调用 OpenAI API。API 是供程序调用服务的接口，示例仍需按自己的项目调整。",
+          "audience": "适合需要接入 OpenAI API 的开发者；运行示例通常需要编程、账户和 API 密钥，普通读者可阅读但不能直接当成应用使用。",
+          "example": "以下是假设示例，并非亲测：假设你要在自己的程序中加入一项使用 OpenAI API 的功能，先准备账户、API 密钥和开发环境，再从 Cookbook 查找相应任务的指南，阅读并运行示例代码，最后得到可供自己项目参考的调用方法，而不是现成的完整应用。",
+          "platform": "在线文档与代码仓库；示例主要使用 Python，具体运行系统待核实。",
+          "cost": "资料阅读费用未见说明；README 提到可创建账户，但 API 实际使用费用待核实。",
+          "installation": "阅读指南无需安装。运行示例需准备 OpenAI 账户和 API 密钥，将其设为 OPENAI_API_KEY 环境变量；README 也提到可在仓库根目录的 .env 文件中设置。具体示例所需依赖以对应页面为准。",
+          "caution": "不要将 API 密钥写入公开仓库。示例以教学和参考为主，接入具体项目仍需开发。",
+          "scenario": "开发者需要查找 OpenAI API 常见任务的代码写法。",
+          "workflow": {
+            "input": "准备任务需求和 API 密钥",
+            "action": "查找指南并运行对应示例",
+            "output": "得到可参考的接口调用代码"
+          },
+          "url": "https://github.com/openai/openai-cookbook",
+          "description": "Examples and guides for using the OpenAI API",
+          "license": "MIT",
+          "license_url": "https://github.com/openai/openai-cookbook/blob/main/LICENSE",
+          "commit": "2026-12-11T23:59:34Z",
+          "commit_url": "https://github.com/openai/openai-cookbook/commit/70ddb44b10ae224e8ae03e4c8a046c41957a7462",
+          "release": null,
+          "readme_url": "https://github.com/openai/openai-cookbook/blob/main/README.md",
+          "trending_rank": 12,
+          "stars_today": 70,
+          "is_featured": false
+        },
+        {
+          "name": "Genymobile/scrcpy",
+          "category": "安卓设备投屏与控制",
+          "summary": "scrcpy 是电脑端应用，可通过 USB 或网络连接镜像安卓设备的画面与声音，并使用电脑键盘、鼠标控制设备。它还支持录制、双向复制粘贴等功能；常规使用无需手机 root 权限，也无需在手机安装应用。",
+          "what_is": "这是将安卓设备画面显示到电脑并进行控制的独立应用。原本要在手机上查看画面、触屏操作，或另找投屏与录制工具；它让用户通过 USB 或网络连接设备，在电脑上看屏幕、用键盘鼠标操作，也可录制画面。常规连接不要求获取手机最高系统权限，手机端也不用安装应用。",
+          "audience": "适合安卓应用测试、演示或需要在电脑上操作手机的人；普通读者可使用，无需编程或自建服务，但需完成设备连接与调试设置。",
+          "example": "以下是假设示例，并非亲测：假设你要向同事展示一项安卓应用操作，先准备符合要求的安卓设备和电脑，开启手机的 USB 调试并用 USB 连接，在电脑上运行 scrcpy，随后用鼠标操作手机界面；如需留存过程，还可使用它的录制功能获得视频文件。",
+          "platform": "电脑端支持 Linux、Windows、macOS；连接的安卓设备至少需要 Android 5.0。",
+          "cost": "README 明确称软件免费、无账户和广告；设备、线材等使用成本不在此列。",
+          "installation": "从项目官方 GitHub 仓库进入对应系统的安装说明。常规连接需在安卓设备上开启 USB 调试，再通过 USB 或按文档配置的网络方式连接；OTG 模式是 README 提到的例外。",
+          "caution": "项目提醒只从其官方 GitHub 仓库获取版本，不要从名称相似的随机网站下载。声音转发要求 Android 11 或更高版本；部分设备的键鼠控制可能还需额外开启安全设置。",
+          "scenario": "在电脑上演示、操作或录制安卓设备画面。",
+          "workflow": {
+            "input": "准备安卓设备和电脑",
+            "action": "连接设备并启动投屏控制",
+            "output": "在电脑操作或录制设备画面"
+          },
+          "url": "https://github.com/Genymobile/scrcpy",
+          "description": "Display and control your Android device",
+          "license": "Apache-2.0",
+          "license_url": "https://github.com/Genymobile/scrcpy/blob/master/LICENSE",
+          "commit": "2026-12-11T23:49:25Z",
+          "commit_url": "https://github.com/Genymobile/scrcpy/commit/3d624f8bab1295f3e8afc104296024128f62189a",
+          "release": {
+            "tag": "v5.1",
+            "date": "2026-12-11T23:53:47Z",
+            "url": "https://github.com/Genymobile/scrcpy/releases/tag/v5.1"
+          },
+          "readme_url": "https://github.com/Genymobile/scrcpy/blob/master/README.md",
+          "trending_rank": 13,
+          "stars_today": 310,
+          "is_featured": false
+        }
+      ]
+    }
   }
 }
