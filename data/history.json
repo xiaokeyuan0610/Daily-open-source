@@ -14103,7 +14103,7 @@
     "delivery_format_version": 6
   },
   "2026-12-14": {
-    "status": "sending",
+    "status": "sent",
     "projects": [
       {
         "name": "houqp/kiorg",
@@ -14539,6 +14539,8 @@
           "is_featured": false
         }
       ]
-    }
+    },
+    "sent_at": "2026-12-14T01:33:41.168Z",
+    "delivery_format_version": 6
   }
 }
