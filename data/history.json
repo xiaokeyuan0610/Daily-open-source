@@ -14950,5 +14950,349 @@
     },
     "sent_at": "2026-12-14T17:11:37.313Z",
     "delivery_format_version": 6
+  },
+  "2026-12-16": {
+    "status": "prepared",
+    "projects": [
+      {
+        "name": "JakubMelka/PDF4QT",
+        "category": "办公处理",
+        "summary": "一套用于查看和处理 PDF 的桌面工具，包含文档阅读器、页面处理应用和命令行工具。支持表单填写、批注、文档比较及压缩；扫描件文字识别依赖可选的 OCR 组件。",
+        "platform": "Windows、Linux",
+        "cost": "软件使用费用待核实",
+        "installation": "Windows 发布页提供安装版和免安装版，入门较容易；Linux 提供 Flatpak、AppImage 等方式",
+        "caution": "OCR 依赖可选组件，下载前应确认所选版本是否包含所需功能。",
+        "scenario": "要整理一份扫描的 PDF？用页面工具调整文档，再按需尝试文字识别。",
+        "workflow": {
+          "input": "准备一份 PDF 文档",
+          "action": "查看并调整文档页面",
+          "output": "得到整理后的 PDF"
+        },
+        "recommendation_reason": "有明确的 Windows 安装版和免安装版，查看、整理 PDF 的用途具体，适合先从手头文档试起。",
+        "is_featured": true,
+        "url": "https://github.com/JakubMelka/PDF4QT",
+        "description": "PDF4QT is an open-source PDF toolkit for Windows and Linux, combining powerful desktop applications, command-line tools and a modern MIT-licensed C++/Qt PDF engine.",
+        "license": "MIT",
+        "license_url": "https://github.com/JakubMelka/PDF4QT/blob/master/LICENSE",
+        "commit": "2026-12-13T17:25:36Z",
+        "commit_url": "https://github.com/JakubMelka/PDF4QT/commit/a609e3fd055e4a3778c24927d617143a86598a3c",
+        "release": {
+          "tag": "v1.7.2.0",
+          "date": "2026-12-13T18:41:03Z",
+          "url": "https://github.com/JakubMelka/PDF4QT/releases/tag/v1.7.2.0"
+        },
+        "readme_url": "https://github.com/JakubMelka/PDF4QT/blob/master/README.md"
+      },
+      {
+        "name": "Rover1218/PixelPerch",
+        "category": "系统工具",
+        "summary": "Windows 11 桌面工具，在屏幕顶部提供可展开的快捷区域，用于查看剪贴板历史、记笔记、设提醒等；还可选择启用替代任务栏的停靠栏。",
+        "platform": "Windows 11",
+        "cost": "GitHub 安装版和便携版免费；资料称 Microsoft Store 版将改为一次性付费 1.99 美元，实际价格以商店为准",
+        "installation": "可下载 Setup.exe 安装，或解压便携版直接运行；安装版可能触发未签名程序警告",
+        "caution": "仅支持 Windows 11；安装版可能被系统安全设置拦截，通知功能涉及额外权限。",
+        "scenario": "刚复制的文字找不到了？展开顶部快捷区域，查看剪贴板历史。",
+        "workflow": {
+          "input": "想找回刚复制的文字",
+          "action": "查看剪贴板历史",
+          "output": "找到需要的内容"
+        },
+        "recommendation_reason": "安装与便携运行方式明确，剪贴板历史等功能贴近日常电脑使用。",
+        "is_featured": false,
+        "url": "https://github.com/Rover1218/PixelPerch",
+        "description": "A Dynamic Island and a glass dock (taskbar replacement) for Windows 11: music, calendar, file shelf, clipboard and more. One small file, written in Rust.",
+        "license": "MIT",
+        "license_url": "https://github.com/Rover1218/PixelPerch/blob/main/LICENSE",
+        "commit": "2026-12-15T21:14:16Z",
+        "commit_url": "https://github.com/Rover1218/PixelPerch/commit/cdfcfe20eac8c17092bda31e17bbb7b756a9d0a2",
+        "release": {
+          "tag": "v1.3.0",
+          "date": "2026-12-15T21:10:39Z",
+          "url": "https://github.com/Rover1218/PixelPerch/releases/tag/v1.3.0"
+        },
+        "readme_url": "https://github.com/Rover1218/PixelPerch/blob/main/README.md"
+      },
+      {
+        "name": "Bahaaio/pomo",
+        "category": "任务管理",
+        "summary": "在终端运行的番茄钟，支持工作与休息计时、暂停和跳过时段，并可查看工作时间统计。计时结束时可发送桌面通知。",
+        "platform": "Windows、macOS、Linux",
+        "cost": "使用费用待核实",
+        "installation": "Windows 可用 winget 或发布页预编译文件安装；macOS 提供 Homebrew 安装方式，需使用终端",
+        "caution": "这是终端界面，不是常规桌面窗口；通知的呈现方式随系统而异。",
+        "scenario": "写报告总被打断？启动一段工作计时，到点再休息。",
+        "workflow": {
+          "input": "准备一项待完成的工作",
+          "action": "启动工作计时",
+          "output": "收到时段结束提醒"
+        },
+        "recommendation_reason": "有明确的 Windows 安装命令，计时和休息流程简单，适合习惯终端的人。",
+        "is_featured": false,
+        "url": "https://github.com/Bahaaio/pomo",
+        "description": "Customizable TUI Pomodoro timer with ASCII art, progress bar, desktop notifications, and productivity statistics.",
+        "license": "MIT",
+        "license_url": "https://github.com/Bahaaio/pomo/blob/main/LICENSE",
+        "commit": "2026-12-15T21:23:11Z",
+        "commit_url": "https://github.com/Bahaaio/pomo/commit/b04630a5ddd522844d956d71dc0befa5df4432ed",
+        "release": {
+          "tag": "v1.2.1",
+          "date": "2026-03-13T22:07:47Z",
+          "url": "https://github.com/Bahaaio/pomo/releases/tag/v1.2.1"
+        },
+        "readme_url": "https://github.com/Bahaaio/pomo/blob/main/README.md"
+      },
+      {
+        "name": "will-be-done/will-be-done",
+        "category": "任务管理",
+        "summary": "以可视化周时间线安排任务的管理工具，可把任务拖到不同日期，也可将当前关注的事项放进 Stash。资料称浏览器中可离线读写任务，恢复连接后可通过服务器同步。",
+        "platform": "Windows、macOS、Linux 桌面版；浏览器及移动端 PWA",
+        "cost": "自托管版资料称不设置付费门槛；托管云服务有付费计划，具体价格待核实",
+        "installation": "可从发布页下载桌面版；也可使用网页体验。自行托管同步服务器需要 Docker，难度较高",
+        "caution": "跨设备同步需要可用的同步服务；离线使用不等于自动完成跨设备同步。",
+        "scenario": "一周任务排得太满？把事项放上周时间线，拖动它们重新分配。",
+        "workflow": {
+          "input": "列出本周待办事项",
+          "action": "拖动任务安排日期",
+          "output": "得到可查看的周计划"
+        },
+        "recommendation_reason": "提供 Windows 桌面版和免注册演示，周时间线能直接帮助检查任务安排。",
+        "is_featured": false,
+        "url": "https://github.com/will-be-done/will-be-done",
+        "description": "Local-first task manager with a visual weekly timeline. Works offline, syncs across devices, and self-hosts with one Docker command. Uses SQLite by default, so no external database is needed.",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/will-be-done/will-be-done/blob/main/LICENSE.md",
+        "commit": "2026-12-15T20:50:32Z",
+        "commit_url": "https://github.com/will-be-done/will-be-done/commit/ef888119efef3b33d4f7780b5de54004decc1c67",
+        "release": {
+          "tag": "v0.17.0",
+          "date": "2026-12-09T21:03:48Z",
+          "url": "https://github.com/will-be-done/will-be-done/releases/tag/v0.17.0"
+        },
+        "readme_url": "https://github.com/will-be-done/will-be-done/blob/main/README.md"
+      },
+      {
+        "name": "Crustack/NotallyX",
+        "category": "笔记写作",
+        "summary": "Android 笔记应用，可写带格式的笔记和分级任务清单，添加图片等附件，并用标签、置顶和颜色整理内容。还支持提醒及可配置的自动备份。",
+        "platform": "Android",
+        "cost": "应用使用费用待核实",
+        "installation": "README 提供 Google Play、F-Droid 相关入口；按所选渠道安装即可",
+        "caution": "不是 Windows 桌面应用；重要笔记应自行确认备份设置和恢复方式。",
+        "scenario": "临时记下购物事项？建一张清单，买完逐项勾选。",
+        "workflow": {
+          "input": "准备购物事项",
+          "action": "建立清单并勾选完成项",
+          "output": "得到更新后的购物清单"
+        },
+        "recommendation_reason": "面向手机上的随手记录，笔记、清单和提醒都有明确用途。",
+        "is_featured": false,
+        "url": "https://github.com/Crustack/NotallyX",
+        "description": "Minimalistic Android note taking App | Notally, but eXtended.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/Crustack/NotallyX/blob/main/LICENSE.md",
+        "commit": "2026-12-15T18:56:35Z",
+        "commit_url": "https://github.com/Crustack/NotallyX/commit/be49e657724a03b41b1266256f6d065806bc6ea8",
+        "release": {
+          "tag": "v7.11.4",
+          "date": "2026-10-28T18:54:04Z",
+          "url": "https://github.com/Crustack/NotallyX/releases/tag/v7.11.4"
+        },
+        "readme_url": "https://github.com/Crustack/NotallyX/blob/main/README.md"
+      },
+      {
+        "name": "crowdagger/crowbook",
+        "category": "笔记写作",
+        "summary": "将 Markdown 写成的书稿转换为 HTML、EPUB 或 PDF 的命令行工具，侧重小说等长篇文字的排版。可使用多份章节文件，也支持直接处理单份短稿。",
+        "platform": "Windows；其他提供对应预编译文件的系统需按发布页核实",
+        "cost": "使用费用待核实",
+        "installation": "从发布页下载对应架构的预编译文件并解压运行；需要使用命令行，生成 PDF 还需安装 LaTeX",
+        "caution": "PDF 输出有额外依赖；不支持内联 HTML，复杂排版应先检查生成结果。",
+        "scenario": "章节已经写成 Markdown？汇总书稿并生成可阅读的 EPUB。",
+        "workflow": {
+          "input": "准备 Markdown 章节",
+          "action": "配置书稿并生成 EPUB",
+          "output": "得到 EPUB 电子书"
+        },
+        "recommendation_reason": "Windows 有可解压运行的文件，适合已有 Markdown 书稿、需要电子书格式的人。",
+        "is_featured": false,
+        "url": "https://github.com/crowdagger/crowbook",
+        "description": "Converts books written in Markdown to HTML, LaTeX/PDF and EPUB",
+        "license": "LGPL-2.1",
+        "license_url": "https://github.com/crowdagger/crowbook/blob/main/LICENSE.md",
+        "commit": "2026-12-15T20:07:08Z",
+        "commit_url": "https://github.com/crowdagger/crowbook/commit/d466b378867406689121874f3903b46b52d07e1f",
+        "release": {
+          "tag": "v0.17.0",
+          "date": "2025-06-07T11:07:35Z",
+          "url": "https://github.com/crowdagger/crowbook/releases/tag/v0.17.0"
+        },
+        "readme_url": "https://github.com/crowdagger/crowbook/blob/main/README.md"
+      },
+      {
+        "name": "a-chacon/chaski-app",
+        "category": "影音阅读",
+        "summary": "桌面 RSS 和 Atom 阅读器，可发现订阅地址、按文件夹整理信源、搜索文章，并导入或导出 OPML。支持把文章保存供稍后离线阅读，但下载完整内容取决于文章是否可获取。",
+        "platform": "Windows、macOS、Linux",
+        "cost": "使用费用待核实",
+        "installation": "发布页提供各平台可安装版本，下载对应系统版本安装",
+        "caution": "README 称项目仍处于早期阶段、测试不足；离线保存不保证每篇文章都能下载完整内容。",
+        "scenario": "每天要逐个打开资讯网站？订阅它们的 RSS，在一处阅读更新。",
+        "workflow": {
+          "input": "准备常看的资讯网站",
+          "action": "添加订阅并阅读更新",
+          "output": "得到汇集的文章列表"
+        },
+        "recommendation_reason": "Windows 安装版本明确，订阅和 OPML 导入适合整理分散的阅读来源。",
+        "is_featured": false,
+        "url": "https://github.com/a-chacon/chaski-app",
+        "description": "A calmer way to read the web.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/a-chacon/chaski-app/blob/main/LICENSE",
+        "commit": "2026-12-15T19:41:07Z",
+        "commit_url": "https://github.com/a-chacon/chaski-app/commit/8f26da882e8040b047bb126bb481073c5984cf7d",
+        "release": {
+          "tag": "app-v0.9.4",
+          "date": "2026-11-27T18:43:33Z",
+          "url": "https://github.com/a-chacon/chaski-app/releases/tag/app-v0.9.4"
+        },
+        "readme_url": "https://github.com/a-chacon/chaski-app/blob/main/README.md"
+      },
+      {
+        "name": "dyc3/opentogethertube",
+        "category": "影音阅读",
+        "summary": "供朋友在同一房间同步观看视频的网页应用，提供文字聊天、可分享的房间链接和投票功能。资料列出的来源包括 YouTube、Vimeo 及通过 HTTP 提供的 MP4 文件。",
+        "platform": "浏览器；自托管服务器平台待核实",
+        "cost": "公开站点及自行部署的使用费用待核实",
+        "installation": "可直接访问资料提供的公开站点；自行部署需参照部署文档，难度较高",
+        "caution": "视频能否播放取决于来源及访问条件；不要把本地 MP4 误认为可直接供房间成员观看。",
+        "scenario": "朋友不在同一地点？分享房间链接，同步观看支持的视频。",
+        "workflow": {
+          "input": "准备可播放的视频链接",
+          "action": "加入房间并同步播放",
+          "output": "与朋友观看同一进度"
+        },
+        "recommendation_reason": "有可直接访问的公开站点，同步观看的使用场景明确，无需先自行部署。",
+        "is_featured": false,
+        "url": "https://github.com/dyc3/opentogethertube",
+        "description": "Watch videos with your friends. The spiritual successor to TogetherTube, preserving the spirit of it's simple to use interface, while improving it's look, feel, and reliability.",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/dyc3/opentogethertube/blob/master/LICENSE",
+        "commit": "2026-12-15T20:08:32Z",
+        "commit_url": "https://github.com/dyc3/opentogethertube/commit/8707560db8a82767d644816ab91535bc2964778c",
+        "release": {
+          "tag": "v0.15.0",
+          "date": "2026-06-04T16:42:46Z",
+          "url": "https://github.com/dyc3/opentogethertube/releases/tag/v0.15.0"
+        },
+        "readme_url": "https://github.com/dyc3/opentogethertube/blob/master/README.md"
+      },
+      {
+        "name": "CasaVargas/Nimbus",
+        "category": "备份同步",
+        "summary": "macOS 云存储管理应用，借助 rclone 浏览多个云服务，并可将云端文件显示在 Finder 中。还支持设置文件夹或云端之间的定时备份，首次运行前可预览复制、替换和移除项目。",
+        "platform": "macOS 15 及以上",
+        "cost": "README 称应用免费；所连接云服务可能产生费用，具体待核实",
+        "installation": "可从发布页下载 macOS 版本，也提供 Homebrew 方式；连接云服务需完成相应授权",
+        "caution": "不支持 Windows；设置备份时应核对预览中的替换和移除项目。",
+        "scenario": "资料分散在几个网盘？集中浏览，并在备份前核对将发生的改动。",
+        "workflow": {
+          "input": "准备待备份文件夹和目标云端",
+          "action": "预览并确认备份改动",
+          "output": "得到云端备份"
+        },
+        "recommendation_reason": "虽然仅限 Mac，但云端集中浏览和备份预览解决了具体的文件管理问题。",
+        "is_featured": false,
+        "url": "https://github.com/CasaVargas/Nimbus",
+        "description": "Native macOS cloud storage manager: browse, mount and sync 50+ providers through rclone, with Finder integration. SwiftUI, Swift 6, GPL-3.0.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/CasaVargas/Nimbus/blob/main/LICENSE",
+        "commit": "2026-12-15T20:25:58Z",
+        "commit_url": "https://github.com/CasaVargas/Nimbus/commit/67207e472dccecb8734769c617db9a675bac502d",
+        "release": {
+          "tag": "v1.9.2",
+          "date": "2026-12-12T18:17:37Z",
+          "url": "https://github.com/CasaVargas/Nimbus/releases/tag/v1.9.2"
+        },
+        "readme_url": "https://github.com/CasaVargas/Nimbus/blob/main/README.md"
+      },
+      {
+        "name": "datalab-to/indra",
+        "category": "截图识别",
+        "summary": "在 CPU 上运行的 OCR 工具，可将图片和 PDF 转为 Markdown、文本，或带位置框的 JSON。支持多种语言及扫描件识别，也提供本地网页查看器。",
+        "platform": "README 列出 Linux、macOS 测试环境；Windows 支持待核实",
+        "cost": "本地工具与模型的具体使用条款、费用待核实；另有托管服务",
+        "installation": "通过 pip 安装 indra-ocr，首次运行会下载约 114 MB 模型；需要 Python 和命令行操作",
+        "caution": "手写、潦草或褪色字迹可能识别不准；首次使用需获取模型，Windows 兼容性待核实。",
+        "scenario": "扫描 PDF 里的文字不能复制？运行识别，将内容导出为 Markdown。",
+        "workflow": {
+          "input": "准备一份扫描 PDF",
+          "action": "运行 OCR 识别文字",
+          "output": "得到 Markdown 文本"
+        },
+        "recommendation_reason": "图片和 PDF 转文字的操作及输出格式明确，适合有扫描资料需要整理的人。",
+        "is_featured": false,
+        "url": "https://github.com/datalab-to/indra",
+        "description": "1M param OCR model - runs on CPU, 15x faster than tesseract, close to 1B+ param models in accuracy",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/datalab-to/indra/blob/main/LICENSE",
+        "commit": "2026-12-15T20:07:50Z",
+        "commit_url": "https://github.com/datalab-to/indra/commit/ac15e115c730c2a0f01d40d129f6bb045705e944",
+        "release": {
+          "tag": "v1.3.1",
+          "date": "2026-12-15T20:09:09Z",
+          "url": "https://github.com/datalab-to/indra/releases/tag/v1.3.1"
+        },
+        "readme_url": "https://github.com/datalab-to/indra/blob/main/README.md"
+      }
+    ],
+    "editorial_version": 2,
+    "generated_at": "2026-12-15T21:31:34.559Z",
+    "architecture": {
+      "version": 2,
+      "collected_at": "2026-12-15T21:31:34.559Z",
+      "status": "unavailable",
+      "projects": []
+    },
+    "trending": {
+      "version": 2,
+      "source": "https://github.com/trending?since=daily",
+      "collected_at": "2026-12-15T21:31:39.559Z",
+      "status": "ok",
+      "projects": [
+        {
+          "name": "danieldaeschle/rusty-teams",
+          "category": "Microsoft Teams 桌面聊天客户端",
+          "summary": "Rusty Teams 是非微软官方的原生 Teams 客户端。登录工作账号后，可使用聊天、频道、消息搜索、通话、会议和 Outlook 日历等功能；还可选择合并 Google 日历。它支持 Windows、Linux 和 macOS，并提供默认关闭的本地 MCP 服务，让获授权的智能体读取指定聊天并提出回复建议，发送仍由用户决定。",
+          "what_is": "这是一款独立的 Microsoft Teams 桌面客户端，面向已有 Teams 工作账号的人。原本需要通过 Teams 网页应用处理聊天、频道消息和会议；它提供另一种本地应用入口，可收发和搜索消息、参与通话及查看日历。它并非微软官方产品，依赖 Teams 网页应用使用的接口，接口变化可能影响功能。",
+          "audience": "适合日常使用 Teams 的职场用户，无须编程或自建服务；MCP 智能体功能适合已使用相关工具的人。",
+          "example": "以下仅是帮助理解的示例，并非亲测：假设你要跟进某个项目频道的讨论，先准备好可登录 Teams 的工作账号，安装对应平台的版本并登录；随后打开频道查看帖子和最新回复，用消息搜索定位此前的讨论，再在帖子中回复，最终把沟通留在同一频道。",
+          "platform": "Windows（x64、ARM64）、Linux、macOS（Apple Silicon，macOS 14 及以上）。",
+          "cost": "费用待核实；资料未说明软件收费情况，工作账号及相关服务的费用也需另行确认。",
+          "installation": "从项目 Releases 下载对应平台的安装包或应用文件，启动后使用工作账号登录。Linux 和 macOS 登录时需要受支持的 Chromium 或 Firefox 系浏览器；Windows 使用 WebView2。",
+          "caution": "非微软官方产品，所依赖的 Teams 网页接口可能随时变化。通话后默认会在应用数据目录保存最多 30 份匿名化处理的通话报告，可在 Settings > Devices 关闭；本地 MCP 服务默认关闭，启用前应确认允许智能体读取哪些聊天。",
+          "scenario": "在桌面上集中处理 Teams 频道讨论、消息搜索和会议沟通。",
+          "workflow": {
+            "input": "准备可登录的 Teams 工作账号",
+            "action": "登录后查看频道并搜索、回复消息",
+            "output": "在对应频道留下回复"
+          },
+          "url": "https://github.com/danieldaeschle/rusty-teams",
+          "description": "A fast, native Microsoft Teams chat client.",
+          "license": "MIT",
+          "license_url": "https://github.com/danieldaeschle/rusty-teams/blob/main/LICENSE",
+          "commit": "2026-12-15T21:24:43Z",
+          "commit_url": "https://github.com/danieldaeschle/rusty-teams/commit/56e01005e161bbf80f2c42589796a0ec839773d4",
+          "release": {
+            "tag": "v0.10.0",
+            "date": "2026-12-15T20:14:59Z",
+            "url": "https://github.com/danieldaeschle/rusty-teams/releases/tag/v0.10.0"
+          },
+          "readme_url": "https://github.com/danieldaeschle/rusty-teams/blob/main/README.md",
+          "trending_rank": 10,
+          "stars_today": 616,
+          "is_featured": false
+        }
+      ]
+    }
   }
 }
