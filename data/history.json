@@ -14952,7 +14952,7 @@
     "delivery_format_version": 6
   },
   "2026-12-16": {
-    "status": "sending",
+    "status": "sent",
     "projects": [
       {
         "name": "JakubMelka/PDF4QT",
@@ -15293,6 +15293,8 @@
           "is_featured": false
         }
       ]
-    }
+    },
+    "sent_at": "2026-12-15T21:31:59.527Z",
+    "delivery_format_version": 6
   }
 }
