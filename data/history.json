@@ -15296,5 +15296,477 @@
     },
     "sent_at": "2026-12-15T21:31:59.527Z",
     "delivery_format_version": 6
+  },
+  "2026-12-17": {
+    "status": "prepared",
+    "projects": [
+      {
+        "name": "DIYgod/RSSHub-Radar",
+        "category": "影音阅读",
+        "summary": "浏览器扩展，可发现当前网页提供的 RSS 订阅源及对应的 RSSHub 路由，并将订阅地址交给支持的阅读器。适合想持续阅读网站更新、又不想手动寻找订阅链接的人。",
+        "platform": "Chrome、Edge、Firefox、Safari 等受支持的浏览器",
+        "cost": "扩展费用待核实；所用阅读器或 RSSHub 服务的费用另计",
+        "installation": "从对应浏览器的扩展商店安装，难度低",
+        "caution": "并非每个网页都有可用订阅源；部分 RSSHub 路由需要可访问的服务实例。",
+        "scenario": "想追踪常看的博客？打开网页，让扩展找出可订阅的更新源。",
+        "workflow": {
+          "input": "打开想追踪的网站",
+          "action": "查看扩展发现的订阅源",
+          "output": "获得可用的订阅地址"
+        },
+        "recommendation_reason": "直接装进浏览器，解决寻找 RSS 地址的具体麻烦，使用门槛较低。",
+        "is_featured": true,
+        "url": "https://github.com/DIYgod/RSSHub-Radar",
+        "description": "🧡 Browser extension that simplifies finding and subscribing RSS and RSSHub",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/DIYgod/RSSHub-Radar/blob/dev/LICENSE",
+        "commit": "2026-12-11T03:39:55Z",
+        "commit_url": "https://github.com/DIYgod/RSSHub-Radar/commit/c87a619b89d5b8748dc56153e246b918acd2cd48",
+        "release": {
+          "tag": "v2.4.0",
+          "date": "2026-11-17T16:08:15Z",
+          "url": "https://github.com/DIYgod/RSSHub-Radar/releases/tag/v2.4.0"
+        },
+        "readme_url": "https://github.com/DIYgod/RSSHub-Radar/blob/dev/README.md"
+      },
+      {
+        "name": "KitionAI/kition",
+        "category": "办公处理",
+        "summary": "桌面工作空间，集中提供文档、表格、演示文稿、PDF 等编辑器，也包含设计和媒体编辑器。文件保存在电脑上的文件夹中，可让 AI 代理参与编辑当前文件。",
+        "platform": "Windows、macOS；Linux 为实验性支持",
+        "cost": "README 称桌面应用免费；AI 代理及相关服务费用待核实",
+        "installation": "从项目发布页下载桌面应用；具体安装步骤待核实，难度预计较低",
+        "caution": "项目标注为测试阶段；使用 AI 编辑前应检查修改结果，具体文件格式兼容性待核实。",
+        "scenario": "一份汇报同时有文稿和幻灯片？在同一工作空间分别编辑。",
+        "workflow": {
+          "input": "准备汇报文稿和幻灯片",
+          "action": "在对应编辑器修改内容",
+          "output": "得到更新后的本地文件"
+        },
+        "recommendation_reason": "有 Windows 桌面版，能集中处理多种常见办公文件；测试阶段需留意稳定性。",
+        "is_featured": false,
+        "url": "https://github.com/KitionAI/kition",
+        "description": "Kition: the open pro suite for AI. 16 professional editors in one desktop workspace, edited by you and your agent",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/KitionAI/kition/blob/main/LICENSE",
+        "commit": "2026-12-17T01:26:22Z",
+        "commit_url": "https://github.com/KitionAI/kition/commit/b53671d06da40108fab413ef29a32198e3b8979c",
+        "release": {
+          "tag": "v0.2.4",
+          "date": "2026-12-16T23:02:06Z",
+          "url": "https://github.com/KitionAI/kition/releases/tag/v0.2.4"
+        },
+        "readme_url": "https://github.com/KitionAI/kition/blob/main/README.md"
+      },
+      {
+        "name": "opendataloader-project/opendataloader-pdf",
+        "category": "办公处理",
+        "summary": "PDF 内容提取工具，可将 PDF 转为 Markdown、带页面元素坐标的 JSON 或 HTML。适合把报告、论文中的文字和结构整理成便于后续检索或处理的数据；扫描件识别属于其混合模式能力。",
+        "platform": "提供 Python、Node.js、Java 接口；具体操作系统支持范围待核实",
+        "cost": "资料称基础提取和混合模式免费；外部 AI 服务可能产生费用，具体待核实",
+        "installation": "可通过 pip 安装 Python 包，需 Python 3.11+ 和 Java 11+；有编程门槛",
+        "caution": "扫描件 OCR 和复杂表格需使用混合模式；转换结果仍应对照原 PDF 核查。",
+        "scenario": "要摘录长篇 PDF 报告？转换成 Markdown 后再整理内容。",
+        "workflow": {
+          "input": "准备需要整理的PDF",
+          "action": "运行转换并选择Markdown",
+          "output": "得到可编辑的文本文件"
+        },
+        "recommendation_reason": "输出格式和依赖条件交代明确，适合有技术基础、需要整理大量 PDF 的人。",
+        "is_featured": false,
+        "url": "https://github.com/opendataloader-project/opendataloader-pdf",
+        "description": "PDF Parser for AI-ready data. Open-source.",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/opendataloader-project/opendataloader-pdf/blob/main/LICENSE",
+        "commit": "2026-12-17T00:36:34Z",
+        "commit_url": "https://github.com/opendataloader-project/opendataloader-pdf/commit/2baf11a29aeb99c1eba994f325ee57994f624df4",
+        "release": {
+          "tag": "v2.6.0",
+          "date": "2026-12-10T09:33:38Z",
+          "url": "https://github.com/opendataloader-project/opendataloader-pdf/releases/tag/v2.6.0"
+        },
+        "readme_url": "https://github.com/opendataloader-project/opendataloader-pdf/blob/main/README.md"
+      },
+      {
+        "name": "tmwgsicp/ForgeRSS",
+        "category": "影音阅读",
+        "summary": "将支持的网站内容抓取并生成 RSS 订阅源，项目提供部分现成订阅地址，也支持自行运行抓取任务。可把分散在资讯网站和社交平台的更新汇入 RSS 阅读器。",
+        "platform": "Python 3.10+ 环境或 Docker；具体操作系统支持待核实",
+        "cost": "README 称项目可免费使用；运行环境及第三方服务费用待核实",
+        "installation": "部分现成订阅源可直接加入阅读器；自行部署需配置 Python 或 Docker，难度中等",
+        "caution": "并非所有网站都能稳定抓取；部分平台需要登录且只能在本地运行，应遵守网站规则。",
+        "scenario": "想在阅读器里看某个支持站点的更新？使用项目生成的 RSS 源。",
+        "workflow": {
+          "input": "确定要追踪的支持站点",
+          "action": "取得对应的RSS地址",
+          "output": "在阅读器中查看更新"
+        },
+        "recommendation_reason": "既有可直接订阅的来源，也能自行生成订阅源，但自部署需要一定技术基础。",
+        "is_featured": false,
+        "url": "https://github.com/tmwgsicp/ForgeRSS",
+        "description": "将任意网站转换为 RSS 订阅源、多引擎抓取、反爬突破、支持爬取抖音、快手、小红书、B站、知乎、小宇宙、知识星球",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/tmwgsicp/ForgeRSS/blob/main/LICENSE",
+        "commit": "2026-12-16T23:50:09Z",
+        "commit_url": "https://github.com/tmwgsicp/ForgeRSS/commit/512f448608f41b3c01cf5dd8658705ba5be4476b",
+        "release": {
+          "tag": "v1.5.1",
+          "date": "2026-05-18T23:46:53Z",
+          "url": "https://github.com/tmwgsicp/ForgeRSS/releases/tag/v1.5.1"
+        },
+        "readme_url": "https://github.com/tmwgsicp/ForgeRSS/blob/main/README.md"
+      },
+      {
+        "name": "xwmx/nb",
+        "category": "笔记写作",
+        "summary": "以纯文本文件保存笔记和书签的命令行工具，也提供本地网页浏览方式。支持标签、搜索、笔记链接，以及基于 Git 的版本记录；可继续用自己熟悉的文本编辑器写作。",
+        "platform": "Linux、macOS；Windows 可通过 WSL、MSYS 或 Cygwin 使用",
+        "cost": "软件使用费用待核实；可选同步及转换工具的费用另行核实",
+        "installation": "安装或复制单个脚本；Windows 需先准备兼容环境，难度中等",
+        "caution": "主要通过命令行操作；远程同步并非记笔记的必需步骤。",
+        "scenario": "笔记散落在不同编辑器？用纯文本文件集中记录并按标签查找。",
+        "workflow": {
+          "input": "准备要记录的文字",
+          "action": "创建笔记并添加标签",
+          "output": "得到可搜索的文本笔记"
+        },
+        "recommendation_reason": "数据保存为普通文本，便于长期整理和迁移；更适合愿意使用命令行的人。",
+        "is_featured": false,
+        "url": "https://github.com/xwmx/nb",
+        "description": "CLI and local web plain text note‑taking, bookmarking, and archiving with linking, tagging, filtering, search, Git versioning & syncing, Pandoc conversion, + more, in a single portable script.",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/xwmx/nb/blob/master/LICENSE",
+        "commit": "2026-12-17T00:19:26Z",
+        "commit_url": "https://github.com/xwmx/nb/commit/32398f0b89945a8bb5056793ad36c3e0a50bc0c9",
+        "release": {
+          "tag": "7.25.6",
+          "date": "2026-10-31T02:35:20Z",
+          "url": "https://github.com/xwmx/nb/releases/tag/7.25.6"
+        },
+        "readme_url": "https://github.com/xwmx/nb/blob/master/README.md"
+      },
+      {
+        "name": "lfnovo/open-notebook",
+        "category": "笔记写作",
+        "summary": "可自行部署的资料整理工具，支持收集 PDF、网页、音视频等来源，并对资料进行全文或向量搜索、结合来源提问。可选择云端模型或本地模型。",
+        "platform": "可通过 Docker、云端或本地方式部署；具体操作系统支持待核实",
+        "cost": "项目代码开放；AI 模型调用可能收费，本地运行也需要计算资源",
+        "installation": "按项目部署文档使用 Docker 或本地方式安装，难度中等",
+        "caution": "不能把自托管等同于完全离线；是否发送资料到第三方取决于所选模型服务。",
+        "scenario": "要从多份研究资料找答案？收集来源后提问并查看引用。",
+        "workflow": {
+          "input": "准备PDF和相关网页",
+          "action": "加入资料并提出问题",
+          "output": "得到附来源的回答"
+        },
+        "recommendation_reason": "适合需要围绕自己的资料检索和提问的人；模型选择与费用需先确认。",
+        "is_featured": false,
+        "url": "https://github.com/lfnovo/open-notebook",
+        "description": "An Open Source implementation of Notebook LM with more flexibility and features",
+        "license": "MIT",
+        "license_url": "https://github.com/lfnovo/open-notebook/blob/main/LICENSE",
+        "commit": "2026-12-16T23:55:09Z",
+        "commit_url": "https://github.com/lfnovo/open-notebook/commit/109b137aed1385e4a0d2de691b9f725d7d75c16e",
+        "release": {
+          "tag": "v1.16.0",
+          "date": "2026-11-29T21:15:08Z",
+          "url": "https://github.com/lfnovo/open-notebook/releases/tag/v1.16.0"
+        },
+        "readme_url": "https://github.com/lfnovo/open-notebook/blob/main/README.md"
+      },
+      {
+        "name": "ikus060/rdiffweb",
+        "category": "备份同步",
+        "summary": "通过网页浏览和管理 rdiff-backup 已生成的备份仓库，可恢复单个文件或将多个文件打包取回，并查看备份统计和失败通知。它侧重访问现有备份，不负责凭空创建备份。",
+        "platform": "提供 Docker 和 Debian 安装方式；网页端可通过浏览器访问",
+        "cost": "软件使用费用待核实；项目提供另行联系的专业支持",
+        "installation": "可使用 Docker 镜像或 Debian 软件包部署；需已有 rdiff-backup 仓库，难度中等",
+        "caution": "必须先配置并生成 rdiff-backup 备份；部署后应设置访问认证。",
+        "scenario": "误删了昨天的文件？打开已有备份仓库，找回对应版本。",
+        "workflow": {
+          "input": "准备已有的备份仓库",
+          "action": "在网页中定位并恢复文件",
+          "output": "取回需要的文件"
+        },
+        "recommendation_reason": "把已有备份变成可浏览、可恢复的资料库，适合正在使用 rdiff-backup 的人。",
+        "is_featured": false,
+        "url": "https://github.com/ikus060/rdiffweb",
+        "description": "A simplified backup management software for quick access to your archives through an efficient web interface.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/ikus060/rdiffweb/blob/master/LICENSE",
+        "commit": "2026-12-16T21:39:22Z",
+        "commit_url": "https://github.com/ikus060/rdiffweb/commit/3d5172a4dcc9b82b686c64ad01c0e04f55c061fd",
+        "release": {
+          "tag": "v0.7.0",
+          "date": "2015-03-31T23:59:21Z",
+          "url": "https://github.com/ikus060/rdiffweb/releases/tag/v0.7.0"
+        },
+        "readme_url": "https://github.com/ikus060/rdiffweb/blob/master/README.md"
+      },
+      {
+        "name": "jstrdev/ps5directo",
+        "category": "备份同步",
+        "summary": "面向已破解 PS5 的文件传输工具，可从电脑文件、NAS 或链接取得内容并发送到主机，也提供主机文件管理、备份和截图相关功能。适用范围取决于主机环境及配套组件。",
+        "platform": "Windows 10/11、macOS 测试版、Linux x86-64、Android",
+        "cost": "README 称软件免费；网络传输及所需配套工具的费用待核实",
+        "installation": "Windows 可从发布页下载安装程序；首次使用还需配置同网段的已破解 PS5 及相关组件，难度较高",
+        "caution": "不适用于普通未破解 PS5；仅处理有权使用的内容，不应忽略安装包的系统安全提示。",
+        "scenario": "要把自己的文件传到已破解 PS5？连接同一网络后加入传输队列。",
+        "workflow": {
+          "input": "准备文件和已配置的PS5",
+          "action": "选择文件并加入传输队列",
+          "output": "文件发送到主机"
+        },
+        "recommendation_reason": "文件传输场景具体且有 Windows 安装包，但主机与配套组件要求明显。",
+        "is_featured": false,
+        "url": "https://github.com/jstrdev/ps5directo",
+        "description": "Gestor de archivos para PS5 con jailbreak: descarga, convierte y envía en un solo paso. Biblioteca, copias de seguridad y diagnóstico. / File manager for jailbroken PS5: download, convert and send in one step.",
+        "license": "MIT",
+        "license_url": "https://github.com/jstrdev/ps5directo/blob/main/LICENSE",
+        "commit": "2026-12-17T00:08:23Z",
+        "commit_url": "https://github.com/jstrdev/ps5directo/commit/e10aec770ed571823d08af4820aca5259c4cf014",
+        "release": {
+          "tag": "v3.0.2",
+          "date": "2026-12-08T12:05:41Z",
+          "url": "https://github.com/jstrdev/ps5directo/releases/tag/v3.0.2"
+        },
+        "readme_url": "https://github.com/jstrdev/ps5directo/blob/main/README.md"
+      },
+      {
+        "name": "OmniNull/OmniWM",
+        "category": "系统工具",
+        "summary": "适用于 Apple 芯片 Mac 的平铺窗口管理器，可按工作区选择滚动容器或分割布局，并支持多显示器窗口安排。适合经常同时打开多个应用的用户。",
+        "platform": "Apple 芯片 Mac，macOS 26 或更新版本",
+        "cost": "README 明确称软件免费",
+        "installation": "按项目安装指南获取应用；具体步骤待核实，需配置窗口管理方式",
+        "caution": "不支持 Windows 或 Intel 芯片 Mac；使用前应确认系统版本及已知兼容限制。",
+        "scenario": "写材料时要并排看网页和文档？用平铺布局安排窗口。",
+        "workflow": {
+          "input": "打开网页和文档窗口",
+          "action": "选择工作区的平铺布局",
+          "output": "得到便于对照的窗口排列"
+        },
+        "recommendation_reason": "解决多窗口排列的日常问题，但硬件和系统版本限制严格。",
+        "is_featured": false,
+        "url": "https://github.com/OmniNull/OmniWM",
+        "description": "Free, open-source tiling window manager for Apple Silicon Macs, with Niri-style scrolling containers and Hyprland-style Dwindle BSP.",
+        "license": "GPL-2.0",
+        "license_url": "https://github.com/OmniNull/OmniWM/blob/main/LICENSE",
+        "commit": "2026-12-17T00:20:01Z",
+        "commit_url": "https://github.com/OmniNull/OmniWM/commit/87cf97080fe9f79fb0077a1235b50bfc87ec504a",
+        "release": {
+          "tag": "v0.9.5",
+          "date": "2026-12-13T11:20:52Z",
+          "url": "https://github.com/OmniNull/OmniWM/releases/tag/v0.9.5"
+        },
+        "readme_url": "https://github.com/OmniNull/OmniWM/blob/main/README.md"
+      },
+      {
+        "name": "EvanZhang008/open-walnut",
+        "category": "开发辅助",
+        "summary": "自托管网页工作空间，可集中查看本机及 SSH 远程主机上的编程代理会话，并检查每个会话的代码差异。另提供任务、项目和 Markdown 笔记功能；代理相关操作依赖已登录的 Claude Code 等工具。",
+        "platform": "macOS 12+、符合要求的 Linux；Windows 支持待核实",
+        "cost": "软件本身费用待核实；Claude Code 等代理服务可能产生费用",
+        "installation": "macOS 可获取桌面应用或使用 Homebrew；Linux 可使用项目安装脚本，仍需配置代理，难度中等",
+        "caution": "主要面向已有编程代理工作流的用户；运行代理前应确认权限和可能的服务费用。",
+        "scenario": "远程开发连接断了？重新打开网页，查看仍在运行的编程会话。",
+        "workflow": {
+          "input": "准备正在进行的编程任务",
+          "action": "查看会话进度和代码差异",
+          "output": "得到可检查的修改记录"
+        },
+        "recommendation_reason": "适合需要管理本地与远程编程会话的人，但不属于零配置的日常工具。",
+        "is_featured": false,
+        "url": "https://github.com/EvanZhang008/open-walnut",
+        "description": "Claude Code on your laptop and remote dev boxes, in one web page. Sessions keep running when SSH drops (no tmux), each session's changes get their own diff, plus tasks, notes, and memory. Self-hosted.",
+        "license": "MIT",
+        "license_url": "https://github.com/EvanZhang008/open-walnut/blob/main/LICENSE",
+        "commit": "2026-12-17T01:24:55Z",
+        "commit_url": "https://github.com/EvanZhang008/open-walnut/commit/747afe9c83e94a3730172895fc99547ce7dc90c0",
+        "release": {
+          "tag": "v0.6.50",
+          "date": "2026-12-15T03:04:46Z",
+          "url": "https://github.com/EvanZhang008/open-walnut/releases/tag/v0.6.50"
+        },
+        "readme_url": "https://github.com/EvanZhang008/open-walnut/blob/main/README.md"
+      }
+    ],
+    "editorial_version": 2,
+    "generated_at": "2026-12-17T01:33:28.409Z",
+    "architecture": {
+      "version": 2,
+      "collected_at": "2026-12-17T01:33:28.409Z",
+      "status": "unavailable",
+      "projects": []
+    },
+    "trending": {
+      "version": 2,
+      "source": "https://github.com/trending?since=daily",
+      "collected_at": "2026-12-17T01:33:32.046Z",
+      "status": "ok",
+      "projects": [
+        {
+          "name": "shanraisshan/claude-code-best-practice",
+          "category": "Claude Code 使用实践资料",
+          "summary": "汇集 Claude Code 的使用实践与配置示例，按子代理、命令、技能、工作流、设置等主题组织，并链接到相应说明和实现文件。适合在已有 Claude Code 项目中查阅和参考，不是独立运行的编程软件。",
+          "what_is": "这是面向 Claude Code 用户的资料库和示例集合，不是安装后就能自动完成开发任务的软件。使用 Claude Code 时，原本需要自行查找文档、摸索如何组织命令、技能和子代理；这个仓库把相关实践、说明及配置示例集中起来，帮助使用者规划项目中的协作方式，再按需要自行调整。",
+          "audience": "适合使用 Claude Code 的开发者或团队；阅读资料无需编程，应用配置示例需要理解项目和相关配置。",
+          "example": "以下是假设示例，并非亲测：假设你要为一个代码项目整理 Claude Code 的工作方式，先准备项目现有的任务和配置，查阅仓库中命令、技能及子代理的实践说明，再对照实现示例调整自己的项目配置。最终得到一套供项目使用的配置安排，而不是仓库自动生成的成品。",
+          "platform": "GitHub 文档与 Claude Code 项目配置；支持的操作系统待核实。",
+          "cost": "阅读仓库资料的费用待核实；使用 Claude Code 及关联服务可能产生费用，具体以相应服务说明为准。",
+          "installation": "阅读资料无需安装。若要采用示例，需先具备 Claude Code 使用环境，并按仓库对应主题的说明配置项目；完整安装步骤在所给 README 片段中待核实。",
+          "caution": "所给 README 内容截断，具体示例的适用条件和完整操作步骤需查看对应文档；不要直接把示例配置视为适合所有项目。",
+          "scenario": "为团队的 Claude Code 项目整理可复用的命令和工作流程。",
+          "workflow": {
+            "input": "现有项目任务与配置",
+            "action": "查阅实践并调整示例配置",
+            "output": "适合项目的配置安排"
+          },
+          "url": "https://github.com/shanraisshan/claude-code-best-practice",
+          "description": "from vibe coding to agentic engineering - practice makes claude perfect",
+          "license": "MIT",
+          "license_url": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/LICENSE",
+          "commit": "2026-12-16T06:33:17Z",
+          "commit_url": "https://github.com/shanraisshan/claude-code-best-practice/commit/cee187ab7d46154f86f301749adfafbfdb5cc6c4",
+          "release": null,
+          "readme_url": "https://github.com/shanraisshan/claude-code-best-practice/blob/main/README.md",
+          "trending_rank": 4,
+          "stars_today": 753,
+          "is_featured": false
+        },
+        {
+          "name": "Zaneris/passenger",
+          "category": "C# 与 .NET 开发工具",
+          "summary": "Passenger 是面向 C# 和 .NET 的集成开发环境，提供代码编辑、调试与热重载、CPU 和内存分析、测试、数据库操作，以及部分界面开发预览功能。README 还介绍了供编程代理调用的接口，可让代理通过开发环境执行构建、测试和调试等工作。",
+          "what_is": "这是一款独立的 C# 与 .NET 集成开发环境，也就是把写代码、运行测试和排查问题放在一起的软件。开发者原本可能需要在编辑器之外另找调试器、性能分析或数据库工具；Passenger 将这些工作纳入同一界面，帮助开发者查看程序出错前的调用、修改运行中的代码，并分析时间和内存消耗。",
+          "audience": "适合 C#、.NET 应用开发者；需要会编程，不需要为使用编辑器自建服务，普通读者不能直接拿它完成非开发任务。",
+          "example": "以下是假设示例，并非亲测：假设你要排查一个 .NET 应用的异常，先准备项目代码和可复现问题的运行条件，在 Passenger 中打开项目并启动调试，停在异常处查看此前的调用及变量值，再修改代码并运行测试。最终得到可供定位问题的调试信息和测试结果。",
+          "platform": "Windows、macOS、Linux；README 提及可在 Apple Silicon 和 Intel Mac 上运行。",
+          "cost": "README 明确称 Passenger 可免费用于个人及工作项目，无需账号或许可证密钥；其他相关服务费用待核实。",
+          "installation": "README 提供官网下载安装入口；所给片段未展示各系统的具体安装步骤。软件自带其运行所需的 .NET 副本，项目所需环境仍须按项目要求准备。",
+          "caution": "部分功能有平台或项目类型限制，例如 Windows Forms 设计器仅在 Windows 上提供；使用前应核对自己的项目和所需功能。",
+          "scenario": "在一处编写、调试和测试 C# 应用，并排查性能问题。",
+          "workflow": {
+            "input": "C# 项目与可复现问题",
+            "action": "调试、查看调用并运行测试",
+            "output": "问题线索与测试结果"
+          },
+          "url": "https://github.com/Zaneris/passenger",
+          "description": "An open-source IDE for C# and .NET, built with Avalonia, for Windows, macOS and Linux: a Roslyn-powered editor, its own debugger with Hot Reload, a CPU and memory profiler, XAML tooling for Avalonia and WPF, and an MCP server for coding agents.",
+          "license": "MIT",
+          "license_url": "https://github.com/Zaneris/passenger/blob/main/LICENSE",
+          "commit": "2026-12-16T16:29:06Z",
+          "commit_url": "https://github.com/Zaneris/passenger/commit/c2b57fa5cceaf88c439b2f6443dde904c3c2aaa0",
+          "release": {
+            "tag": "v0.5.7",
+            "date": "2026-12-16T11:40:10Z",
+            "url": "https://github.com/Zaneris/passenger/releases/tag/v0.5.7"
+          },
+          "readme_url": "https://github.com/Zaneris/passenger/blob/main/README.md",
+          "trending_rank": 7,
+          "stars_today": 523,
+          "is_featured": false
+        },
+        {
+          "name": "jamwithai/production-agentic-rag-course",
+          "category": "AI 检索问答教学项目",
+          "summary": "这是以 arXiv 论文研究助手为练习目标的课程项目。README 按阶段介绍如何搭建数据获取与解析、关键词和混合检索、结合本地语言模型的问答、监控与缓存，以及可通过 Telegram 使用的代理式检索流程。它面向动手学习和自行部署，不是开箱即用的论文问答网站。",
+          "what_is": "这是带有示例系统的教学资料库，指导学习者构建论文检索问答应用。原本要自己串起论文获取、搜索索引、模型回答和运行监控等环节；课程把这些工作拆成逐步实现的内容，并以 arXiv 论文为材料。RAG 指先检索相关资料再生成回答，这个项目用它帮助学习者理解并搭建研究助手。",
+          "audience": "适合学习 AI 应用开发的程序员；需要编程，并自行运行多个服务，普通读者不能直接当作现成问答产品使用。",
+          "example": "以下是假设示例，并非亲测：假设你想做一个回答 arXiv 论文相关问题的研究助手，先准备课程要求的本机资源、配置及服务密钥，依照各阶段内容获取和解析论文，建立检索并接入问答流程。最终得到可围绕已收录论文提出问题的自建练习系统。",
+          "platform": "以 Python、Docker Compose 和本机服务为基础；具体支持的操作系统待核实。",
+          "cost": "仓库代码的获取费用待核实；README 提到需配置 Jina 和 Langfuse 的密钥，相关服务及运行资源的实际费用需分别核实。",
+          "installation": "README 要求 Docker Desktop 与 Docker Compose、Python 3.12 及以上、uv，并建议至少 8GB 内存和 20GB 可用磁盘。复制环境配置文件、补充所需密钥后运行 uv sync 和 docker compose up --build -d。",
+          "caution": "这是需要维护多个组件的教学项目；README 的快速开始要求配置密钥。课程所称生产级实践不等于按示例部署后即可直接用于正式业务。",
+          "scenario": "跟随课程搭建用于检索和问答 arXiv 论文的研究助手。",
+          "workflow": {
+            "input": "arXiv 论文与研究问题",
+            "action": "收录论文、建立检索并提问",
+            "output": "基于已收录论文的回答"
+          },
+          "url": "https://github.com/jamwithai/production-agentic-rag-course",
+          "description": null,
+          "license": "MIT",
+          "license_url": "https://github.com/jamwithai/production-agentic-rag-course/blob/main/LICENSE",
+          "commit": "2026-04-05T06:13:53Z",
+          "commit_url": "https://github.com/jamwithai/production-agentic-rag-course/commit/424a0eb99edf841994f2a9a053912b489d2a94ff",
+          "release": {
+            "tag": "week7.0",
+            "date": "2025-11-26T09:24:07Z",
+            "url": "https://github.com/jamwithai/production-agentic-rag-course/releases/tag/week7.0"
+          },
+          "readme_url": "https://github.com/jamwithai/production-agentic-rag-course/blob/main/README.md",
+          "trending_rank": 9,
+          "stars_today": 173,
+          "is_featured": false
+        },
+        {
+          "name": "vllm-project/vllm-ascend",
+          "category": "昇腾硬件模型推理插件",
+          "summary": "vLLM Ascend Plugin 是供 vLLM 在华为昇腾硬件上运行的社区维护插件。README 指向官方使用指南和支持矩阵，便于部署人员核对版本、硬件及模型支持情况。它是现有模型推理环境的组成部分，不是面向普通用户的独立聊天应用。",
+          "what_is": "这是 vLLM 的硬件插件，不是独立模型或聊天软件。vLLM 用于运行大语言模型并提供推理服务；若要在华为昇腾设备上使用它，部署人员原本需要解决底层硬件适配问题。该插件承担 vLLM 与昇腾环境之间的适配工作，让部署人员能够按项目文档在相应硬件上配置和运行模型服务。",
+          "audience": "适合拥有昇腾硬件、负责模型推理部署的工程师；需要技术配置和自建服务，普通读者不能直接使用。",
+          "example": "以下是假设示例，并非亲测：假设你要在已有的昇腾设备上部署 vLLM 模型服务，先准备设备、拟使用的模型及部署环境，查阅 README 指向的支持矩阵和对应版本指南，确认兼容后配置插件与服务。最终得到可在该硬件上运行的推理环境；具体模型是否受支持须另行核对。",
+          "platform": "华为昇腾硬件上的 vLLM 环境；操作系统及设备型号以支持矩阵为准。",
+          "cost": "插件及其依赖、昇腾硬件、模型和运行服务的实际费用，所给 README 片段未说明，待核实。",
+          "installation": "README 指向对应版本的官方使用指南，所给片段未列出完整安装命令。安装前需按支持矩阵核对硬件、vLLM 与插件版本。",
+          "caution": "这是硬件适配组件，不能脱离相应设备和 vLLM 环境独立使用；所给 README 片段不足以确认特定模型或设备组合是否兼容。",
+          "scenario": "在昇腾设备上部署并运行基于 vLLM 的模型推理服务。",
+          "workflow": {
+            "input": "昇腾设备、模型与版本要求",
+            "action": "核对支持矩阵并配置推理",
+            "output": "昇腾上的模型推理服务"
+          },
+          "url": "https://github.com/vllm-project/vllm-ascend",
+          "description": "Community maintained hardware plugin for vLLM on Huawei Ascend",
+          "license": "Apache-2.0",
+          "license_url": "https://github.com/vllm-project/vllm-ascend/blob/main/LICENSE",
+          "commit": "2026-12-17T01:28:17Z",
+          "commit_url": "https://github.com/vllm-project/vllm-ascend/commit/85b0478e0d063a355473792e99685825ae9428a0",
+          "release": {
+            "tag": "v0.30.0.post2",
+            "date": "2026-12-08T04:07:14Z",
+            "url": "https://github.com/vllm-project/vllm-ascend/releases/tag/v0.30.0.post2"
+          },
+          "readme_url": "https://github.com/vllm-project/vllm-ascend/blob/main/README.md",
+          "trending_rank": 10,
+          "stars_today": 6,
+          "is_featured": false
+        },
+        {
+          "name": "aquasecurity/trivy",
+          "category": "软件安全扫描工具",
+          "summary": "Trivy 是安全扫描工具，可检查容器镜像、文件目录、远程 Git 仓库、虚拟机镜像和 Kubernetes 环境。它能报告已知漏洞、配置问题、敏感信息及软件依赖清单等。README 提供命令行示例，也列出了与开发平台集成的入口。",
+          "what_is": "这是一款独立的安全扫描工具。开发者或运维人员原本要分别检查项目依赖、容器镜像和部署配置中的风险；Trivy 让他们指定一个扫描对象，并选择要查找的漏洞、误配置或敏感信息等问题，再查看扫描结果。它还可生成软件物料清单，也就是项目所用组件的列表，方便后续核查。",
+          "audience": "适合开发者、安全人员和运维人员；通常需要会用命令行及理解扫描对象，普通读者不适合直接用于日常任务。",
+          "example": "以下是假设示例，并非亲测：假设你要检查一个待发布的项目目录，先准备项目文件，在终端按 README 示例执行 `trivy fs --scanners vuln,secret,misconfig myproject/`，查看依赖漏洞、敏感信息和配置问题的扫描结果。最终得到供人工核查和修复的问题列表。",
+          "platform": "提供命令行程序和容器运行方式；具体操作系统覆盖范围以安装文档为准。",
+          "cost": "README 提供安装和使用入口，但未说明全部使用情形的费用；其提及另有商业产品，两者费用和功能应分别核实。",
+          "installation": "README 示例包括 `brew install trivy`、使用 `aquasec/trivy` 容器镜像，或从项目发布页下载可执行文件；其他方式见其安装文档。",
+          "caution": "扫描结果需要人工核查，不能把未报告问题理解为绝对安全。README 提醒每次代码推送生成的 canary 构建可能有严重缺陷，不建议用于生产环境。",
+          "scenario": "发布前扫描项目目录或容器镜像，核查漏洞与配置问题。",
+          "workflow": {
+            "input": "项目目录或容器镜像",
+            "action": "选择扫描项并执行检查",
+            "output": "待核查的安全扫描结果"
+          },
+          "url": "https://github.com/aquasecurity/trivy",
+          "description": "Find vulnerabilities, misconfigurations, secrets, SBOM in containers, Kubernetes, code repositories, clouds and more",
+          "license": "Apache-2.0",
+          "license_url": "https://github.com/aquasecurity/trivy/blob/main/LICENSE",
+          "commit": "2026-12-16T12:41:37Z",
+          "commit_url": "https://github.com/aquasecurity/trivy/commit/cad0835b15600ae29551561b1a32386b457299f4",
+          "release": {
+            "tag": "v0.77.0",
+            "date": "2026-12-01T10:54:41Z",
+            "url": "https://github.com/aquasecurity/trivy/releases/tag/v0.77.0"
+          },
+          "readme_url": "https://github.com/aquasecurity/trivy/blob/main/README.md",
+          "trending_rank": 11,
+          "stars_today": 48,
+          "is_featured": false
+        }
+      ]
+    }
   }
 }
