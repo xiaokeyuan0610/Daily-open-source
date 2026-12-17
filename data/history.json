@@ -15298,7 +15298,7 @@
     "delivery_format_version": 6
   },
   "2026-12-17": {
-    "status": "prepared",
+    "status": "sending",
     "projects": [
       {
         "name": "DIYgod/RSSHub-Radar",
