@@ -15298,7 +15298,7 @@
     "delivery_format_version": 6
   },
   "2026-12-17": {
-    "status": "sending",
+    "status": "sent",
     "projects": [
       {
         "name": "DIYgod/RSSHub-Radar",
@@ -15767,6 +15767,8 @@
           "is_featured": false
         }
       ]
-    }
+    },
+    "sent_at": "2026-12-17T01:34:22.234Z",
+    "delivery_format_version": 6
   }
 }
