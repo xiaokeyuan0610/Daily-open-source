@@ -15770,5 +15770,473 @@
     },
     "sent_at": "2026-12-17T01:34:22.234Z",
     "delivery_format_version": 6
+  },
+  "2026-12-18": {
+    "status": "prepared",
+    "projects": [
+      {
+        "name": "iamzubin/holdem",
+        "category": "文件管理",
+        "summary": "Windows 桌面临时置物架，拖动文件时可将文件、文件夹或浏览器图片暂存起来，之后再拖到目标位置；支持多个置物架和重启后保留项目。",
+        "platform": "Windows 10/11 x64",
+        "cost": "GitHub 开源版本免费；Microsoft Store 版本一次性 4.99 美元，功能更多。",
+        "installation": "可下载 GitHub Releases 的 Windows 安装程序，安装难度低。",
+        "caution": "暂存内容可能跨重启保留；留意置物架中的文件，并确认下载的是免费开源版还是商店版。",
+        "scenario": "拖文件时目标文件夹还没找到？先放进置物架，找到位置后再拖过去。",
+        "workflow": {
+          "input": "准备要移动的文件",
+          "action": "拖入置物架再拖到目标处",
+          "output": "文件移到目标位置"
+        },
+        "recommendation_reason": "用途直观，有 Windows 安装程序，能减少拖文件时来回切换窗口的麻烦。",
+        "is_featured": true,
+        "url": "https://github.com/iamzubin/holdem",
+        "description": "Holdem is a lightweight, open-source tool for effortlessly dragging and organizing files on your desktop. Inspired by Dropover and built with Tauri, Holdem lets you collect and drop files in a temporary holding area — no clutter, no hassle.",
+        "license": "MIT",
+        "license_url": "https://github.com/iamzubin/holdem/blob/master/LICENSE",
+        "commit": "2026-12-18T13:47:44Z",
+        "commit_url": "https://github.com/iamzubin/holdem/commit/e0c5c1db1dd55337ea6a29cd4eef762cff62573d",
+        "release": {
+          "tag": "3.2.0",
+          "date": "2026-11-16T14:37:03Z",
+          "url": "https://github.com/iamzubin/holdem/releases/tag/3.2.0"
+        },
+        "readme_url": "https://github.com/iamzubin/holdem/blob/master/README.md"
+      },
+      {
+        "name": "mtucciarone/EdenExplorer",
+        "category": "文件管理",
+        "summary": "面向 Windows 10/11 的文件管理器，提供独立桌面界面，可作为 Windows 文件资源管理器的替代选择。项目标注为公开测试版。",
+        "platform": "Windows 10/11；Windows 10 支持情况不一",
+        "cost": "费用待核实。",
+        "installation": "下载 GitHub Releases 中的独立应用并运行，无需安装；难度低。",
+        "caution": "项目处于公开测试版；README 提到 Windows 10 支持存在差异，日常使用前建议先确认适配情况。",
+        "scenario": "想试试不同的文件浏览界面？下载独立应用，打开文件夹管理本地文件。",
+        "workflow": {
+          "input": "准备待浏览的本地文件夹",
+          "action": "用应用打开并浏览文件",
+          "output": "查看文件夹中的文件"
+        },
+        "recommendation_reason": "提供可直接运行的 Windows 版本，尝试成本较低；测试版状态需要留意。",
+        "is_featured": false,
+        "url": "https://github.com/mtucciarone/EdenExplorer",
+        "description": "🚀 Blazing-fast, fully open-source Windows 11 file explorer built in Rust. A modern, lightweight, high-performance replacement for File Explorer.",
+        "license": "MIT",
+        "license_url": "https://github.com/mtucciarone/EdenExplorer/blob/main/LICENSE",
+        "commit": "2026-12-18T13:20:50Z",
+        "commit_url": "https://github.com/mtucciarone/EdenExplorer/commit/38b9e8129a3aa80bec1269e7ad79c2b56c56fe7f",
+        "release": {
+          "tag": "v1.10.1",
+          "date": "2026-12-18T13:24:17Z",
+          "url": "https://github.com/mtucciarone/EdenExplorer/releases/tag/v1.10.1"
+        },
+        "readme_url": "https://github.com/mtucciarone/EdenExplorer/blob/main/README.md"
+      },
+      {
+        "name": "christo-auer/eilmeldung",
+        "category": "影音阅读",
+        "summary": "终端 RSS 新闻阅读器，支持添加订阅源、导入 OPML、同步文章、搜索和筛选新闻，并可在浏览器打开文章；支持 Windows。",
+        "platform": "Windows、Linux、macOS、NetBSD",
+        "cost": "费用待核实。",
+        "installation": "Windows 可通过 Scoop 安装；也可用 Cargo 安装，难度中等。",
+        "caution": "需要在终端中使用；图标显示需要兼容 Nerd Font 的终端字体，也可切换 ASCII 图标预设。",
+        "scenario": "订阅源太多看不过来？集中同步 RSS，再搜索或筛选想读的文章。",
+        "workflow": {
+          "input": "准备 RSS 订阅源或 OPML 文件",
+          "action": "添加订阅源并同步文章",
+          "output": "得到可搜索的新闻列表"
+        },
+        "recommendation_reason": "支持 Windows 和 OPML 导入，适合把分散的 RSS 订阅集中到一个阅读界面。",
+        "is_featured": false,
+        "url": "https://github.com/christo-auer/eilmeldung",
+        "description": "hand-made terminal RSS reader supporting many RSS providers, written in rust with love",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/christo-auer/eilmeldung/blob/main/LICENSE",
+        "commit": "2026-12-18T14:09:03Z",
+        "commit_url": "https://github.com/christo-auer/eilmeldung/commit/d0b7bcafe68a3fc75e4102c033b37b015398e0b6",
+        "release": {
+          "tag": "2.0.0",
+          "date": "2026-12-16T07:19:31Z",
+          "url": "https://github.com/christo-auer/eilmeldung/releases/tag/2.0.0"
+        },
+        "readme_url": "https://github.com/christo-auer/eilmeldung/blob/main/README.md"
+      },
+      {
+        "name": "cbingb666/115master",
+        "category": "影音阅读",
+        "summary": "115 网盘浏览器脚本，增强文件列表、网盘管理和在线播放体验；提供文件搜索、批量操作、图片预览，以及视频播放和字幕相关功能。",
+        "platform": "Chrome 130 及以上配合脚本管理器；也支持 115 浏览器 35 及以上",
+        "cost": "费用待核实；使用需要 115 网盘账户。",
+        "installation": "先安装 ScriptCat 或 Tampermonkey，再打开项目提供的用户脚本安装链接；难度中等。",
+        "caution": "这是浏览器脚本，需在 115 网盘页面使用；播放器能力受文件编码和浏览器支持影响，网盘账户及服务条件另行适用。",
+        "scenario": "在 115 网盘找视频或整理文件不方便？安装脚本后用增强界面管理和播放。",
+        "workflow": {
+          "input": "准备 115 网盘中的文件",
+          "action": "搜索文件并打开播放",
+          "output": "找到文件或开始播放"
+        },
+        "recommendation_reason": "安装步骤和适用平台写得明确，能针对 115 网盘的文件管理和视频阅读需求提供帮助。",
+        "is_featured": false,
+        "url": "https://github.com/cbingb666/115master",
+        "description": "115Master 是 115 网盘增强脚本，内置 XPlayer 视频播放器，支持原画播放和在线字幕搜索。文件管理界面提供视频封面预览和批量操作。脚本适用于 ScriptCat（脚本猫）和 Tampermonkey（油猴）。另装 MCP 服务后，可通过 AI 助手管理文件和离线任务。",
+        "license": "MIT",
+        "license_url": "https://github.com/cbingb666/115master/blob/main/LICENSE",
+        "commit": "2026-12-18T13:18:06Z",
+        "commit_url": "https://github.com/cbingb666/115master/commit/4593b82c46a1de70a1816d9e4ae9e91248509452",
+        "release": {
+          "tag": "v2.2.1",
+          "date": "2026-12-17T19:36:34Z",
+          "url": "https://github.com/cbingb666/115master/releases/tag/v2.2.1"
+        },
+        "readme_url": "https://github.com/cbingb666/115master/blob/main/README.md"
+      },
+      {
+        "name": "lire1131/dsh-undo-savepoint",
+        "category": "系统工具",
+        "summary": "为 DeepSeek Harness（DSH）提供配置和插件代码快照、撤销与回退；DSH 无法启动时，也可使用局外界面进行快照管理和诊断。",
+        "platform": "Windows、macOS、Linux；需先安装 DSH",
+        "cost": "费用待核实。",
+        "installation": "通过 DSH 插件命令安装；桌面版需先完成初始化并退出客户端，重启 DSH 后生效；难度中等。",
+        "caution": "仅适用于 DSH；快照可能涉及含密钥的本地配置，应保护快照目录，避免对外分享。",
+        "scenario": "DSH 改坏设置后无法启动？用局外界面查看快照并恢复到先前版本。",
+        "workflow": {
+          "input": "准备需要保护的 DSH 配置",
+          "action": "创建快照并选择历史版本",
+          "output": "恢复到指定配置版本"
+        },
+        "recommendation_reason": "Windows 支持和局外恢复步骤有明确说明，适合已有 DSH 用户处理配置故障。",
+        "is_featured": false,
+        "url": "https://github.com/lire1131/dsh-undo-savepoint",
+        "description": "DSH crash-rescue plugin: undo config & plugin-code changes, secret-safe snapshots, one-click SAFE MODE, plus offline CLI/GUI that work even when DSH won't boot.",
+        "license": "MIT",
+        "license_url": "https://github.com/lire1131/dsh-undo-savepoint/blob/master/LICENSE",
+        "commit": "2026-12-18T14:42:50Z",
+        "commit_url": "https://github.com/lire1131/dsh-undo-savepoint/commit/a4fb27d59d7fb3bc9e7e0d98e00c806b2c9aa534",
+        "release": {
+          "tag": "v0.5.5",
+          "date": "2026-12-14T15:39:02Z",
+          "url": "https://github.com/lire1131/dsh-undo-savepoint/releases/tag/v0.5.5"
+        },
+        "readme_url": "https://github.com/lire1131/dsh-undo-savepoint/blob/master/README.md"
+      },
+      {
+        "name": "wildorigins/wildos",
+        "category": "系统工具",
+        "summary": "基于 Debian 和 KDE Plasma 的 Linux 桌面系统，采用接近 Windows 的任务栏和开始菜单布局，预装文档、邮件、文件和媒体等应用；可选运行 Windows 11 Pro 应用。",
+        "platform": "Linux 桌面；Windows 应用模式有额外条件",
+        "cost": "项目描述称系统本身无需付费；Windows 应用模式需要用户自备 Windows 11 Pro 许可证。",
+        "installation": "需下载系统镜像并安装为操作系统；难度较高。",
+        "caution": "安装操作系统可能影响磁盘和现有文件；项目仍较新，安装前应备份重要资料。运行 Windows 应用模式对内存有较高要求。",
+        "scenario": "想把旧电脑改成 Windows 风格的 Linux 桌面？先备份文件，再评估安装系统。",
+        "workflow": {
+          "input": "准备电脑并备份重要文件",
+          "action": "安装并启动 Linux 桌面",
+          "output": "得到带常用应用的桌面系统"
+        },
+        "recommendation_reason": "桌面布局和预装应用介绍具体，但需要更换操作系统，适合愿意承担安装成本的用户。",
+        "is_featured": false,
+        "url": "https://github.com/wildorigins/wildos",
+        "description": "A hardened Linux desktop, rebuilt and optimised, with your Windows apps built in. Free and open source.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/wildorigins/wildos/blob/main/LICENSE",
+        "commit": "2026-12-18T14:41:21Z",
+        "commit_url": "https://github.com/wildorigins/wildos/commit/09c6cf81e69495e4c2400aa128648edc5a137fdf",
+        "release": null,
+        "readme_url": "https://github.com/wildorigins/wildos/blob/main/README.md"
+      },
+      {
+        "name": "phase1geo/Minder",
+        "category": "设计创作",
+        "summary": "思维导图应用，可用键盘快速创建自动布局的导图，并添加备注、任务、图片和表格；支持多种导入、导出格式。",
+        "platform": "资料明确列出 Linux 发行版和 Flatpak；Windows 支持待核实。",
+        "cost": "费用待核实。",
+        "installation": "可从 Flathub 或 elementary OS AppCenter 安装；适用平台取决于 Flatpak 环境，难度中等。",
+        "caution": "项目主要面向 elementary OS；README 未明确确认 Windows 版本。",
+        "scenario": "整理一项复杂计划时思路容易散？把主题拆成分支，做成可导出的思维导图。",
+        "workflow": {
+          "input": "准备主题和待整理的想法",
+          "action": "创建节点并整理分支",
+          "output": "得到可导出的思维导图"
+        },
+        "recommendation_reason": "思维导图用途明确，支持多种导出格式；平台说明较有限，适合先核实设备兼容性。",
+        "is_featured": false,
+        "url": "https://github.com/phase1geo/Minder",
+        "description": "Mind-mapping application for Elementary OS",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/phase1geo/Minder/blob/master/LICENSE",
+        "commit": "2026-12-18T14:35:56Z",
+        "commit_url": "https://github.com/phase1geo/Minder/commit/791edb91e136f7488915bb9a1a5c9f39fa29359b",
+        "release": {
+          "tag": "3.1.0",
+          "date": "2026-12-15T15:10:29Z",
+          "url": "https://github.com/phase1geo/Minder/releases/tag/3.1.0"
+        },
+        "readme_url": "https://github.com/phase1geo/Minder/blob/master/README.md"
+      },
+      {
+        "name": "ahonn/markraft",
+        "category": "笔记写作",
+        "summary": "macOS 浮动 Markdown 便笺，可通过快捷键在其他应用上方打开，笔记保存为普通 Markdown 文件，也能使用已有笔记文件夹。",
+        "platform": "macOS 13 或更高版本",
+        "cost": "GitHub 直接下载版免费；Mac App Store 版本为一次性付费，金额待核实。",
+        "installation": "下载 DMG 并将应用拖到 Applications 文件夹；难度低。",
+        "caution": "仅支持 macOS；笔记保存在本地文件夹，使用现有笔记目录前需授予文件夹访问权限。",
+        "scenario": "在其他应用工作时想随手记几句？按快捷键打开浮动便笺，保存为 Markdown。",
+        "workflow": {
+          "input": "准备要记录的文字",
+          "action": "打开便笺并编辑 Markdown",
+          "output": "得到本地 Markdown 笔记"
+        },
+        "recommendation_reason": "笔记存为普通 Markdown 文件，安装步骤简单，也可直接使用已有笔记目录。",
+        "is_featured": false,
+        "url": "https://github.com/ahonn/markraft",
+        "description": "Floating Markdown notepad for macOS. A free, open-source Raycast Notes alternative with plain .md files that work with Obsidian.",
+        "license": "MIT",
+        "license_url": "https://github.com/ahonn/markraft/blob/master/LICENSE",
+        "commit": "2026-12-18T13:51:37Z",
+        "commit_url": "https://github.com/ahonn/markraft/commit/f97fade79050e20cdc0b9c3cfa7500d17c447886",
+        "release": {
+          "tag": "v0.2.3",
+          "date": "2026-12-08T07:13:04Z",
+          "url": "https://github.com/ahonn/markraft/releases/tag/v0.2.3"
+        },
+        "readme_url": "https://github.com/ahonn/markraft/blob/master/README.md"
+      },
+      {
+        "name": "jonhadfield/soba",
+        "category": "备份同步",
+        "summary": "自动备份 GitHub、GitLab、Bitbucket 等代码托管平台上的仓库，将仓库保存为 Git bundle；支持定时运行、备份轮换及可选加密。",
+        "platform": "可执行文件、Docker、Kubernetes、Synology NAS；Windows 支持情况待核实。",
+        "cost": "费用待核实；使用代码托管平台时需要相应的访问凭据。",
+        "installation": "可下载发布页中的二进制文件或使用 Docker；需设置备份目录和平台凭据，难度中等。",
+        "caution": "访问令牌属于敏感凭据，应妥善保管；README 未明确说明 Windows 原生安装支持。",
+        "scenario": "担心代码托管账号或仓库出问题？定期把仓库备份到自己管理的目录。",
+        "workflow": {
+          "input": "准备仓库访问凭据和备份目录",
+          "action": "设置平台并运行仓库备份",
+          "output": "得到 Git bundle 备份文件"
+        },
+        "recommendation_reason": "支持多个代码托管平台和可选加密，备份对象及凭据要求交代清楚。",
+        "is_featured": false,
+        "url": "https://github.com/jonhadfield/soba",
+        "description": "Automated, encrypted Git repository backups from GitHub, GitLab, Bitbucket, Azure DevOps, Gitea, and Sourcehut",
+        "license": "MIT",
+        "license_url": "https://github.com/jonhadfield/soba/blob/main/LICENSE",
+        "commit": "2026-12-18T13:14:43Z",
+        "commit_url": "https://github.com/jonhadfield/soba/commit/c3db8ed47d07a3de21f458b028fe32708f73e1ee",
+        "release": {
+          "tag": "1.5.8",
+          "date": "2026-12-18T13:15:25Z",
+          "url": "https://github.com/jonhadfield/soba/releases/tag/1.5.8"
+        },
+        "readme_url": "https://github.com/jonhadfield/soba/blob/main/README.md"
+      },
+      {
+        "name": "apache/maka",
+        "category": "开发辅助",
+        "summary": "本地优先的 AI 工作区，提供桌面和终端界面、工作记录、工具调用审批以及后台任务管理；可接入多种模型和代码助手。",
+        "platform": "Windows、macOS、Linux、iOS、终端和自托管 Web",
+        "cost": "项目费用待核实；使用模型可能需要另行配置服务或密钥。",
+        "installation": "可从项目网站的下载页面获取发布版本；具体 Windows 安装步骤待核实，难度待核实。",
+        "caution": "这是面向 AI 助手和开发工作流的工具；启用模型或外部代码助手可能涉及额外服务配置。",
+        "scenario": "想让 AI 助手在项目中执行多步工作并留存记录？在工作区查看任务和审批请求。",
+        "workflow": {
+          "input": "准备项目目录和模型配置",
+          "action": "提交任务并审核工具请求",
+          "output": "得到任务记录和工作区改动"
+        },
+        "recommendation_reason": "Windows 桌面支持和任务记录能力有说明，适合需要管理 AI 项目操作的用户。",
+        "is_featured": false,
+        "url": "https://github.com/apache/maka",
+        "description": "Apache Maka (Incubating) is a high-performance agent workspace that keeps a complete record of everything it did.",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/apache/maka/blob/main/LICENSE",
+        "commit": "2026-12-18T14:40:36Z",
+        "commit_url": "https://github.com/apache/maka/commit/9df5ca2cec91c1da74564e2a556de27f71ace629",
+        "release": {
+          "tag": "v0.3.0-incubating",
+          "date": "2026-12-13T09:53:18Z",
+          "url": "https://github.com/apache/maka/releases/tag/v0.3.0-incubating"
+        },
+        "readme_url": "https://github.com/apache/maka/blob/main/README.md"
+      }
+    ],
+    "editorial_version": 2,
+    "generated_at": "2026-12-18T14:59:15.334Z",
+    "architecture": {
+      "version": 2,
+      "collected_at": "2026-12-18T14:59:15.334Z",
+      "status": "unavailable",
+      "projects": []
+    },
+    "trending": {
+      "version": 2,
+      "source": "https://github.com/trending?since=daily",
+      "collected_at": "2026-12-18T14:59:19.425Z",
+      "status": "ok",
+      "projects": [
+        {
+          "name": "Leonxlnx/cinetic",
+          "category": "用代码制作动态影片",
+          "summary": "Cinetic Studio 是供编程助手使用的动态设计技能。用户给出产品发布、功能演示或知识讲解的创作要求，助手可据此编写脚本、制作动画、配合音乐剪辑并检查导出结果；交付物包括影片和可修改的源代码。仓库还提供可供学习和修改的影片示例。",
+          "what_is": "这是安装到编程助手中的创作技能，不是打开就能剪片的独立软件。制作产品短片通常要分别写脚本、绘制画面、安排镜头和处理声音；它为助手提供这些工作的指导和本地工具，让助手按你的创作要求制作影片，并留下可继续修改的代码。",
+          "audience": "适合要制作产品短片的设计师、营销人员和开发者；需使用编程助手并配置本地渲染工具，普通读者不能直接当作剪辑软件使用。",
+          "example": "以下是假设示例，并非亲测：假设你要为翻译产品制作功能短片，先准备产品要展示的文字变化、时长要求和可用的声音素材，再请已配置 Cinetic Studio 的编程助手编写脚本、制作动画并检查导出。最终得到影片及可修改的源代码。",
+          "platform": "供支持技能的编程助手使用；README 列出 Codex CLI 和 Claude Code 插件。本地渲染工具需要 Python 3.10+ 与 FFmpeg；操作系统范围待核实。",
+          "cost": "仓库资料未说明完整使用费用；编程助手、素材及相关服务是否收费，需按实际选用方案核实。",
+          "installation": "可运行 `npx skills add Leonxlnx/cinetic --skill cinetic-studio`，或将技能目录复制到助手的技能目录；也提供 Codex CLI、Claude Code 插件安装方式。本地渲染需配置 Python 3.10+、带 libx264 和 ffprobe 的 FFmpeg；完整工具集另需安装 README 所列 Python 包。",
+          "caution": "影片制作依赖编程助手及渲染环境。README 中的成片是示例，具体效果取决于创作要求、素材和实际制作过程。",
+          "scenario": "为产品功能准备一段可继续改字、改画面的发布短片。",
+          "workflow": {
+            "input": "准备功能说明和影片要求",
+            "action": "让助手制作并检查影片",
+            "output": "取得影片和可修改代码"
+          },
+          "url": "https://github.com/Leonxlnx/cinetic",
+          "description": "Cinematic launch films and motion design from code, directed by your coding agent.",
+          "license": "MIT",
+          "license_url": "https://github.com/Leonxlnx/cinetic/blob/main/LICENSE",
+          "commit": "2026-12-16T09:24:39Z",
+          "commit_url": "https://github.com/Leonxlnx/cinetic/commit/ba59853731b5c1a8053fcdc979120f62921ce040",
+          "release": {
+            "tag": "v3.0.0",
+            "date": "2026-12-16T15:27:17Z",
+            "url": "https://github.com/Leonxlnx/cinetic/releases/tag/v3.0.0"
+          },
+          "readme_url": "https://github.com/Leonxlnx/cinetic/blob/main/README.md",
+          "trending_rank": 2,
+          "stars_today": 768,
+          "is_featured": false
+        },
+        {
+          "name": "php/php-src",
+          "category": "PHP 语言解释器源码",
+          "summary": "这是 PHP 解释器的源代码仓库。PHP 是常用于网站开发的通用脚本语言；仓库提供源码构建、测试和安装说明，也介绍了预编译版本的获取途径及扩展功能的相关资料。",
+          "what_is": "这是 PHP 语言解释器的源码仓库，面向需要研究、编译或改进 PHP 的人。开发网站时，编写的 PHP 脚本需要由解释器运行；若要调整解释器本身，开发者原本得取得源码并自行构建、测试。仓库提供这套源码及相应说明，日常使用 PHP 则可选择预编译版本。",
+          "audience": "适合 PHP 网站开发者及语言实现贡献者；使用 PHP 写程序需要编程，编译此仓库还需构建经验；普通读者不能把源码当成现成网站。",
+          "example": "以下是假设示例，并非亲测：假设你要检查一处 PHP 解释器问题，先准备源码和 README 列出的构建工具，按说明生成配置、编译，再用 `make test` 运行测试。最终得到可供进一步排查的构建结果和测试结果；若只是运行 PHP 脚本，也可按文档获取预编译版本。",
+          "platform": "README 提及 Windows 预编译版本，以及 Ubuntu、Fedora、macOS 的源码构建准备方式；其他系统参见 PHP 安装文档。",
+          "cost": "仓库资料未说明使用预编译包或自行构建的完整费用；运行环境及托管费用按实际方案核实。",
+          "installation": "Windows 可从 README 指向的官方页面取得预编译文件；其他系统参见 PHP 安装文档。源码构建需先准备 autoconf、bison、re2c 等工具，再运行 `./buildconf`、`./configure` 和 `make`；构建成功后可运行 `make install`。",
+          "caution": "源码构建与直接安装预编译版本的门槛不同；默认构建还需要 libxml2、libsqlite3。修改解释器后可按 README 使用 `make test` 检查。",
+          "scenario": "开发者编译 PHP 解释器，排查问题并运行仓库测试。",
+          "workflow": {
+            "input": "准备待排查的问题与源码",
+            "action": "修改代码并运行相关测试",
+            "output": "获得测试结果与代码改动"
+          },
+          "url": "https://github.com/php/php-src",
+          "description": "The PHP Interpreter",
+          "license": "BSD-3-Clause",
+          "license_url": "https://github.com/php/php-src/blob/master/LICENSE",
+          "commit": "2026-12-18T14:55:48Z",
+          "commit_url": "https://github.com/php/php-src/commit/4a0bab46bc607af5ad49e1bf8098958fbc254ed8",
+          "release": {
+            "tag": "php-8.6.1",
+            "date": "2026-12-17T21:48:10Z",
+            "url": "https://github.com/php/php-src/releases/tag/php-8.6.1"
+          },
+          "readme_url": "https://github.com/php/php-src/blob/master/README.md",
+          "trending_rank": 4,
+          "stars_today": 17,
+          "is_featured": false
+        },
+        {
+          "name": "google-gemini/gemini-skills",
+          "category": "Gemini 开发辅助资料",
+          "summary": "这是面向编程助手的技能库，提供 Gemini API、SDK 和模型交互相关的开发指导。仓库列出的技能覆盖应用开发、命令行调用、检索增强、实时音视频交互等任务；使用者可按需要选择并安装相应技能，让助手在编写相关代码时参考这些资料。",
+          "what_is": "这是一组供编程助手读取的开发技能资料，不是可直接聊天的 Gemini 应用。开发者要接入 Gemini API 时，通常需要自行查阅不断变化的接口和 SDK 文档，再把要求转成代码；这些技能为助手补充特定任务的指导，帮助它完成接口调用与应用代码编写。API 是程序调用模型服务的接口。",
+          "audience": "适合正在开发 Gemini 应用的程序员；需要编程助手及相应开发环境，通常仍需编程。普通读者不能安装后直接获得一个现成应用。",
+          "example": "以下是假设示例，并非亲测：假设你要在应用中加入 Gemini 文本生成，先准备应用需求和现有代码，安装仓库中的 `gemini-api-dev` 技能，再让编程助手参考它编写调用代码。最终得到可供你检查、接入和测试的代码，而不是已经部署好的应用。",
+          "platform": "用于支持技能安装的编程助手；README 列出 skills CLI、Context7、Antigravity 和 Claude Code 等安装途径。",
+          "cost": "仓库资料未说明完整使用费用；Gemini API、编程助手或相关服务的计费情况需另行核实。",
+          "installation": "可用 `npx skills add google-gemini/gemini-skills --list` 查看技能，或用 `--skill gemini-api-dev` 安装指定技能；README 还列出 Context7、Antigravity 和 Claude Code 的接入方式。实际开发仍需配置所用接口与环境。",
+          "caution": "按开发任务选择技能；README 指出 `vertex-ai-api-dev` 已移至另一仓库。技能提供指导，生成的代码仍需由开发者检查和测试。",
+          "scenario": "为编程助手补充 Gemini 接口资料，协助开发应用。",
+          "workflow": {
+            "input": "准备应用需求和现有代码",
+            "action": "选用技能并让助手编写代码",
+            "output": "得到待检查的接口调用代码"
+          },
+          "url": "https://github.com/google-gemini/gemini-skills",
+          "description": "Skills for the Gemini API, SDK and model/agent interactions",
+          "license": "Apache-2.0",
+          "license_url": "https://github.com/google-gemini/gemini-skills/blob/main/LICENSE",
+          "commit": "2026-12-18T08:43:58Z",
+          "commit_url": "https://github.com/google-gemini/gemini-skills/commit/5c22a93505d9e0722aad88fda71401067b39b8e4",
+          "release": null,
+          "readme_url": "https://github.com/google-gemini/gemini-skills/blob/main/README.md",
+          "trending_rank": 5,
+          "stars_today": 711,
+          "is_featured": false
+        },
+        {
+          "name": "commaai/openpilot",
+          "category": "汽车驾驶辅助系统",
+          "summary": "openpilot 是面向机器人系统的软件，目前用于升级受支持汽车的驾驶辅助功能。车内使用需要受支持的 comma four 设备、受支持车辆和连接车辆的线束；README 说明可在设备设置时输入安装地址，并提供安装文档。仓库也面向希望参与开发的人。",
+          "what_is": "这是一套可部署到指定设备上的驾驶辅助系统软件，而非仅凭手机或普通电脑就能让汽车自动行驶的应用。原车的驾驶辅助功能取决于车辆配置；在符合支持条件的车辆上，用户可按项目说明安装设备、连接线束并运行 openpilot，以使用其提供的驾驶辅助系统。",
+          "audience": "适合拥有受支持车型、愿意配置专用设备的车主，以及汽车软件开发者；车主使用不一定要编程，开发或移植需要编程，普通读者不能直接安装到任意汽车。",
+          "example": "以下是假设示例，并非亲测：假设你想在自己的车上使用 openpilot，先查项目的车型支持清单，并准备 comma four 和对应车载线束；按项目安装指南连接设备，在设备设置中输入 `openpilot.comma.ai`。最终可在符合条件的车辆上安装发布版驾驶辅助软件。",
+          "platform": "受支持的汽车与 comma four 设备；README 提到其他硬件也可能运行，但并非即插即用。",
+          "cost": "车内使用需要购买或准备受支持设备和车载线束；仓库资料未给出价格或完整使用费用。",
+          "installation": "先核对 README 所指的车型支持清单，准备 comma four 和对应车载线束；按项目的车辆安装指南接好设备，在 comma four 设置中使用 `openpilot.comma.ai` 安装发布版。开发环境另参见项目文档。",
+          "caution": "这是驾驶辅助系统；使用前须确认车辆、设备和线束均符合项目要求。README 将 nightly 分支标为可能不稳定，车内安装可优先查看其推荐的发布分支。",
+          "scenario": "核对车型支持情况，为车辆安装项目提供的驾驶辅助软件。",
+          "workflow": {
+            "input": "准备受支持车辆和行车需求",
+            "action": "按设备说明启用驾驶辅助",
+            "output": "在适用车辆上使用辅助功能"
+          },
+          "url": "https://github.com/commaai/openpilot",
+          "description": "openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+          "license": "MIT",
+          "license_url": "https://github.com/commaai/openpilot/blob/master/LICENSE",
+          "commit": "2026-12-17T21:29:21Z",
+          "commit_url": "https://github.com/commaai/openpilot/commit/7b463c9ba4eef682ba179e5ac24da4110d65d573",
+          "release": {
+            "tag": "v1.0",
+            "date": "2026-12-15T22:19:20Z",
+            "url": "https://github.com/commaai/openpilot/releases/tag/v1.0"
+          },
+          "readme_url": "https://github.com/commaai/openpilot/blob/master/README.md",
+          "trending_rank": 6,
+          "stars_today": 715,
+          "is_featured": false
+        },
+        {
+          "name": "unitycatalog/unitycatalog",
+          "category": "数据与 AI 资产目录",
+          "summary": "Unity Catalog 是用于登记和管理数据及 AI 资产的目录平台。README 介绍了表、文件、函数和 AI 模型等资产的统一管理，以及审计、访问控制和开放接口；它支持多种数据格式，并可通过接口与不同计算引擎配合。README 另介绍了仍处于原型阶段的 Unity Ontology。",
+          "what_is": "这是供团队部署的数据与 AI 资产目录平台，不是打开即可查看所有企业数据的现成网页。团队原本可能分散记录数据表、文件和模型，并分别处理访问权限与资产查询；它提供统一目录和接口，帮助团队登记这些资产、控制访问并让其他系统按接口读取信息。",
+          "audience": "适合数据平台工程师、数据治理团队及 AI 平台开发者；需要部署和对接服务，通常需要编程或运维能力，普通读者不能直接拿来查看企业数据。",
+          "example": "以下是假设示例，并非亲测：假设团队要统一管理分析用的数据表和 AI 模型，先准备待登记资产的信息及访问要求，再部署 Unity Catalog，按其接口登记资产并配置访问控制。最终团队可通过目录查询这些资产；实际与现有计算工具如何对接，仍需按项目文档配置。",
+          "platform": "服务端目录与开放接口；README 提到兼容 Apache Hive metastore API 和 Apache Iceberg REST catalog API。具体部署系统要求待核实。",
+          "cost": "仓库资料未说明部署和运行的完整费用；服务器、存储及所接入服务的费用需按实际环境核实。",
+          "installation": "README 提供 Quickstart 入口，但候选资料未包含完整安装步骤；部署所需环境、启动命令及接入配置待按项目文档核实。",
+          "caution": "README 所述 Unity Ontology 仍在 `ontology` 分支提供原型，不能将其功能视为当前稳定版本均已具备；部署前还需核对所需资产类型和接口的具体支持情况。",
+          "scenario": "团队集中登记数据表与 AI 模型，供查询和权限管理。",
+          "workflow": {
+            "input": "准备资产信息与访问要求",
+            "action": "登记资产并配置权限",
+            "output": "得到可查询的统一目录"
+          },
+          "url": "https://github.com/unitycatalog/unitycatalog",
+          "description": "Open, Multi-modal Catalog for Data & AI",
+          "license": "Apache-2.0",
+          "license_url": "https://github.com/unitycatalog/unitycatalog/blob/main/LICENSE",
+          "commit": "2026-12-18T08:39:51Z",
+          "commit_url": "https://github.com/unitycatalog/unitycatalog/commit/0b28b4669a6637ac790c64893fcefafc8552fe22",
+          "release": {
+            "tag": "v0.8.0",
+            "date": "2026-12-10T21:26:58Z",
+            "url": "https://github.com/unitycatalog/unitycatalog/releases/tag/v0.8.0"
+          },
+          "readme_url": "https://github.com/unitycatalog/unitycatalog/blob/main/README.md",
+          "trending_rank": 9,
+          "stars_today": 137,
+          "is_featured": false
+        }
+      ]
+    }
   }
 }
