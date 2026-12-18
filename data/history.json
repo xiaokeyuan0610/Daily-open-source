@@ -15772,7 +15772,7 @@
     "delivery_format_version": 6
   },
   "2026-12-18": {
-    "status": "sending",
+    "status": "sent",
     "projects": [
       {
         "name": "iamzubin/holdem",
@@ -16237,6 +16237,8 @@
           "is_featured": false
         }
       ]
-    }
+    },
+    "sent_at": "2026-12-18T15:00:23.117Z",
+    "delivery_format_version": 6
   }
 }
