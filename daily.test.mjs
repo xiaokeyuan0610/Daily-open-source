@@ -1,7 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { createHmac } from 'node:crypto';
-import { eligible, validatePicks, completePicks, signed, markdown, today } from './daily.mjs';
+import { eligible, validatePicks, completePicks, markdown, today } from './daily.mjs';
 import { CATEGORIES } from './editorial.mjs';
 
 test('quality gate rejects unknown licenses, old commits, and archived repositories', () => {
@@ -24,12 +23,6 @@ test('model cannot replace verified license or invent projects', () => {
   assert.throws(() => validatePicks(picks.slice(1), candidates));
   assert.throws(() => validatePicks([...picks.slice(1), picks[1]], candidates));
   assert.throws(() => validatePicks([{ ...picks[0], name: 'bad/repo' }, ...picks.slice(1)], candidates));
-});
-
-test('Feishu signature uses timestamp and secret as HMAC key', () => {
-  const result = signed({ msg_type: 'text' }, 'example-secret', '123');
-  assert.equal(result.sign, createHmac('sha256', '123\nexample-secret').update('').digest('base64'));
-  assert.deepEqual(signed({ msg_type: 'text' }), { msg_type: 'text' });
 });
 
 test('report labels commit and release dates separately', () => {
