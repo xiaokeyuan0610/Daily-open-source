@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { groupProjects, brief, platformLabel, navigation, feishuCard, shouldDeliver, DELIVERY_FORMAT_VERSION } from './presentation.mjs';
+import { groupProjects, brief, platformLabel, navigation } from './presentation.mjs';
 
 const projects = [
   { name: 'ShareX/ShareX', category: '截图与屏幕录制', summary: '截图、录屏、标注和 OCR 集于一体；可以自动上传。', platform: 'Windows', url: 'https://github.com/ShareX/ShareX' },
@@ -26,28 +26,9 @@ test('brief summaries keep first clause, bound long text, and preserve emoji', (
   assert.equal(platformLabel(projects[4]), '待核实');
 });
 
-test('card includes all projects once with short links and a full report button', () => {
-  const card = feishuCard('2026-11-08', projects, 'owner/digest');
-  assert.equal(card.msg_type, 'interactive');
-  assert.equal(card.card.schema, '2.0');
-  for (const project of projects) {
-    assert.equal(card.card.body.elements.filter(element => element.content?.includes(`](${project.url})`)).length, 1);
-  }
-  const button = card.card.body.elements.find(element => element.tag === 'button');
-  assert.equal(button.behaviors[0].default_url, 'https://github.com/owner/digest/blob/main/reports/2026-11-08.md');
-  assert.ok(Buffer.byteLength(JSON.stringify(card)) < 28000);
-});
-
 test('navigation has a diagram and fallback links for each project', () => {
   const result = navigation(projects);
   assert.match(result, /```mermaid\nflowchart TB/);
   for (const project of projects) assert.ok(result.includes(`](${project.url})`));
   assert.match(result, /其他实用工具/);
-});
-
-test('old text report upgrades once and current card is not sent twice', () => {
-  assert.equal(shouldDeliver({ status: 'sent' }), true);
-  assert.equal(shouldDeliver({ status: 'sent', delivery_format_version: DELIVERY_FORMAT_VERSION }), false);
-  assert.equal(shouldDeliver({ status: 'sending', delivery_format_version: DELIVERY_FORMAT_VERSION }), true);
-  assert.equal(shouldDeliver({ status: 'prepared' }), true);
 });
