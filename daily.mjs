@@ -1,7 +1,6 @@
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
-import { createHmac } from 'node:crypto';
 import { pathToFileURL } from 'node:url';
-import { navigation, featuredMarkdown, workflowLine, architectureMarkdown, trendingMarkdown, feishuCard, shouldDeliver, DELIVERY_FORMAT_VERSION } from './presentation.mjs';
+import { navigation, featuredMarkdown, workflowLine, architectureMarkdown, trendingMarkdown } from './presentation.mjs';
 import { collectTrending, validateHotPicks, HOT_PROMPT, TRENDING_VERSION } from './trending.mjs';
 import { validateEditorial, EDITORIAL_PROMPT, EDITORIAL_VERSION } from './editorial.mjs';
 
@@ -155,7 +154,6 @@ async function prepare() {
   const history = await load('data/history.json');
   if (history[date]) {
     const issue = history[date];
-    if (issue.status === 'sending' && env.CONFIRM_RESEND !== 'true') throw new Error('Previous delivery uncertain: inspect group before updating issue');
     if (issue.editorial_version !== EDITORIAL_VERSION) {
       const candidates = [];
       for (const project of issue.projects) {
@@ -174,7 +172,7 @@ async function prepare() {
     console.log('Refreshed layout using existing verified projects');
     return;
   }
-  required('AI_API_KEY'); required('FEISHU_WEBHOOK_URL');
+  required('AI_API_KEY');
   const projects = await generate(await discover(history));
   const issue = { status: 'prepared', projects, editorial_version: EDITORIAL_VERSION, generated_at: new Date().toISOString() };
   await addArchitecture(issue, history);
@@ -185,43 +183,9 @@ async function prepare() {
   await save('data/history.json', history);
 }
 
-export function signed(body, secret, timestamp = String(Math.floor(Date.now() / 1000))) {
-  return secret ? { ...body, timestamp, sign: createHmac('sha256', `${timestamp}\n${secret}`).update('').digest('base64') } : body;
-}
-
-async function send() {
-  const date = today();
-  const history = await load('data/history.json');
-  const issue = history[date];
-  if (!issue) throw new Error('No prepared issue today');
-  if (!shouldDeliver(issue)) { console.log('Today already delivered in current layout'); return; }
-  if (issue.status === 'sending' && env.CONFIRM_RESEND !== 'true') throw new Error('Previous delivery uncertain: inspect group before confirming resend');
-  const url = new URL(required('FEISHU_WEBHOOK_URL'));
-  if (url.protocol !== 'https:' || url.hostname !== 'open.feishu.cn' || !url.pathname.startsWith('/open-apis/bot/v2/hook/')) throw new Error('Invalid Feishu endpoint');
-  const payload = feishuCard(date, issue.projects, required('GITHUB_REPOSITORY'), issue.trending, issue.architecture);
-  issue.status = 'sending';
-  await save('data/history.json', history);
-  const { execFileSync } = await import('node:child_process');
-  if (env.GITHUB_ACTIONS === 'true') {
-    execFileSync('git', ['add', 'data/history.json']);
-    const { spawnSync } = await import('node:child_process');
-    const diff = spawnSync('git', ['diff', '--cached', '--quiet']);
-    if (diff.status === 1) execFileSync('git', ['commit', '-m', `Record delivery attempt ${date}`]);
-    else if (diff.status !== 0) throw new Error('Cannot inspect delivery state changes');
-    execFileSync('git', ['push']);
-  }
-  const result = await request(url.href, { body: signed(payload, env.FEISHU_SIGN_SECRET) });
-  if ((result.code ?? result.StatusCode) !== 0) throw new Error('Feishu rejected message; response suppressed');
-  issue.status = 'sent'; issue.sent_at = new Date().toISOString();
-  issue.delivery_format_version = DELIVERY_FORMAT_VERSION;
-  await save('data/history.json', history);
-  console.log('Daily report delivered');
-}
-
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
   try {
     if (process.argv[2] === 'prepare') await prepare();
-    else if (process.argv[2] === 'send') await send();
-    else throw new Error('Usage: node daily.mjs prepare|send');
+    else throw new Error('Usage: node daily.mjs prepare');
   } catch (error) { console.error(error.message); process.exitCode = 1; }
 }
