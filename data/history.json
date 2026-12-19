@@ -16240,5 +16240,382 @@
     },
     "sent_at": "2026-12-18T15:00:23.117Z",
     "delivery_format_version": 6
+  },
+  "2026-12-19": {
+    "status": "prepared",
+    "projects": [
+      {
+        "name": "shadijhade/glint",
+        "category": "文件管理",
+        "summary": "面向 Windows 的文件管理器，支持按名称和内容搜索文件、查看文件夹大小、预览文件，以及用标签页和双栏整理资料。",
+        "platform": "Windows 10、11",
+        "cost": "项目说明称软件免费；其他费用待核实",
+        "installation": "可从 Microsoft Store 安装，或下载发行页安装程序；较易上手",
+        "caution": "即时搜索需要启用额外服务；部分预览功能可能依赖其他工具。",
+        "scenario": "记不清文档名？搜索其中一句话，找到需要的文件。",
+        "workflow": {
+          "input": "记得文档中的一句话",
+          "action": "搜索文件内容并预览结果",
+          "output": "找到对应文档"
+        },
+        "recommendation_reason": "有明确的 Windows 安装渠道，文件搜索和整理也适合日常使用，值得先尝试。",
+        "is_featured": true,
+        "url": "https://github.com/shadijhade/glint",
+        "description": "A fast, native file explorer for Windows: folders in milliseconds, the size of every folder, instant search on any drive, a Time Machine for folders, archives that open like folders, tabs, dual pane and a disk-usage map. Pure Rust on GPUI, with ripgrep, fd and pdu.",
+        "license": "MIT",
+        "license_url": "https://github.com/shadijhade/glint/blob/master/LICENSE",
+        "commit": "2026-12-19T00:24:40Z",
+        "commit_url": "https://github.com/shadijhade/glint/commit/1477c0a709e66fbcd267a2b1ba0304d2f04c4411",
+        "release": {
+          "tag": "v0.24.0",
+          "date": "2026-12-19T00:52:15Z",
+          "url": "https://github.com/shadijhade/glint/releases/tag/v0.24.0"
+        },
+        "readme_url": "https://github.com/shadijhade/glint/blob/master/README.md"
+      },
+      {
+        "name": "skwir-org/skwir",
+        "category": "文件管理",
+        "summary": "跨视图文件管理器，可用双栏和标签页浏览文件，按名称、日期、标签及内容搜索，并预览多种资料。",
+        "platform": "主要面向 Linux；提供 Windows 和 macOS 试用构建，但项目说明称未在这两种系统上运行验证",
+        "cost": "费用待核实",
+        "installation": "Linux 可从发行页选择对应软件包；Windows 和 macOS 构建仅宜试用，安装难度待核实",
+        "caution": "Windows 和 macOS 构建未经项目方运行验证；不同预览能力可能需要附加组件。",
+        "scenario": "资料散在多个文件夹？用标签和内容搜索缩小范围，再预览确认。",
+        "workflow": {
+          "input": "准备查找的本地资料",
+          "action": "按内容搜索并预览文件",
+          "output": "确定需要的资料"
+        },
+        "recommendation_reason": "把搜索、预览和文件整理放在同一界面；更适合愿意在 Linux 上使用的读者。",
+        "is_featured": false,
+        "url": "https://github.com/skwir-org/skwir",
+        "description": "A fast cross-platform file manager built with Rust and GPUI. Integrated preview for many files, tagging support and optional AI-powered organization.",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/skwir-org/skwir/blob/main/LICENSE",
+        "commit": "2026-12-18T22:50:19Z",
+        "commit_url": "https://github.com/skwir-org/skwir/commit/eea200a9665bf740bc38bdb6352b2ad110a90f31",
+        "release": {
+          "tag": "v0.9.3",
+          "date": "2026-12-11T10:50:11Z",
+          "url": "https://github.com/skwir-org/skwir/releases/tag/v0.9.3"
+        },
+        "readme_url": "https://github.com/skwir-org/skwir/blob/main/README.md"
+      },
+      {
+        "name": "smarzban/tsk",
+        "category": "任务管理",
+        "summary": "在终端中使用的任务看板，可记录待办、补充笔记和步骤，并将任务移至准备、进行中或完成等状态。",
+        "platform": "Windows 10、11、macOS、Linux",
+        "cost": "费用待核实",
+        "installation": "提供各平台安装说明；需使用终端，对命令行新手有一定门槛",
+        "caution": "面向终端工作习惯；任务派发功能依赖特定工具，在 Windows 上仍属预览功能。",
+        "scenario": "写代码时总忘记下一步？在终端记下任务和步骤，随时查看进度。",
+        "workflow": {
+          "input": "想到一项待完成的工作",
+          "action": "添加任务并记录步骤",
+          "output": "得到可跟进的任务卡"
+        },
+        "recommendation_reason": "适合已经常驻终端的人，把零散想法和当前工作放进同一个看板。",
+        "is_featured": false,
+        "url": "https://github.com/smarzban/tsk",
+        "description": "tsk, a Linear/Notion alternative that stays in the terminal: a shared task board for you and your agents. TUI for you, CLI for them.",
+        "license": "MIT",
+        "license_url": "https://github.com/smarzban/tsk/blob/main/LICENSE",
+        "commit": "2026-12-19T01:13:58Z",
+        "commit_url": "https://github.com/smarzban/tsk/commit/d2dff332b3b915d7d22983c1dad6c0bcacd3183b",
+        "release": {
+          "tag": "v0.14.1",
+          "date": "2026-11-17T19:17:57Z",
+          "url": "https://github.com/smarzban/tsk/releases/tag/v0.14.1"
+        },
+        "readme_url": "https://github.com/smarzban/tsk/blob/main/README.md"
+      },
+      {
+        "name": "thesamim/TickTickSync",
+        "category": "任务管理",
+        "summary": "Obsidian 插件，可在 TickTick 中创建任务，并在 Obsidian 与 TickTick 之间双向同步任务状态；也支持笔记及重复任务同步。",
+        "platform": "Obsidian 桌面端和移动端；具体操作系统兼容情况待核实",
+        "cost": "插件及 TickTick 服务的具体费用待核实",
+        "installation": "需按项目入门文档安装、配置插件并连接 TickTick；有一定设置步骤",
+        "caution": "仅支持指定的 Tasks 表情符号格式；项目说明称配合 Tasks 插件效果更好，同步前宜备份重要内容。",
+        "scenario": "在 Obsidian 写下待办，却用 TickTick 跟进？同步任务状态，减少两边重复修改。",
+        "workflow": {
+          "input": "Obsidian 中的待办任务",
+          "action": "与 TickTick 双向同步状态",
+          "output": "两处任务状态保持一致"
+        },
+        "recommendation_reason": "针对同时使用 Obsidian 和 TickTick 的具体麻烦，支持移动端，但需留意格式限制。",
+        "is_featured": false,
+        "url": "https://github.com/thesamim/TickTickSync",
+        "description": "Bidirectional synchronization between Obsidian and TickTick. Mobile compatible. ",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/thesamim/TickTickSync/blob/master/LICENSE.md",
+        "commit": "2026-12-18T22:27:29Z",
+        "commit_url": "https://github.com/thesamim/TickTickSync/commit/1f87f1405ff35d3bb0b328aa2f728fbf54ba1e85",
+        "release": {
+          "tag": "2.0.17",
+          "date": "2026-12-10T19:10:07Z",
+          "url": "https://github.com/thesamim/TickTickSync/releases/tag/2.0.17"
+        },
+        "readme_url": "https://github.com/thesamim/TickTickSync/blob/master/README.md"
+      },
+      {
+        "name": "artempyanykh/marksman",
+        "category": "笔记写作",
+        "summary": "为 Markdown 编辑器提供链接补全、跳转、引用查找和问题提示的语言服务器，也支持笔记间的 Wiki 链接。",
+        "platform": "Windows、macOS、Linux；需配合受支持的编辑器",
+        "cost": "费用待核实",
+        "installation": "提供各系统独立二进制文件；还需按所用编辑器配置集成，难度中等",
+        "caution": "它不是独立笔记应用；具体功能取决于编辑器集成及文档配置。",
+        "scenario": "笔记互相引用却常把链接写错？编辑时补全链接并检查无效引用。",
+        "workflow": {
+          "input": "一组互相引用的笔记",
+          "action": "补全链接并查看诊断",
+          "output": "得到更易维护的笔记"
+        },
+        "recommendation_reason": "对长期维护 Markdown 笔记的人有明确帮助，且资料列出了平台与编辑器集成方式。",
+        "is_featured": false,
+        "url": "https://github.com/artempyanykh/marksman",
+        "description": "Write Markdown with code assist and intelligence in the comfort of your favourite editor.",
+        "license": "MIT",
+        "license_url": "https://github.com/artempyanykh/marksman/blob/main/LICENSE",
+        "commit": "2026-12-19T00:30:30Z",
+        "commit_url": "https://github.com/artempyanykh/marksman/commit/d14484d25148c4305522e8a38a06b4cb26fb1125",
+        "release": {
+          "tag": "2026-12-18",
+          "date": "2026-12-19T00:02:01Z",
+          "url": "https://github.com/artempyanykh/marksman/releases/tag/2026-12-18"
+        },
+        "readme_url": "https://github.com/artempyanykh/marksman/blob/main/README.md"
+      },
+      {
+        "name": "NicolasConstant/sengi",
+        "category": "影音阅读",
+        "summary": "Mastodon 和 Pleroma 客户端，侧重在桌面上查看多个账号的动态；既有浏览器网页版，也有跨平台桌面版本。",
+        "platform": "浏览器；桌面版支持 Windows、macOS、Linux",
+        "cost": "费用待核实",
+        "installation": "可使用网页版，或获取桌面应用；桌面版具体安装步骤待核实",
+        "caution": "需要相应社交平台账号；桌面版代码位于另一仓库，下载时注意核对来源。",
+        "scenario": "有两个 Mastodon 账号？在同一客户端查看动态，少切换网页。",
+        "workflow": {
+          "input": "已有的社交平台账号",
+          "action": "在客户端切换账号阅读动态",
+          "output": "集中查看各账号内容"
+        },
+        "recommendation_reason": "适合确有多账号阅读需求的人，网页版让试用门槛较低。",
+        "is_featured": false,
+        "url": "https://github.com/NicolasConstant/sengi",
+        "description": "Mastodon & Pleroma Multi-account Desktop Client",
+        "license": "AGPL-3.0",
+        "license_url": "https://github.com/NicolasConstant/sengi/blob/master/LICENSE",
+        "commit": "2026-12-19T01:24:12Z",
+        "commit_url": "https://github.com/NicolasConstant/sengi/commit/274b6f4d8dfef6da73640b3ecbe388be2a067aae",
+        "release": {
+          "tag": "1.10.0",
+          "date": "2026-12-19T01:29:48Z",
+          "url": "https://github.com/NicolasConstant/sengi/releases/tag/1.10.0"
+        },
+        "readme_url": "https://github.com/NicolasConstant/sengi/blob/master/README.md"
+      },
+      {
+        "name": "VoylinsGamedevJourney/gozen",
+        "category": "设计创作",
+        "summary": "界面简洁的视频编辑器，提供素材列表、预览窗口和统一时间线，用于剪辑日常视频。",
+        "platform": "主要开发平台为 Linux；也支持 Windows、macOS",
+        "cost": "源码开放；商店版本及不同版本的具体价格待核实",
+        "installation": "可从 Itch.io 或 Steam 获取精简／演示版；自行编译完整版需要较多开发工具，难度较高",
+        "caution": "项目标为测试阶段；精简／演示版不支持模块扩展、代理及项目打包。仓库说明项目已迁往 Codeberg。",
+        "scenario": "想剪一段旅行视频？把素材放进时间线，预览并调整片段。",
+        "workflow": {
+          "input": "准备好的视频素材",
+          "action": "在时间线排列并预览",
+          "output": "得到编辑后的视频"
+        },
+        "recommendation_reason": "提供可下载的简化版本，适合想尝试轻量视频剪辑、能接受测试阶段限制的人。",
+        "is_featured": false,
+        "url": "https://github.com/VoylinsGamedevJourney/gozen",
+        "description": "This project moved to https://codeberg.org/gozen/gozen. The minimalistic video editor made with Godot.",
+        "license": "GPL-3.0",
+        "license_url": "https://github.com/VoylinsGamedevJourney/gozen/blob/master/LICENSE",
+        "commit": "2026-12-19T00:37:36Z",
+        "commit_url": "https://github.com/VoylinsGamedevJourney/gozen/commit/623185422d4116dd9d5e446b8dcbfd9f386fcb39",
+        "release": {
+          "tag": "v1.1",
+          "date": "2026-12-06T09:07:57Z",
+          "url": "https://github.com/VoylinsGamedevJourney/gozen/releases/tag/v1.1"
+        },
+        "readme_url": "https://github.com/VoylinsGamedevJourney/gozen/blob/master/README.md"
+      },
+      {
+        "name": "substrate-systems/endstate-gui",
+        "category": "备份同步",
+        "summary": "面向换新 Windows 电脑的图形工具，可扫描旧电脑上的应用和设置，将信息保存为便携文件，再用于新系统的应用重装与设置恢复。",
+        "platform": "Windows",
+        "cost": "项目说明称免费；其他费用待核实",
+        "installation": "从发行页下载签名安装程序；已捆绑所需引擎，无需单独安装命令行工具",
+        "caution": "重装应用和恢复设置前，应核对保存文件的内容，并另行备份重要个人文件。",
+        "scenario": "准备重装 Windows？先保存应用和设置清单，装好系统后用于恢复。",
+        "workflow": {
+          "input": "旧电脑的应用和设置",
+          "action": "扫描并保存便携文件",
+          "output": "得到新系统恢复依据"
+        },
+        "recommendation_reason": "换机用途清楚，且有图形界面与捆绑引擎的安装包，降低了操作门槛。",
+        "is_featured": false,
+        "url": "https://github.com/substrate-systems/endstate-gui",
+        "description": "Endstate desktop app: reinstall your apps and restore your settings on a fresh Windows PC, from one portable file. Free, open source. Built with Tauri (React + Rust).",
+        "license": "Apache-2.0",
+        "license_url": "https://github.com/substrate-systems/endstate-gui/blob/main/LICENSE",
+        "commit": "2026-12-18T21:41:06Z",
+        "commit_url": "https://github.com/substrate-systems/endstate-gui/commit/f0361041354576d7bc604a940dfb3a2c38fe064f",
+        "release": {
+          "tag": "gui-v3.14.3",
+          "date": "2026-12-18T21:48:06Z",
+          "url": "https://github.com/substrate-systems/endstate-gui/releases/tag/gui-v3.14.3"
+        },
+        "readme_url": "https://github.com/substrate-systems/endstate-gui/blob/main/README.md"
+      },
+      {
+        "name": "fullbleed-engine/fullbleed-official",
+        "category": "办公处理",
+        "summary": "将 HTML 和 CSS 排版内容生成 PDF 的工具，可用于制作发票、报表等文档；同时提供浏览器中的发票制作页面和开发者接口。",
+        "platform": "浏览器页面；另提供 Python、Rust、JavaScript 和 .NET 集成，具体系统兼容性待核实",
+        "cost": "浏览器发票页面及各语言包的具体费用待核实",
+        "installation": "制作单张发票可打开项目提供的浏览器页面；程序化生成需安装相应语言包，难度中等",
+        "caution": "发票页面和程序化 PDF 引擎是不同用法；正式使用前应核对金额、税额及排版。",
+        "scenario": "需要一张排版整齐的发票？填写项目和税额，再下载 PDF。",
+        "workflow": {
+          "input": "发票项目与税额",
+          "action": "在发票页面填写并生成",
+          "output": "下载发票 PDF"
+        },
+        "recommendation_reason": "既有普通用户可尝试的发票页面，也能满足批量生成文档的开发需求。",
+        "is_featured": false,
+        "url": "https://github.com/fullbleed-engine/fullbleed-official",
+        "description": "Generate PDFs from HTML/CSS in Python, Rust, JavaScript, and C#. Deterministic engine for reports, invoices, and variable-data documents. MIT licensed.",
+        "license": "MIT",
+        "license_url": "https://github.com/fullbleed-engine/fullbleed-official/blob/master/LICENSE",
+        "commit": "2026-12-19T00:22:04Z",
+        "commit_url": "https://github.com/fullbleed-engine/fullbleed-official/commit/aefcfc851f4431d518ed68a84d7703e9c9a81c54",
+        "release": {
+          "tag": "v2.5.54",
+          "date": "2026-12-18T20:20:50Z",
+          "url": "https://github.com/fullbleed-engine/fullbleed-official/releases/tag/v2.5.54"
+        },
+        "readme_url": "https://github.com/fullbleed-engine/fullbleed-official/blob/master/README.md"
+      },
+      {
+        "name": "Yasine8710/orbit",
+        "category": "办公处理",
+        "summary": "Windows 划词辅助工具：在浏览器、邮件或文档中选中文字后，可在光标附近调用文本处理功能；项目展示了翻译和纠错用法。",
+        "platform": "Windows",
+        "cost": "软件及所用 AI 服务的具体费用待核实",
+        "installation": "提供 Windows 安装程序；安装较直接，具体使用前的配置要求待核实",
+        "caution": "处理邮件或文档中的敏感文字前，应先核实其 AI 服务配置及数据处理方式。",
+        "scenario": "读外文邮件时遇到不懂的句子？选中文字，在原处查看翻译。",
+        "workflow": {
+          "input": "邮件中的外文句子",
+          "action": "选中文字并调用翻译",
+          "output": "在光标旁查看译文"
+        },
+        "recommendation_reason": "针对复制文字到聊天窗口的重复操作提供了更顺手的方式，但隐私与费用需先核实。",
+        "is_featured": false,
+        "url": "https://github.com/Yasine8710/orbit",
+        "description": "Orbit: an AI helper at your cursor for Windows, built in Rust. Source and installers.",
+        "license": "MIT",
+        "license_url": "https://github.com/Yasine8710/orbit/blob/main/LICENSE",
+        "commit": "2026-12-19T00:46:35Z",
+        "commit_url": "https://github.com/Yasine8710/orbit/commit/2d4b0e3d54a5a972f9fe98871dbbf923336c023e",
+        "release": {
+          "tag": "rs-v1.0.5",
+          "date": "2026-12-18T20:16:28Z",
+          "url": "https://github.com/Yasine8710/orbit/releases/tag/rs-v1.0.5"
+        },
+        "readme_url": "https://github.com/Yasine8710/orbit/blob/main/README.md"
+      }
+    ],
+    "editorial_version": 2,
+    "generated_at": "2026-12-19T01:33:09.190Z",
+    "architecture": {
+      "version": 2,
+      "collected_at": "2026-12-19T01:33:09.191Z",
+      "status": "unavailable",
+      "projects": []
+    },
+    "trending": {
+      "version": 2,
+      "source": "https://github.com/trending?since=daily",
+      "collected_at": "2026-12-19T01:33:11.727Z",
+      "status": "ok",
+      "projects": [
+        {
+          "name": "fastrepl/anarlog",
+          "category": "会议记录与整理",
+          "summary": "Anarlog 是一款在电脑上记录会议的 AI 笔记软件。它直接获取设备音频，无须让机器人加入通话；可使用支持的本地模型转写语音，并将笔记、转写文本和录音保存在本机。会议摘要和问答也可通过 Ollama、LM Studio 等本地模型服务完成，具体能力取决于所选配置。",
+          "what_is": "这是一款独立的桌面会议笔记软件，帮助用户处理原本需要边开会边手写的记录工作。它从电脑获取会议音频，可将讲话转成文字，再配合所选模型整理笔记或摘要。笔记和转写文本存于本机的 SQLite 数据库；SQLite 是一种保存在本地文件中的数据库。若希望摘要也在本机生成，还需配置本地模型服务。",
+          "audience": "适合需要整理会议内容的职场人士；使用桌面版通常无需编程，本地摘要等功能需要额外配置模型服务。",
+          "example": "以下是假设示例，用于帮助理解，并非亲测：你要整理一次线上项目会议，先准备支持的电脑，并按设备条件选择本机转写方式。开会时启动 Anarlog，让它获取设备音频并记录内容；会后查看保存在本机的转写文本和笔记，如已配置可用模型，还可生成摘要。",
+          "platform": "macOS 15 及以上；Windows x64、Linux 提供测试版。具体本机转写方式受设备与处理器条件限制。",
+          "cost": "仓库提供开源代码；软件及所选转写、模型服务的具体费用，现有资料不足，待核实。",
+          "installation": "macOS 15 及以上可运行 brew install --cask anarlog，或下载 DMG。Windows x64 可获取安装程序；Linux 提供 APT 仓库、AppImage、.deb 等安装方式，Windows 和 Linux 版本处于测试阶段。若需本地生成摘要，还须配置相应模型服务。",
+          "caution": "实时本机转写需要受支持的 Apple Silicon Mac。内置 Whisper 在受支持设备上以批处理方式转写；Intel Mac 需使用本地转写服务器或自行选择的服务商。若使用带网页搜索的登录聊天功能，搜索请求会发送至 Anarlog 的托管服务。",
+          "scenario": "开完线上会议后，查看保存在电脑上的转写文本，并整理会议笔记。",
+          "workflow": {
+            "input": "会议音频和可用的转写方式",
+            "action": "获取设备音频并转写、整理",
+            "output": "本机保存的笔记与转写文本"
+          },
+          "url": "https://github.com/fastrepl/anarlog",
+          "description": "Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+          "license": "MIT",
+          "license_url": "https://github.com/fastrepl/anarlog/blob/main/LICENSE",
+          "commit": "2026-12-19T01:23:35Z",
+          "commit_url": "https://github.com/fastrepl/anarlog/commit/901d42abcf16942838cb548ee05fa5fb01880b30",
+          "release": {
+            "tag": "desktop_v2.0.20",
+            "date": "2026-12-18T21:54:30Z",
+            "url": "https://github.com/fastrepl/anarlog/releases/tag/desktop_v2.0.20"
+          },
+          "readme_url": "https://github.com/fastrepl/anarlog/blob/main/README.md",
+          "trending_rank": 10,
+          "stars_today": 24,
+          "is_featured": false
+        },
+        {
+          "name": "NVIDIA/physicsnemo",
+          "category": "物理与工程 AI 开发框架",
+          "summary": "PhysicsNeMo 是基于 PyTorch 的开发框架，面向物理、科学和工程问题中的机器学习研究。它提供可复用的程序组件和完整训练示例，供开发者构建、训练与部署模型。README 展示的方向包括空气动力学、区域天气预测、半导体封装和结构力学。",
+          "what_is": "这是供开发者使用的 PyTorch 框架。PyTorch 是编写和训练机器学习模型的程序工具。研究者原本需要自行拼接模型组件、编写训练流程，并为具体物理或工程问题准备实验代码；PhysicsNeMo 提供可复用组件与完整训练示例，帮助他们开展模型研究、实现和训练。它需要结合具体任务编程使用。",
+          "audience": "适合科学计算、工程仿真和机器学习研究人员；需要编程及相应训练环境，普通读者不能直接当作成品软件使用。",
+          "example": "以下是假设示例，用于帮助理解，并非亲测：你要研究汽车外部空气动力学预测，先准备相应研究数据、Python 训练环境，并阅读仓库中的外部空气动力学示例。然后参照示例编写或调整训练代码、运行模型训练，最终得到供该研究任务评估的模型结果。",
+          "platform": "Python 与 PyTorch 环境；README 给出 CUDA 13 安装方式，并提及 CUDA 12 等其他安装选项。支持的操作系统及硬件细节待核实。",
+          "cost": "仓库提供开源代码；计算硬件、运行环境或相关服务的费用待核实。",
+          "installation": "README 给出的 CUDA 13 安装命令为 pip install \"nvidia-physicsnemo[cu13]\"。CUDA 12、基础安装、可选功能及源码安装需参阅项目安装选项；使用前还须准备适合任务的 Python、PyTorch 与计算环境。",
+          "caution": "这是供编程训练模型的框架，示例展示的是研究和开发流程，不能直接替代现成的工程预测软件。具体数据要求、训练资源和部署步骤须按所选示例进一步核实。",
+          "scenario": "研究人员参考外部空气动力学示例，训练并比较用于预测的模型。",
+          "workflow": {
+            "input": "任务数据、训练环境和示例代码",
+            "action": "调整模型与训练流程并运行",
+            "output": "可供评估的模型结果"
+          },
+          "url": "https://github.com/NVIDIA/physicsnemo",
+          "description": "PhysicsNeMo is an open-source framework for researching, implementing, training, and deploying state-of-the-art Physics-AI models",
+          "license": "Apache-2.0",
+          "license_url": "https://github.com/NVIDIA/physicsnemo/blob/main/LICENSE.txt",
+          "commit": "2026-12-19T00:14:13Z",
+          "commit_url": "https://github.com/NVIDIA/physicsnemo/commit/c34108443f3bb5f491d4e4d587606cfcb1ad3322",
+          "release": {
+            "tag": "v2.3.0",
+            "date": "2026-11-21T02:46:19Z",
+            "url": "https://github.com/NVIDIA/physicsnemo/releases/tag/v2.3.0"
+          },
+          "readme_url": "https://github.com/NVIDIA/physicsnemo/blob/main/README.md",
+          "trending_rank": 13,
+          "stars_today": 38,
+          "is_featured": false
+        }
+      ]
+    }
   }
 }
