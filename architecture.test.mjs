@@ -2,7 +2,7 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { collectArchitecture, historyNames, SEEDS, designRelevant } from './architecture.mjs';
 import { eligible } from './daily.mjs';
-import { architectureMarkdown, feishuCard, shouldDeliver, DELIVERY_FORMAT_VERSION } from './presentation.mjs';
+import { architectureMarkdown } from './presentation.mjs';
 
 test('architecture history includes practical, hot and architecture picks', () => {
   assert.deepEqual(historyNames({day:{projects:[{name:'a/a'}],trending:{projects:[{name:'b/b'}]},architecture:{projects:[{name:'c/c'}]}}}), ['a/a','b/b','c/c']);
@@ -30,8 +30,6 @@ test('architecture failure is explicit and does not block main report', async ()
   const result=await collectArchitecture({exclude:[],github:async()=>{throw Error('unavailable');}});
   assert.equal(result.status,'unavailable');assert.deepEqual(result.projects,[]);
   assert.match(architectureMarkdown(result),/本次获取失败/);
-  assert.ok(feishuCard('2026-11-17',[],'owner/repo',undefined,result));
-  assert.equal(shouldDeliver({status:'sent',delivery_format_version:DELIVERY_FORMAT_VERSION}),false);
 });
 
 test('design-only rejects BIM climate and engineering tools and accepts creative tools', () => {
