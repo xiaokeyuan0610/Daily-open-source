@@ -30,13 +30,12 @@
 
 ## 阅读新版日报
 
-飞书使用分类消息卡片：顶部显示分类与数量，项目按需求分组，每项展示短名称、简短用途和平台；点击项目名可进入仓库，顶部按钮打开完整日报。完整日报增加需求导航图，同时保留文字链接，便于在不支持图形的阅读器中查看。费用、许可证、维护日期、安装说明和注意事项继续保留在完整日报。
+点击项目名可进入仓库，顶部按钮打开完整日报。完整日报增加需求导航图，同时保留文字链接，便于在不支持图形的阅读器中查看。费用、许可证、维护日期、安装说明和注意事项继续保留在完整日报。
 
-从旧版纯文本升级时，当日日报会复用已核验的原项目，补发一次新版卡片，并保存 `delivery_format_version: 2`；同版本再次运行不会重复发送。发送状态不确定时仍须人工核对，不自动重发。代码或任务配置更新会触发验证运行；历史归档提交不会触发。
 
 AI 密钥优先读取 `AI_API_KEY`，兼容已有的 `DAILYOPEN` Secret。
 
-每天北京时间 10:00，通过 GitHub API 核验实用开源软件，调用 AI 生成 10 项中文精选，归档日报并发到飞书群。
+每天北京时间 10:00，通过 GitHub API 核验实用开源软件，调用 AI 生成 10 项中文精选，归档日报到仓库 reports/ 目录。
 
 ## 首次部署
 
@@ -47,8 +46,6 @@ AI 密钥优先读取 `AI_API_KEY`，兼容已有的 `DAILYOPEN` Secret。
 | Secret | 内容 |
 | --- | --- |
 | `AI_API_KEY` | MetaRouters 的 API Key，必填 |
-| `FEISHU_WEBHOOK_URL` | 飞书群自定义机器人完整 Webhook，必填 |
-| `FEISHU_SIGN_SECRET` | 机器人开启签名校验时填写 |
 
 `GITHUB_TOKEN` 由 Actions 自动提供，无需手工创建。代码预设 AI 地址 `https://api.metarouters.org/v1`、模型 `gpt-6-sol`，使用 OpenAI 风格 `/chat/completions` 接口；尚需真实凭据验证服务兼容性及模型可用性。
 
@@ -67,9 +64,8 @@ AI 密钥优先读取 `AI_API_KEY`，兼容已有的 `DAILYOPEN` Secret。
 
 先提交 reports/YYYY-MM-DD.md 与 data/history.json，再发送摘要。摘要包含十个项目与完整日报链接；详尽许可证、提交、正式发布和安装说明链接在归档中。
 
-发送前先提交 `sending` 状态；成功后写入 `sent`。网络中断或进程终止可能导致发送结果未知：此时自动重试停止，请先检查群消息。确认未收到后，手动运行并勾选 confirm_resend。若已经收到，手动把当日状态改为 sent 即可。Webhook 无幂等保障，无法承诺网络异常时绝对不重复。
 
-失败显示在 Actions 与 GitHub 通知中；建议在 GitHub 个人通知设置中订阅 Actions 失败邮件。发送失败不再依赖同一 Webhook 报警。归档提交失败时，工作流保留 30 天恢复附件；处理后再重试。
+失败显示在 Actions 与 GitHub 通知中；建议在 GitHub 个人通知设置中订阅 Actions 失败邮件。归档提交失败时，工作流保留 30 天恢复附件；处理后再重试。
 
 ## 调度说明
 
@@ -90,7 +86,6 @@ npm test
 - [GitHub 定时任务及故障排查](https://docs.github.com/en/actions/how-tos/troubleshoot-workflows)
 - [GitHub 仓库 API](https://docs.github.com/en/rest/repos/repos)
 - [GitHub 提交 API](https://docs.github.com/en/rest/commits/commits)
-- [飞书自定义机器人与签名校验](https://open.feishu.cn/document/client-docs/bot-v3/add-custom-bot?lang=zh-CN)
 
 ## 定时可靠性与补发
 
@@ -99,7 +94,7 @@ GitHub schedule 是尽力调度，可能延迟数小时或漏触发。当前保�
 需要更稳定的时间触发时，应接入独立调度服务，通过HTTPS POST调用：`https://api.github.com/repos/xiaokeyuan0610/Daily-open-source/actions/workflows/daily.yml/dispatches`，请求体为 `{"ref":"main"}`，授权令牌存于调度服务的加密凭据中。仓库限定令牌只授权本仓库，Actions写权限。不要把令牌放进URL、仓库或日志。外部触发绕开schedule队列，但Actions运行资源仍可能排队。独立调度服务尚未配置。
 
 ## 建筑与设计每日栏目
-每日额外最多5个，覆盖概念设计、参数化造型、建模渲染与图纸表达。GitHub API核验许可证、默认分支最近维护与说明，跨全部栏目历史去重；不足时不凑数，栏目故障不阻断主日报。飞书显示用途、适用人群与输入→操作→产出流程，归档补充建筑工作示例和安装门槛。沿用原云端定时与机器人，不修改资源雷达。已发送日报不会因本次新增栏目自动重发，下一期生效。
+每日额外最多5个，覆盖概念设计、参数化造型、建模渲染与图纸表达。GitHub API核验许可证、默认分支最近维护与说明，跨全部栏目历史去重；不足时不凑数，栏目故障不阻断主日报。沿用原云端定时与机器人，不修改资源雷达。已发送日报不会因本次新增栏目自动重发，下一期生效。
 
 ### 建筑栏目偏好更新
 只关注设计：概念方案、形态推敲、参数化造型、三维建模、材质渲染、图纸排版与效果图后期。不推荐BIM/IFC、气候、能耗、日照性能、GIS、结构工程或施工管理。每期最多5项，历史去重，不足不凑数。
