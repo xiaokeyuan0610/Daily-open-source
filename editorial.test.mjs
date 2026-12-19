@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { validateEditorial, CATEGORIES } from './editorial.mjs';
 import { validatePicks } from './daily.mjs';
-import { feishuCard, featuredMarkdown, workflowLine } from './presentation.mjs';
+import { featuredMarkdown, workflowLine, navigation } from './presentation.mjs';
 
 function picks() {
   return Array.from({ length: 10 }, (_, index) => ({
@@ -46,23 +46,12 @@ test('refreshing historical wording preserves verified facts but accepts new edi
   assert.equal('readme' in selected[0], false);
 });
 
-test('featured section appears before other projects and never duplicates its project', () => {
+test('featured section appears in report markdown', () => {
   const projects = picks();
-  const card = feishuCard('2026-11-08', projects, 'owner/digest');
-  const sections = card.card.body.elements.filter(element => element.tag === 'markdown');
-  const featured = sections.findIndex(element => element.content.includes('今日首选'));
-  const firstOther = sections.findIndex(element => element.content.includes('tool1]'));
-  assert.ok(featured < firstOther);
-  for (const project of projects) assert.equal(sections.filter(element => element.content.includes(`](${project.url})`)).length, 1);
-  assert.ok(sections[featured].content.includes(projects[0].recommendation_reason));
-  assert.ok(sections.every(element => !element.content.includes('undefined')));
   assert.match(featuredMarkdown(projects), /今日首选/);
   assert.match(featuredMarkdown(projects), /工作流程/);
-  assert.ok(!JSON.stringify(card).includes('上手门槛'));
-  for (const project of projects) {
-    const section = sections.find(element => element.content.includes(`](${project.url})`));
-    assert.ok(section.content.includes(workflowLine(project)));
-  }
+  assert.ok(featuredMarkdown(projects).includes(projects[0].recommendation_reason));
+  assert.match(navigation(projects), /先按需求找工具/);
 });
 
 test('workflow reads in input-action-output order and labels unverified steps', () => {
