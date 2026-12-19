@@ -2,7 +2,7 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { parseTrending, collectTrending, validateHotPicks, TRENDING_URL, HOT_LIMIT } from './trending.mjs';
 import { validatePicks } from './daily.mjs';
-import { feishuCard, trendingMarkdown } from './presentation.mjs';
+import { trendingMarkdown } from './presentation.mjs';
 
 test('parses only repository headings and keeps source order, unknown growth stays null', () => {
   const html = '<a href="/wrong/link">navigation</a><article><h2><a href="/owner/one">one</a></h2><span>1,234 stars today</span></article><article><h2><a href="/owner/two">two</a></h2></article><article><h2><a href="/owner/one">duplicate</a></h2></article>';
@@ -29,8 +29,6 @@ test('trending failure does not block practical digest and never invents rank', 
     const result = await collectTrending({ exclude: [], github: () => { throw Error('Unexpected API call'); } });
     assert.equal(result.status, 'unavailable');
     assert.deepEqual(result.projects, []);
-    const card = feishuCard('2026-11-10', [], 'owner/digest', result);
-    assert.match(JSON.stringify(card), /暂时无法获取/);
     assert.match(trendingMarkdown(result), /暂时无法获取/);
     assert.equal(result.source, TRENDING_URL);
   } finally { globalThis.fetch = originalFetch; }
@@ -65,24 +63,20 @@ test('collector verifies facts, keeps rank, and renders an extra hot section', a
     assert.equal(result.projects.length, 1);
     assert.equal(result.projects[0].stars_today, 123);
     assert.ok(calls.some(path => path.endsWith('/license')));
-    const card = feishuCard('2026-11-10', [], 'owner/digest', result);
-    assert.match(JSON.stringify(card), /今日新增 123 Star/);
+    assert.match(trendingMarkdown(result), /今日新增 123 Star/);
     assert.match(trendingMarkdown(result), /许可证 MIT/);
     assert.match(trendingMarkdown(result), /无正式 Release/);
   } finally { globalThis.fetch = originalFetch; }
 });
 
-test('detailed five-project card explains audience and examples without truncation', () => {
+test('detailed five-project section explains audience and examples without truncation', () => {
   assert.equal(HOT_LIMIT, 5);
   const popular = Array.from({ length: 5 }, (_, index) => ({ name: `owner/hot${index}`, url: `https://github.com/owner/hot${index}`, trending_rank: index + 1, stars_today: 100,
     what_is: '解'.repeat(160), audience: '人'.repeat(80), example: '例'.repeat(160), workflow: { input: '准备材料', action: '完成关键操作', output: '获得结果' } }));
-  const practical = Array.from({ length: 10 }, (_, index) => ({ name: `owner/tool${index}`, url: `https://github.com/owner/tool${index}`, category: '系统工具', platform: 'Windows', scenario: '整理日常工作中的资料', workflow: { input: '文件', action: '处理', output: '结果' } }));
   const trending = { source: TRENDING_URL, collected_at: '2026-11-10T06:00:00Z', status: 'ok', projects: popular };
-  const card = feishuCard('2026-11-10', practical, 'owner/digest', trending);
-  const text = JSON.stringify(card);
+  const text = trendingMarkdown(trending);
   assert.equal((text.match(/这是什么/g) || []).length, 5);
   assert.equal((text.match(/适合谁/g) || []).length, 5);
   assert.equal((text.match(/举个例子/g) || []).length, 5);
   assert.ok(text.includes(popular[0].example));
-  assert.ok(Buffer.byteLength(text) < 28000);
 });
